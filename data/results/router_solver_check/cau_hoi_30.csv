@@ -1,0 +1,181 @@
+﻿STT,id,topic,dang_du_doan,do_tin_cay,top3,chu_de_du_doan,ma_du_lieu,cach_giai,unit,de_bai_mcq,dap_an_dung,dang_dung,goc_20261016_chon,goc_20261016_token,goc_20261016_tool,goc_20261016_ly_do_dung,goc_20261016_ket_qua
+2,CI-16,Mũ–Logarit,19,0.9961,19; 18; 24,Mũ-Logarit,D22,ReAct+Calculator,G09,"Cho $a,b>0$, $a\ne1$, $\sqrt a\ne b$ và $\log_a b=2$. Tính $T=\log_{\sqrt a/b}\sqrt[3]{ab}$.
+
+A. $-\frac25$.
+B. $\frac25$.
+C. $\frac23$.
+D. $-\frac23$.",D,19,D,1232,9,model_finished,Đúng
+3,CO-14,Số phức,119,0.9756,119; 116; 121,Số phức,D31,zero-shot,ZS_SP,"Cho $z=a+bi$ thỏa mãn $(1+2i)z-(2-3i)\overline z=2+30i$. Tính $S=a+b$.
+
+A. $-2$.
+B. $2$.
+C. $8$.
+D. $-8$.",C,119,C,2593,0,,Đúng
+9,SRC-05,Mũ–Logarit,49,0.9842,49; 37; 39,Mũ-Logarit,D53,zero-shot,ZS_ML,"Tìm tập nghiệm của bất phương trình ${\log _3}\left( {2{\rm{x}} - 3} \right) > 1$.
+
+A. $\left( {1; + \infty } \right)$.
+B. $\left( {\dfrac{1}{6}; + \infty } \right)$.
+C. $\left( {2; + \infty } \right)$.
+D. $\left( {3; + \infty } \right)$.",D,49,D,916,0,,Đúng
+10,SRC-06,Mũ–Logarit,10,0.3149,10; 3; 5,Mũ-Logarit,D13,zero-shot,ZS_ML,"Cho a là số thực dương khác 1. Mệnh đề nào dưới đây đúng với mọi số thực dương x,y?
+
+A. ${\log _a}\dfrac{x}{y} = {\log _a}x - {\log _a}y$.
+B. ${\log _a}\dfrac{x}{y} = {\log _a}x + {\log _a}y$.
+C. ${\log _a}\dfrac{x}{y} = {\log _a}\left( {x - y} \right)$.
+D. ${\log _a}\dfrac{x}{y} = \dfrac{{{{\log }_a}x}}{{{{\log }_a}y}}$.",A,10,A,1228,0,,Đúng
+22,WEB-006,Mũ–Logarit,8,0.9985,8; 3; 6,Mũ-Logarit,D10,ReAct+Calculator,H01,"Tìm tập hợp tất cả các giá trị của tham số thực $m$ để hàm số $y = \ln \left( {{x^2} + 1} \right) - mx + 1$ đồng biến trên khoảng $\left( { - \infty ; + \infty } \right)$.
+
+A. $\left( { - \infty ; - 1} \right)$.
+B. $\left( { - 1;{\rm{1}}} \right)$.
+C. $\left[ { - 1;1} \right]$.
+D. $\left( { - \infty ; - 1} \right]$.",D,8,D,647,12,model_finished,Đúng
+31,WEB-074,Số phức,120,0.7927,120; 121; 122,Số phức,D32,ReAct+Calculator,SP_Nhom1,"Cho số phức z thỏa mãn $z\left( {1 - 2i} \right) + \overline z i = 15 + i$. Tìm môđun của số phức z.
+
+A. $\left| z \right| = 5$.
+B. $\left| z \right| = 4$.
+C. $\left| z \right| = 2\sqrt 5$.
+D. $\left| z \right| = 2\sqrt 3$.",A,120,A,837,18,model_ket_thuc,Đúng
+32,WEB-087,Số phức,133,0.2886,133; 134; 138,Số phức,D45,ReAct+Calculator,SP_D45,"Trong tập các số phức, cho phương trình ${z^2} - 4z + {(m - 2)^2} = 0\,,m \in R\,\,\,\left( 1 \right)$ Gọi ${m_0}$ là một giá trị của m để phương trình (1) có hai nghiệm phân biệt ${z_1},{z_2}$ thỏa mãn $\left| {{z_1}} \right| = \left| {{z_2}} \right|$ Hỏi trong đoạn [0;2018] có bao nhiêu giá trị nguyên của ${m_o}$ ?
+
+A. 2019.
+B. 2015.
+C. 2014.
+D. 2018.",C,133,C,1050,13,model_ket_thuc,Đúng
+34,MOI-002,Mũ–Logarit,34,0.9998,34; 3; 33,Mũ-Logarit,D39,zero-shot,ZS_ML,"Cho ${\log _9}x = {\log _{12}}y = {\log _{16}}\left( {x + 3y} \right).$ Tính giá trị $\dfrac{x}{y}.$
+
+A. $\dfrac{{3 - \sqrt 5 }}{2}.$.
+B. $\dfrac{{\sqrt 5 - 1}}{2}.$.
+C. $\dfrac{{3 + \sqrt {13} }}{2}.$.
+D. $\dfrac{{\sqrt {13} - 3}}{2}.$.",D,34,D,6372,0,,Đúng
+35,MOI-003,Mũ–Logarit,4,0.9997,4; 40; 10,Mũ-Logarit,D05,zero-shot,ZS_ML,"Cho hàm số $f\left( x \right) = {\left( {\dfrac{1}{2}} \right)^x}{.5^{{x^2}}}.$ Khẳng định nào sau đây là sai?
+
+A. $f\left( x \right) > 1 \Leftrightarrow {x^2} + x{\log _2}5 > 0.$.
+B. $f\left( x \right) > 1 \Leftrightarrow x - {x^2}{\log _2}5 < 0.$.
+C. $f\left( x \right) > 1 \Leftrightarrow {x^2} - x{\log _5}2 > 0.$.
+D. $f\left( x \right) > 1 \Leftrightarrow - \,x\ln 2 + {x^2}\ln 5 > 0.$.",A,4,A,4873,0,,Đúng
+41,MOI-015,Số phức,131,0.9985,131; 132; 130,Số phức,D43,zero-shot,ZS_SP,"Cho số phức $z$ thỏa mãn điều kiện $\left| z \right| = 3.$ Biết rằng tập hợp các điểm biểu diễn số phức $w = 3 - 2i + \left( {2 - i} \right)z$ là một đường tròn, bán kính $R$ của đường tròn đó bằng
+
+A. $3\sqrt 3 .$.
+B. $3\sqrt 7 .$.
+C. $3\sqrt 5 .$.
+D. $3\sqrt 2 .$.",C,131,C,1476,0,,Đúng
+42,MOI-016,Số phức,131,0.9921,131; 132; 130,Số phức,D43,zero-shot,ZS_SP,"Cho số phức $z$ thỏa mãn $\left| {z - 1} \right| = 5$. Biết tập hợp các điểm biểu diễn số phức $w$ xác định bởi $w = \left( {2 + 3i} \right).\overline z + 3 + 4i$ là một đường tròn bán kính $R.$ Tính $R.$
+
+A. $R = 5\sqrt {17}$.
+B. $R = 5\sqrt {10}$.
+C. $R = 5\sqrt 5$.
+D. $R = 5\sqrt {13}$.",D,131,D,3935,0,,Đúng
+48,MOI-025,Mũ–Logarit,15,0.9891,15; 11; 10,Mũ-Logarit,D18,zero-shot,ZS_ML,"Tìm đạo hàm của hàm số $y = {\log _3}x.$
+
+A. $y' = \dfrac{1}{{x.\ln 10}}.$.
+B. $y' = \dfrac{1}{x}.$.
+C. $y' = \dfrac{1}{{x.\ln 3}}.$.
+D. $y' = {3^x}.\ln 3.$.",C,15,C,612,0,,Đúng
+49,MOI-027,Mũ–Logarit,3,0.9878,3; 56; 76,Mũ-Logarit,D04,zero-shot,ZS_ML,"Tìm tập xác định $D$ của hàm số $y = {\log _{\sqrt 3 }}({x^2} - 7x + 6)$.
+
+A. $D = \left( { - \infty ;1} \right).$.
+B. $D = (6; + \infty ).$.
+C. $D = \left( { - \infty ;1} \right) \cup \left( {6; + \infty } \right).$.
+D. $D = (1;6).$.",C,3,C,960,0,,Đúng
+50,MOI-033,Mũ–Logarit,7,0.9285,7; 3; 59,Mũ-Logarit,D08,ReAct+Calculator,G10,"Cho $a = {\log _2}5,\,\,b = {\log _2}9$. Biểu diễn ${\log _2}\dfrac{{40}}{3}$ theo a và b là
+
+A. $P = 3 + a - \dfrac{1}{2}b$.
+B. $P = 3 + a - \sqrt b$.
+C. $P = \dfrac{{3a}}{{2b}}$.
+D. $P = 3 + a - 2b$.",A,7,A,819,7,model_finished,Đúng
+59,BS-001,Số phức,125,0.8089,125; 121; 128,Số phức,D37,ReAct+Calculator,SP_D37,"Cho số phức $z$ thỏa mãn $\left( {3 + i} \right)\left| z \right| = \dfrac{{ - 2 + 14i}}{z} + 1 - 3i$. Chọn khẳng định đúng?
+
+A. $\dfrac{{13}}{4} < \left| z \right| < 5$.
+B. $1 < \left| z \right| < \dfrac{3}{2}$.
+C. $\dfrac{3}{2} < \left| z \right| < 2$.
+D. $\dfrac{7}{4} < \left| z \right| < \dfrac{{11}}{5}$.",D,125,D,1875,26,het_han_muc_tool,Đúng
+60,BS-002,Số phức,115,0.4655,115; 114; 117,Số phức,D27,zero-shot,ZS_SP,"Cho số phức $z = 1 - \dfrac{1}{3}i$. Tìm số phức ${\rm{w}} = i\overline z + 3z$ được:
+
+A. ${\rm{w}} = \dfrac{8}{3}$.
+B. ${\rm{w}} = \dfrac{{10}}{3}$.
+C. ${\rm{w}} = \dfrac{8}{3} + i$.
+D. ${\rm{w}} = \dfrac{{10}}{3} + i$.",A,115,A,3016,0,,Đúng
+61,BS-003,Số phức,99,0.9863,99; 100; 101,Số phức,D11,zero-shot,ZS_SP,"Tìm số phức liên hợp của số phức $z = - i$.
+
+A. $- 1$.
+B. $1$.
+C. $- i$.
+D. $i$.",D,99,D,587,0,,Đúng
+63,BS-005,Mũ–Logarit,2,0.5056,2; 15; 12,Mũ-Logarit,D02,zero-shot,ZS_ML,"Tính đạo hàm của hàm số $y = {2017^x}$
+
+A. $y' = x{.2017^{x - 1}}$.
+B. $y' = {2017^x}.\ln 2017$.
+C. $y' = {2017^{x - 1}}$.
+D. $y' = \dfrac{{{{2017}^x}}}{{\ln 2017}}$.",B,2,B,760,0,,Đúng
+64,BS-006,Mũ–Logarit,1,0.2282,1; 18; 15,Mũ-Logarit,D01,zero-shot,ZS_ML,"Giải phương trình ${\log _{\dfrac{1}{2}}}(x - 1) = - 2$
+
+A. $x = 2$.
+B. $x = \dfrac{5}{2}$.
+C. $x = \dfrac{3}{2}$.
+D. $x = 5$.",D,1,D,1201,0,,Đúng
+65,BS-007,Mũ–Logarit,23,0.9482,23; 33; 16,Mũ-Logarit,D27,zero-shot,ZS_ML,"Tìm tập nghiệm của bất phương trình ${\left( {\dfrac{{2017}}{{2018}}} \right)^{x - 1}} > {\left( {\dfrac{{2017}}{{2018}}} \right)^{ - \,x + 3}}.$
+
+A. $\left( {2;\, + \infty } \right).$.
+B. $\left( { - \,\infty ;\,2} \right).$.
+C. $\left[ {2;\, + \infty } \right).$.
+D. $\left( { - \,\infty ;\,2} \right].$.",B,23,B,1367,0,,Đúng
+70,BS-012,Mũ–Logarit,11,0.3208,11; 38; 23,Mũ-Logarit,D14,zero-shot,ZS_ML,"Tìm tập nghiệm S của bất phương trình ${\log _{\dfrac{1}{2}}}\left( {x - 3} \right) \ge {\log _{\dfrac{1}{2}}}4$.
+
+A. $S = \left( {3;7} \right]$.
+B. $S = \left[ {3;7} \right]$.
+C. $S = \left( { - \infty ;7} \right]$.
+D. $S = \left[ {7; + \infty } \right)$.",A,11,A,1772,0,,Đúng
+73,VD-003,Mũ–Logarit,63,0.9815,63; 65; 68,Mũ-Logarit,D68,ReAct+Calculator,R01,"Cho $a>0,b>0$ thỏa mãn $\log_{3a+2b+1}(9a^2+b^2+1)+\log_{6ab+1}(3a+2b+1)=2$. Giá trị của $a+2b$ bằng
+
+A. $6$.
+B. $9$.
+C. $\frac72$.
+D. $\frac52$.",C,63,C,896,12,model_finished,Đúng
+76,VD-006,Mũ–Logarit,64,0.9995,64; 68; 65,Mũ-Logarit,D69,ReAct+Calculator,G02,"Cho phương trình $5^x+m=\log_5(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\in(-20;20)$ để phương trình đã cho có nghiệm?
+
+A. $20$.
+B. $19$.
+C. $9$.
+D. $21$.",B,64,B,609,8,model_finished,Đúng
+85,VD-015,Mũ–Logarit,73,0.9999,73; 74; 43,Mũ-Logarit,D79,ReAct+Calculator,D79,"Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 728 số nguyên $y$ thỏa mãn $\log_4(x^2+y)\ge\log_3(x+y)$?
+
+A. $59$.
+B. $58$.
+C. $116$.
+D. $115$.",C,73,C,950,13,model_finished,Đúng
+88,VD-018,Số phức,123,0.9997,123; 122; 124,Số phức,D35,ReAct+Calculator,SP_D35,"Có bao nhiêu số phức $z$ thỏa mãn $|z+3i|=\sqrt{13}$ và $\frac{z}{z+2}$ là số thuần ảo?
+
+A. Vô số.
+B. $2$.
+C. $0$.
+D. $1$.",D,123,D,714,17,model_ket_thuc,Đúng
+89,VD-019,Số phức,126,1.0,126; 128; 125,Số phức,D38,ReAct+Calculator,SP_D38,"Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-4-i)+2i=(5-i)z$?
+
+A. $2$.
+B. $3$.
+C. $1$.
+D. $4$.",B,126,B,1437,30,model_ket_thuc,Đúng
+92,VD-022,Số phức,132,0.9697,132; 131; 130,Số phức,D44,ReAct+Calculator,SP_D44,"Xét các số phức $z$ thỏa mãn $|z|=\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\frac{4+iz}{1+z}$ là một đường tròn có bán kính bằng
+
+A. $\sqrt{34}$.
+B. $26$.
+C. $34$.
+D. $\sqrt{26}$.",A,132,A,930,15,model_ket_thuc,Đúng
+95,VD-025,Số phức,135,0.9905,135; 134; 133,Số phức,D47,ReAct+Calculator,SP_D47,"Trên tập hợp số phức, xét phương trình $z^2-2(m+1)z+m^2=0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có nghiệm $z_0$ thỏa mãn $|z_0|=7$?
+
+A. $2$.
+B. $3$.
+C. $1$.
+D. $4$.",B,135,B,1081,21,model_ket_thuc,Đúng
+96,VD-026,Số phức,141,0.9968,141; 131; 140,Số phức,D53,ReAct+Calculator,SP_D53,"Xét các số phức $z,w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\overline{w}-6-8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng
+
+A. $\frac{\sqrt{221}}5$.
+B. $\sqrt5$.
+C. $3$.
+D. $\frac{\sqrt{29}}5$.",D,141,D,320,9,model_ket_thuc,Đúng
+98,VD-028,Số phức,136,0.9999,136; 137; 138,Số phức,D48,ReAct+Calculator,SP_D48,"Trên tập hợp số phức, xét phương trình $z^2-4az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?
+
+A. $3$.
+B. $2$.
+C. $1$.
+D. $4$.",A,136,A,886,16,model_ket_thuc,Đúng
