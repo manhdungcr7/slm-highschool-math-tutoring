@@ -1,0 +1,19 @@
+== 1. Benchmark v2
+v2 questions with the same four options as their v1 question: 100.0%
+SVM on full text                     : benchmark v2 2070/2070 | 93 questions 61/93
+SVM on formulas only                 : benchmark v2 2064/2070 | 93 questions 52/93
+SVM on words only (formulas removed) : benchmark v2 1125/2070 | 93 questions 54/93
+SVM on stem only (no options)        : benchmark v2 2009/2070 | 93 questions 66/93
+SVM on LaTeX normalised              : benchmark v2 2070/2070 | 93 questions 68/93
+
+== 2. The 93 real-world questions by LaTeX style
+training questions (train split, 141 types) in the MathType style: 1410/12267, in 21 types
+benchmark v2 questions in the MathType style: 46/2070
+MathType style  (54 questions): Naive Bayes 23.0, Linear SVM 23.0, TextCNN 28.0, BiLSTM 33.7, XLM-RoBERTa 20.0, Qwen3-0.6B 41.0, Qwen3-4B 46.0  (mean over the seeds)
+other           (39 questions): Naive Bayes 37.0, Linear SVM 38.0, TextCNN 33.7, BiLSTM 36.0, XLM-RoBERTa 35.3, Qwen3-0.6B 36.0, Qwen3-4B 39.0  (mean over the seeds)
+SVM wrong: most frequent predicted types [(49, 10), (56, 4), (34, 3), (6, 2), (18, 2)]
+Dạng 49 training questions with \left: 71/87
+
+== 3. The cause: the SVM with the LaTeX written one way
+SVM, full text       : 93 questions 61/93 | MathType style 23/54 | other 38/39
+SVM, LaTeX normalised: 93 questions 68/93 | MathType style 31/54 | other 37/39
