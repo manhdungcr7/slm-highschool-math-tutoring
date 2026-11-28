@@ -13,9 +13,10 @@ Asks the Qwen3-4B router model (Qwen3-4B + the type-classification LoRA of `mode
 - **Settings:** the routing of that run is kept; the solving code is the pipeline's (`SETUP`, `ENGINE`, `SOLVE` of
   `scripts/pipeline/pipeline_cells.py`, verbatim): the prompt (md5 checked), Calculator, ReAct loop, sampling parameters and
   answer extraction of every dạng's final experiment notebook. The only change is the model given to the vLLM engine.
-- **Models:** both are run in the notebook, one after the other, each in its own process: the merged router model first,
-  then the original Qwen3-4B again under the same conditions (same installs, same 30 questions). The merge runs on the CPU
+- **Models:** only the merged router model is run (in its own process). It is compared with the answers and full
+  solutions of the original Qwen3-4B in the pipeline run of 2026-10-16, kept in `cau_hoi_30.csv`. The merge runs on the CPU
   in float32 and is saved in float16; before saving, the merged model must answer a type question as `Dạng 1: ...`.
 - **Output:** `router_solver_ket_qua.zip`: `so_sanh_30_cau.csv` (per question: answer, right or wrong, tokens, tool calls,
-  stop reason of both models, and of the run of 2026-10-16), `loi_giai_2_mo_hinh.csv` (the full answers), `bao_cao.txt`.
+  stop reason of the router model and of the original Qwen3-4B on 2026-10-16), `loi_giai_2_mo_hinh.csv` (the full
+  answers of both, side by side), `bao_cao.txt`.
 - **Check without GPU:** `python scripts/pipeline/dry_run_router_solver.py` (fake vLLM; checks the plumbing only).

@@ -37,13 +37,13 @@ exec(open(os.path.join(HERE, "dry_run_pipeline.py"), encoding="utf-8").read().sp
 import build_router_solver_notebook as B  # noqa: E402
 
 solve_py = B.build_solve_py()
-for name in ("qwen3_4b_router_lora", "qwen3_4b_goc"):
+for name in ("qwen3_4b_router_lora",):
     os.environ.update(SOLVER_MODEL=name, RS_BUNDLE_DIR=BUNDLE, RS_WORK_DIR=os.path.join(OUT_DIR, name))
     exec(compile(solve_py, "<solve>", "exec"), {"__name__": "__main__"})
 
 import pandas as pd  # noqa: E402
 
-g = dict(os=os, pd=pd, shutil=shutil, OUT_DIR=OUT_DIR, RUN_MODELS=["qwen3_4b_router_lora", "qwen3_4b_goc"],
+g = dict(os=os, pd=pd, shutil=shutil, OUT_DIR=OUT_DIR, RUN_MODELS=["qwen3_4b_router_lora"],
          plan=pd.read_csv(os.path.join(BUNDLE, "cau_hoi_30.csv"), encoding="utf-8-sig"))
 exec(compile(B.COMPARE.replace("'/kaggle/working/router_solver_ket_qua'", "os.path.join(OUT_DIR, '..', 'rs_zip_dry')"),
              "<compare>", "exec"), g)

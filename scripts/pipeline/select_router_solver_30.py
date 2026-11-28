@@ -42,10 +42,11 @@ def main():
     zs_ml = round_robin(zs[zs.topic != "Số phức"], "dang_dung", 15 - len(zs_sp))
     picked = pd.concat([react, zs_sp, zs_ml]).sort_values("STT")
     cols = ["STT", "id", "topic", "dang_du_doan", "do_tin_cay", "top3", "chu_de_du_doan", "ma_du_lieu", "cach_giai", "unit",
-            "de_bai_mcq", "dap_an_dung", "dang_dung", "model_chon", "token", "so_luot_goi_tool", "ly_do_dung", "ket_qua"]
+            "de_bai_mcq", "dap_an_dung", "dang_dung", "model_chon", "token", "so_luot_goi_tool", "ly_do_dung", "ket_qua", "loi_giai"]
     picked = picked[cols].rename(columns={"model_chon": "goc_20261016_chon", "token": "goc_20261016_token",
                                           "so_luot_goi_tool": "goc_20261016_tool", "ly_do_dung": "goc_20261016_ly_do_dung",
-                                          "ket_qua": "goc_20261016_ket_qua"})
+                                          "ket_qua": "goc_20261016_ket_qua",
+                                          "loi_giai": "goc_20261016_loi_giai"})
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     picked.to_csv(OUT, index=False, encoding="utf-8-sig")
     print(f"pool: {len(pool)} ({(pool.cach_giai == 'ReAct+Calculator').sum()} ReAct, {(pool.cach_giai == 'zero-shot').sum()} zero-shot)")

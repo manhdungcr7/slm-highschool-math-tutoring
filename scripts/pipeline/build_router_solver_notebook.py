@@ -12,9 +12,8 @@ Purpose: only to observe how a model fine-tuned for type classification answers 
 - The solving code is the pipeline's, taken verbatim from scripts/pipeline/pipeline_cells.py (SETUP, ENGINE, SOLVE): the
   code of every dạng's final experiment notebook, its prompt (md5 checked), Calculator, ReAct loop, sampling parameters,
   answer extraction. The only change is the model given to the vLLM engine.
-- Both models are run in this notebook, one after the other, each in its own process (same installs, same batch of 30
-  questions), so the original Qwen3-4B is re-run under exactly the same conditions; the answers of 2026-10-16 are kept
-  beside them for reference.
+- Only the router model is run; it is compared with the answers and full solutions of the original Qwen3-4B in the
+  pipeline run of 2026-10-16 (kept in cau_hoi_30.csv). The solving runs in its own process.
 """
 import json
 import os
@@ -45,9 +44,9 @@ Qwen3-4B gốc.
 - **Giữ nguyên mọi thiết lập của pipeline**: mỗi câu dùng đúng dạng đã được định tuyến trong lần chạy đó, đúng prompt (kiểm tra
   md5), Calculator, vòng lặp ReAct, tham số sinh và cách trích đáp án của notebook thí nghiệm cuối cùng của dạng đó (mã chép
   nguyên văn từ pipeline). **Chỉ thay mô hình** trong engine vLLM.
-- Hai mô hình được chạy lần lượt trong cùng notebook, mỗi mô hình một tiến trình riêng:
-  1. `qwen3_4b_router_lora`: Qwen3-4B gộp (merge) adapter LoRA xác định dạng (`models/router_lora_qwen3_4b`);
-  2. `qwen3_4b_goc`: Qwen3-4B gốc, chạy lại trong cùng điều kiện (cùng phiên bản thư viện, cùng 30 câu) để so sánh công bằng.
+- Mô hình được chạy: `qwen3_4b_router_lora`, tức Qwen3-4B gộp (merge) adapter LoRA xác định dạng
+  (`models/router_lora_qwen3_4b`). Để so sánh, dùng đáp án và lời giải của Qwen3-4B gốc trong lần chạy pipeline ngày
+  2026-10-16 (đi kèm trong `cau_hoi_30.csv`).
 - Dữ liệu, mã các dạng và adapter tự tải từ GitHub (commit cố định, có kiểm tra mã băm): không cần gắn Dataset.
 
 ## Cách chạy
@@ -55,15 +54,15 @@ Qwen3-4B gốc.
 1. **Settings**: Accelerator = **GPU T4 x2**; **Internet = On**.
 2. **Save Version → Save & Run All (Commit)**.
 3. Kết quả trong **Output**: `router_solver_ket_qua.zip`, gồm `so_sanh_30_cau.csv` (mỗi câu một dòng: đáp án, đúng/sai, số
-   token, số lần gọi công cụ, lý do dừng của hai mô hình), `loi_giai_2_mo_hinh.csv` (toàn bộ lời giải), `bao_cao.txt`, và thư
-   mục kết quả gốc của từng mô hình.
+   token, số lần gọi công cụ, lý do dừng của mô hình đã tinh chỉnh và của Qwen3-4B gốc ngày 2026-10-16),
+   `loi_giai_2_mo_hinh.csv` (toàn văn lời giải của hai mô hình đặt cạnh nhau), `bao_cao.txt`, và thư mục kết quả gốc.
 '''
 
 CONFIG = r'''
 import os, re, sys, json, time, hashlib, shutil, subprocess, urllib.request
 import pandas as pd
 
-RUN_MODELS = ['qwen3_4b_router_lora', 'qwen3_4b_goc']     # bỏ 'qwen3_4b_goc' nếu chỉ muốn chạy mô hình đã tinh chỉnh
+RUN_MODELS = ['qwen3_4b_router_lora']     # Qwen3-4B gốc: dùng kết quả của lần chạy pipeline ngày 2026-10-16
 REPO = 'manhdungcr7/slm-highschool-math-tutoring'
 COMMIT = '__COMMIT__'
 RAW = f'https://raw.githubusercontent.com/{REPO}/{COMMIT}/'
@@ -179,6 +178,7 @@ res = {n: pd.read_csv(os.path.join(OUT_DIR, n, 'ket_qua.csv'), encoding='utf-8-s
 cmp = plan[['STT', 'id', 'topic', 'cach_giai', 'unit', 'ma_du_lieu', 'dang_dung', 'dap_an_dung',
             'goc_20261016_chon', 'goc_20261016_ket_qua', 'goc_20261016_token', 'goc_20261016_tool']].copy()
 sols = cmp[['STT', 'id', 'cach_giai', 'unit', 'dap_an_dung']].copy()
+sols['goc_20261016_loi_giai'] = plan.set_index('STT').loc[cmp.STT, 'goc_20261016_loi_giai'].values
 for n, r in res.items():
     r = r.set_index('STT').loc[cmp.STT]
     text = r['loi_giai'].astype(str)
@@ -198,6 +198,9 @@ lines = []
 def out(s=''):
     print(s); lines.append(str(s))
 out('Qwen3-4B gốc ngày 2026-10-16: 30/30 đúng (tiêu chí chọn câu).')
+for k, g in cmp.groupby('cach_giai'):
+    out(f"{'qwen3_4b_goc_20261016':22s} {k:18s} token trung vị {int(g.goc_20261016_token.median())} | "
+        f"gọi công cụ trung bình {g.goc_20261016_tool.mean():.1f}")
 for n in RUN_MODELS:
     for k, g in cmp.groupby('cach_giai'):
         vc = g[f'{n}_ket_qua'].value_counts().to_dict()
@@ -206,7 +209,7 @@ for n in RUN_MODELS:
             f"đóng </think> {int(g[f'{n}_dong_think'].sum())}/{len(g)}")
     out(f"{n:22s} lý do dừng: {cmp[f'{n}_ly_do_dung'].value_counts().to_dict()}")
 out()
-show = ['id', 'cach_giai', 'unit', 'dap_an_dung'] + [f'{n}_{c}' for n in RUN_MODELS for c in ('chon', 'token', 'tool')]
+show = ['id', 'cach_giai', 'unit', 'dap_an_dung', 'goc_20261016_chon', 'goc_20261016_token', 'goc_20261016_tool'] + [f'{n}_{c}' for n in RUN_MODELS for c in ('chon', 'token', 'tool')]
 out(cmp[show].to_string(index=False))
 open(os.path.join(OUT_DIR, 'bao_cao.txt'), 'w', encoding='utf-8').write('\n'.join(lines))
 print('\nSaved:', shutil.make_archive('/kaggle/working/router_solver_ket_qua', 'zip', OUT_DIR))
