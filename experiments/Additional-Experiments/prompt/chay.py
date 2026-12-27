@@ -7,10 +7,12 @@ import sympy as sp
 import may_tinh_a, may_tinh_b                # may_tinh_b tạo tiến trình con trước khi CUDA khởi tạo
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get('CP_OUT', './ket_qua'); QUICK = os.environ.get('CP_QUICK', '0') == '1'
-MODEL = 'Qwen/Qwen3-4B'
+MODEL = os.environ.get('CP_MODEL', 'Qwen/Qwen3-4B')      # đổi mô hình cho thí nghiệm lựa chọn mô hình
+KHONG_SUY_LUAN = 'Llama-3.2' in MODEL                  # mô hình không có phần suy luận <think> riêng
 TEMPERATURE, TOP_P, TOP_K, SEED = 0.6, 0.95, 20, 42      # cấu hình của Zero-shot, dùng cho mọi thiết lập
 # CP_THAM_SO: danh sách cấu hình "temperature/presence_penalty/seed" cách nhau bởi dấu phẩy, mỗi cấu hình lưu vào một thư mục con riêng
 THAM_SO = [(float(a), float(b), int(c)) for a, b, c in (x.split('/') for x in os.environ.get('CP_THAM_SO', '').split(',') if x)]
+CHI_CUOI = None
 CAU_HINH = dict(temperature=TEMPERATURE, presence_penalty=0.0, seed=SEED)
 MAX_NEW_TOKENS, MAX_MODEL_LEN = 9216, 24576
 CO_CONG_CU = {'cong_cu', 'vi_du_cong_cu', 'huong_dan_cong_cu', 'react_calculator'}
@@ -34,6 +36,18 @@ def tinh(may, bt):
     try: return may.tinh(bt)
     except QuaGio: return None, 'computation timed out (the expression is too complex). Try a different, smaller step instead'
     finally: signal.alarm(0); signal.signal(signal.SIGALRM, cu)
+
+ZERO_SHOT = r'''Bạn hãy giải bài toán trắc nghiệm sau đây.
+
+Yêu cầu trình bày:
+- Giải chi tiết từng bước bằng tiếng Việt.
+- Viết dưới dạng Markdown, dùng LaTeX cho công thức toán (đặt công thức trong dấu $...$).
+- Không xuống dòng quá nhiều lần trong một biểu thức (ví dụ ngoặc vuông, phân số) vì sẽ khó đọc.
+- Sau khi giải xong, kết luận rõ ràng ở dòng cuối cùng: "Đáp án đúng: X" (X là A, B, C hoặc D).
+
+Đề bài:
+{de_bai}
+'''
 
 def lay_dap_an(text):
     """Phương án được kết luận sau </think>; chưa đóng </think> thì chưa có kết luận (KXĐ)."""
@@ -59,9 +73,12 @@ class Cau:
 def chuan_bi(s, tok, SP):
     """Lượt sinh kế tiếp của một câu, hoặc None nếu đã hết token."""
     if s.xong: return None
-    ids = tok(s.prompt + s.text, add_special_tokens=False).input_ids; n = min(MAX_NEW_TOKENS - s.tok, MAX_MODEL_LEN - len(ids) - 8)
+    if not hasattr(s, 'dau'): s.dau = list(tok(s.prompt, add_special_tokens=False).input_ids)          # prompt chỉ tách token một lần
+    ids = s.dau + list(tok(s.text, add_special_tokens=False).input_ids if s.text else []); n = min(MAX_NEW_TOKENS - s.tok, MAX_MODEL_LEN - len(ids) - 8)
     if n <= 0: s.xong, s.ly_do = True, 'het_token'; return None
-    return ids, SP(**CAU_HINH, top_p=TOP_P, top_k=TOP_K, max_tokens=n, stop=[STOP] if s.cc and not s.chot else None)
+    p = SP(**CAU_HINH, top_p=TOP_P, top_k=TOP_K, max_tokens=n, stop=[STOP] if s.cc and not s.chot else None)
+    if CHI_CUOI is not None: p.output_kind = CHI_CUOI         # chỉ nhận kết quả khi xong lượt, không nhận từng token
+    return ids, p
 
 def nhan(s, o):
     """Ghi nhận một lượt sinh; nếu mô hình gọi công cụ thì tính và nối kết quả vào lời giải."""
@@ -83,25 +100,32 @@ def nhan(s, o):
 
 def giai(cau, llm, tok, SP):
     """Mỗi câu chạy độc lập: xong một lượt thì gửi ngay lượt kế tiếp, không chờ các câu khác, nên GPU luôn có việc."""
-    may, cho, dem, t0, bao = llm.llm_engine, {}, 0, time.time(), time.time()
+    may, cho, dem, t0, bao = llm.llm_engine, {}, 0, time.time(), time.time(); hang = list(cau)[::-1]; vao = lai = luot = 0
+    # số câu chạy cùng lúc: quá nhiều thì bộ nhớ đệm bị đẩy ra, GPU phải đọc lại prompt; câu không dùng công cụ chỉ có một lượt nên không giới hạn
+    CUNG_LUC = int(os.environ.get('CP_CUNG_LUC', '64')) if any(s.cc for s in cau) else len(cau)
     def gui(s):
         nonlocal dem
         v = chuan_bi(s, tok, SP)
-        if v: dem += 1; cho[str(dem)] = s; may.add_request(str(dem), {'prompt_token_ids': list(v[0])}, v[1])
-    for s in cau: gui(s)
-    while cho:
+        if v: dem += 1; cho[str(dem)] = s; may.add_request(str(dem), {'prompt_token_ids': v[0]}, v[1])
+    while cho or hang:
+        while hang and len(cho) < CUNG_LUC: gui(hang.pop())
         for o in may.step():
-            if o.finished: s = cho.pop(str(o.request_id)); nhan(s, o.outputs[0]); gui(s)
-        if time.time() - bao > 60: bao = time.time(); print(f'   {bao-t0:.0f} s: xong {sum(s.xong for s in cau)}/{len(cau)} cau, {sum(s.tok for s in cau)/(bao-t0):.0f} token/giay', flush=True)
+            if o.finished:
+                luot += 1; vao += len(getattr(o, 'prompt_token_ids', None) or []); lai += getattr(o, 'num_cached_tokens', None) or 0
+                s = cho.pop(str(o.request_id)); nhan(s, o.outputs[0]); gui(s)
+        if time.time() - bao > 60:
+            bao = time.time(); print(f'   {bao-t0:.0f} s: xong {sum(s.xong for s in cau)}/{len(cau)} cau, {sum(s.tok for s in cau)/(bao-t0):.0f} token/giay, {luot/(bao-t0):.1f} luot/giay, dung lai {100*lai/max(vao,1):.0f}% dau vao', flush=True)
 
 def main():
     from transformers import AutoTokenizer
     from vllm import LLM, SamplingParams
+    from vllm.sampling_params import RequestOutputKind
+    global CHI_CUOI; CHI_CUOI = RequestOutputKind.FINAL_ONLY
     import torch, vllm
     prompts = json.load(open(f'{HERE}/prompts.json', encoding='utf-8')); cau_hoi = json.load(open(f'{HERE}/cau_hoi_810.json', encoding='utf-8'))
     tok = AutoTokenizer.from_pretrained(MODEL); g = torch.cuda.device_count()
     llm = LLM(model=MODEL, tensor_parallel_size=2 if g >= 2 else 1, dtype='float16', max_model_len=MAX_MODEL_LEN,
-              gpu_memory_utilization=0.90, enforce_eager=True, seed=SEED)
+              gpu_memory_utilization=0.90, enforce_eager=os.environ.get('CP_EAGER', '0') == '1', seed=SEED)
     print('vLLM', vllm.__version__, '| GPU', g, '| quick', QUICK, '|', THIET_LAP, flush=True)
     for t, p, sd in THAM_SO or [(TEMPERATURE, 0.0, SEED)]:
         CAU_HINH.update(temperature=t, presence_penalty=p, seed=sd)
@@ -121,12 +145,15 @@ def mot_cau_hinh(OUT, llm, tok, SamplingParams, prompts, cau_hoi):
         t0 = time.time(); ds = []
         for tl, d in viec:
             for q in [q for q in cau_hoi if q['dang'] == d][:1 if QUICK else None]:
-                de = prompts[str(d)][tl].replace('{de_bai}', q['de_bai'].strip())
-                c = Cau(q, tok.apply_chat_template([{'role': 'user', 'content': de}], tokenize=False, add_generation_prompt=True, enable_thinking=True), tl in CO_CONG_CU, tl)
+                de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', q['de_bai'].strip())
+                p = tok.apply_chat_template([{'role': 'user', 'content': de}], tokenize=False, add_generation_prompt=True, enable_thinking=True)
+                if tl in CO_CONG_CU and p.rstrip().endswith('<think>'): p = p.rstrip()[:-len('<think>')]      # lời giải ReAct tự mở thẻ <think>
+                c = Cau(q, p, tl in CO_CONG_CU, tl)
                 c.tl = tl; ds.append(c)
         giai(ds, llm, tok, SamplingParams); giay = time.time() - t0; r = []
         for s in ds:
             c = lay_dap_an(s.text)
+            if not c and KHONG_SUY_LUAN and not s.cc: c = lay_dap_an('</think>' + s.text)
             r.append(dict(thiet_lap=s.tl, stt=s.q['stt'], dang=s.q['dang'], loai_so=s.q['loai_so'], dap_an=s.q['dap_an'], chon=c, ket_qua='KXĐ' if not c else 'Đúng' if c == s.q['dap_an'] else 'Sai',
                           token=s.tok, luot_goi=s.calls, luot_loi=s.loi, ly_do_dung=s.ly_do, nhat_ky=' | '.join(s.nhat_ky), loi_giai=s.text))
         df = pd.DataFrame(r)
