@@ -6,8 +6,8 @@
 |---|---|
 | `classification/` | Predicted type of every question, for four fine-tuned SLMs with two scoring rules (`du_doan_tong`: sum of the label log-probability, `du_doan_trung_binh`: mean per token), BM25 and fine-tuned bge-m3 |
 | `prompt_settings/` | Qwen3-4B, 810 questions of 9 Complex Numbers types, temperature 0.6, no presence penalty, seed 42. `solutions.zip` has the full solutions |
-| `sampling_parameters/` | ReAct-Calculator on the same 810 questions with other temperatures and presence penalties. Temperature 0.6 without penalty is `prompt_settings/react_calculator.csv` |
-| `model_selection/` | Three other SLMs on 90 questions (10 per type), temperature 0.6, presence penalty 1.2, seed 42 |
+| `sampling_parameters/` | ReAct-Calculator on the same 810 questions with other temperatures and presence penalties. Temperature 0.6 without penalty is `prompt_settings/react_calculator.csv`. `zero_shot_t0.6_p1.2_s42.csv` is Zero-shot with the penalty |
+| `model_selection/` | Three other SLMs, and Qwen3-4B Zero-shot, on 90 questions (10 per type), temperature 0.6, presence penalty 1.2, seed 42. ReAct-Calculator of Qwen3-4B on these questions is part of `sampling_parameters/t0.6_p1.2_s42.csv` |
 | `full_pipeline/` | The 93 exam questions. `predicted_types.csv` has the type given by each router (`dang_dung` is the true type), `solutions_by_question_and_type.csv` the Qwen3-4B solution for each question and type |
 
 Names of the prompt settings: `huong_dan` = solving guidance, `vi_du` = worked example of the same type, `vi_du_chung` = generic
