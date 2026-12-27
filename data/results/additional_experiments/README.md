@@ -15,4 +15,4 @@ worked example, `cong_cu` = Calculator (with the generic example unless stated),
 type and Calculator.
 
 In these runs the questions of `prompt_settings`, `sampling_parameters` and `model_selection` had `\r\n` line breaks, while the main
-runs (`so_phuc/`, 810/810 at temperature 0.3 and presence penalty 1.2) had `\n`. `chay.py` now always uses `\n`.
+runs (`so_phuc/`, 810/810 at temperature 0.3 and presence penalty 1.2) had `\n`. `chay.py` now always uses `\n`, as do the two Qwen3-4B Zero-shot files at penalty 1.2.
