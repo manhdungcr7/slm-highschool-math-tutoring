@@ -4,8 +4,8 @@ Both notebooks download this folder from the repository, so nothing has to be up
 
 | Notebook | Runs on | Experiments |
 |---|---|---|
-| `KLTN_Kaggle.ipynb` | Kaggle, GPU T4 x2 | Everything, chosen by the list `PHAN` in the first cell: 1, 4, 5 sampling parameters of ReAct-Calculator (temperature 0.3 / 0.6, presence penalty 0 / 1.2, seeds 42, 1, 2); 2 one prompt setting (guidance + generic example + Calculator); 3 the whole pipeline on the 93 real-world questions with the type predicted by Qwen3-4B; 6 fine-tuned bge-m3; 7, 8 label scoring of the 12860 test questions with the Qwen3-4B and Qwen3-0.6B routers |
-| `KLTN_Colab.ipynb` | Colab, A100 or L4 | Parts 6, 7 and 8; parts 1 to 5 with `CA_PHAN_KAGGLE = True` |
+| `KLTN_Kaggle.ipynb` | Kaggle, GPU T4 x2 | Everything, chosen by the list `PHAN` in the first cell: 1, 4, 5 sampling parameters of ReAct-Calculator (temperature 0.3 / 0.6, presence penalty 0 / 1.2, seeds 42, 1, 2); 2 one prompt setting (guidance + generic example + Calculator); 3 the whole pipeline on the 93 real-world questions with the type predicted by Qwen3-4B; 6 fine-tuned bge-m3; 7, 8 label scoring of the 12860 test questions with the Qwen3-4B and Qwen3-0.6B routers; 9, 10 the same LoRA fine-tuning and scoring for Llama-3.2-3B and DeepSeek-R1-Distill-Qwen-1.5B |
+| `KLTN_Colab.ipynb` | Colab, A100, L4 or T4 | The same parts, results saved to Google Drive |
 
 | Folder | What it is |
 |---|---|
