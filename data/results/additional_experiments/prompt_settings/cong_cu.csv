@@ -1,0 +1,811 @@
+﻿thiet_lap,stt,dang,loai_so,dap_an,chon,ket_qua,token,luot_goi,luot_loi,ly_do_dung
+cong_cu,3061,123,Số hữu tỉ,A,A,Đúng,748,7,0,ket_thuc
+cong_cu,3062,123,Số hữu tỉ,B,B,Đúng,1466,25,22,het_luot_goi
+cong_cu,3063,123,Số hữu tỉ,B,B,Đúng,858,6,1,ket_thuc
+cong_cu,3064,123,Số hữu tỉ,A,A,Đúng,1239,11,0,ket_thuc
+cong_cu,3065,123,Số hữu tỉ,B,B,Đúng,2097,6,0,ket_thuc
+cong_cu,3066,123,Số hữu tỉ,B,B,Đúng,7242,25,20,het_luot_goi
+cong_cu,3067,123,Số hữu tỉ,C,C,Đúng,1655,5,0,ket_thuc
+cong_cu,3068,123,Số hữu tỉ,C,C,Đúng,3408,10,0,ket_thuc
+cong_cu,3069,123,Số hữu tỉ,D,D,Đúng,1995,25,21,het_luot_goi
+cong_cu,3070,123,Số hữu tỉ,D,D,Đúng,1961,25,0,het_luot_goi
+cong_cu,3071,123,Số hữu tỉ,B,B,Đúng,1885,25,16,het_luot_goi
+cong_cu,3072,123,Số hữu tỉ,D,D,Đúng,1960,10,1,ket_thuc
+cong_cu,3073,123,Số hữu tỉ,D,C,Sai,1774,25,25,het_luot_goi
+cong_cu,3074,123,Số hữu tỉ,D,D,Đúng,1682,25,0,het_luot_goi
+cong_cu,3075,123,Số hữu tỉ,C,C,Đúng,1865,25,20,het_luot_goi
+cong_cu,3076,123,Số hữu tỉ,D,C,Sai,4451,25,20,het_luot_goi
+cong_cu,3077,123,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+cong_cu,3078,123,Số hữu tỉ,C,C,Đúng,1778,25,16,het_luot_goi
+cong_cu,3079,123,Số hữu tỉ,B,B,Đúng,2587,4,1,ket_thuc
+cong_cu,3080,123,Số hữu tỉ,B,B,Đúng,1873,25,0,het_luot_goi
+cong_cu,3081,123,Số hữu tỉ,D,D,Đúng,845,12,0,ket_thuc
+cong_cu,3082,123,Số hữu tỉ,D,D,Đúng,7654,0,0,ket_thuc
+cong_cu,3083,123,Số hữu tỉ,C,C,Đúng,1562,25,16,het_luot_goi
+cong_cu,3084,123,Số hữu tỉ,C,C,Đúng,5767,25,0,het_luot_goi
+cong_cu,3085,123,Số hữu tỉ,B,B,Đúng,3969,25,20,het_luot_goi
+cong_cu,3086,123,Số hữu tỉ,D,D,Đúng,4904,9,0,ket_thuc
+cong_cu,3087,123,Số hữu tỉ,B,C,Sai,1683,17,1,ket_thuc
+cong_cu,3088,123,Số hữu tỉ,B,B,Đúng,5846,2,0,ket_thuc
+cong_cu,3089,123,Số hữu tỉ,B,B,Đúng,1460,25,22,het_luot_goi
+cong_cu,3090,123,Số hữu tỉ,B,B,Đúng,2533,19,0,ket_thuc
+cong_cu,3031,123,Số nguyên,A,A,Đúng,8265,4,0,ket_thuc
+cong_cu,3032,123,Số nguyên,C,C,Đúng,5174,8,0,ket_thuc
+cong_cu,3033,123,Số nguyên,C,C,Đúng,4340,17,2,ket_thuc
+cong_cu,3034,123,Số nguyên,B,C,Sai,8254,12,0,ket_thuc
+cong_cu,3035,123,Số nguyên,B,B,Đúng,7655,1,0,ket_thuc
+cong_cu,3036,123,Số nguyên,C,C,Đúng,4718,4,1,ket_thuc
+cong_cu,3037,123,Số nguyên,D,D,Đúng,1841,8,0,ket_thuc
+cong_cu,3038,123,Số nguyên,D,D,Đúng,4792,1,0,ket_thuc
+cong_cu,3039,123,Số nguyên,C,C,Đúng,2609,25,22,het_luot_goi
+cong_cu,3040,123,Số nguyên,C,C,Đúng,1709,10,0,ket_thuc
+cong_cu,3041,123,Số nguyên,B,C,Sai,1396,25,0,het_luot_goi
+cong_cu,3042,123,Số nguyên,A,,KXĐ,9216,0,0,het_token
+cong_cu,3043,123,Số nguyên,D,D,Đúng,7681,25,23,het_luot_goi
+cong_cu,3044,123,Số nguyên,C,C,Đúng,1578,25,1,het_luot_goi
+cong_cu,3045,123,Số nguyên,B,C,Sai,3297,25,25,het_luot_goi
+cong_cu,3046,123,Số nguyên,C,C,Đúng,1968,5,0,ket_thuc
+cong_cu,3047,123,Số nguyên,B,B,Đúng,4496,2,0,ket_thuc
+cong_cu,3048,123,Số nguyên,B,B,Đúng,8454,4,0,ket_thuc
+cong_cu,3049,123,Số nguyên,C,C,Đúng,3780,25,0,het_luot_goi
+cong_cu,3050,123,Số nguyên,A,A,Đúng,3028,7,0,ket_thuc
+cong_cu,3051,123,Số nguyên,C,B,Sai,5117,10,0,ket_thuc
+cong_cu,3052,123,Số nguyên,C,C,Đúng,2283,19,2,ket_thuc
+cong_cu,3053,123,Số nguyên,A,A,Đúng,1133,7,0,ket_thuc
+cong_cu,3054,123,Số nguyên,A,C,Sai,2490,25,21,het_luot_goi
+cong_cu,3055,123,Số nguyên,B,C,Sai,1204,11,1,ket_thuc
+cong_cu,3056,123,Số nguyên,D,B,Sai,7714,4,2,ket_thuc
+cong_cu,3057,123,Số nguyên,C,C,Đúng,1641,12,0,ket_thuc
+cong_cu,3058,123,Số nguyên,A,C,Sai,1797,25,13,het_luot_goi
+cong_cu,3059,123,Số nguyên,D,B,Sai,3112,10,3,ket_thuc
+cong_cu,3060,123,Số nguyên,D,,KXĐ,9216,0,0,het_token
+cong_cu,3091,123,Số vô tỉ,C,A,Sai,907,5,1,ket_thuc
+cong_cu,3092,123,Số vô tỉ,B,B,Đúng,2143,25,8,het_luot_goi
+cong_cu,3093,123,Số vô tỉ,C,C,Đúng,3899,3,0,ket_thuc
+cong_cu,3094,123,Số vô tỉ,A,C,Sai,1772,25,14,het_luot_goi
+cong_cu,3095,123,Số vô tỉ,B,B,Đúng,2377,4,0,ket_thuc
+cong_cu,3096,123,Số vô tỉ,D,D,Đúng,1998,25,23,het_luot_goi
+cong_cu,3097,123,Số vô tỉ,B,B,Đúng,1729,25,9,het_luot_goi
+cong_cu,3098,123,Số vô tỉ,C,C,Đúng,1373,25,1,het_luot_goi
+cong_cu,3099,123,Số vô tỉ,C,C,Đúng,1315,25,2,het_luot_goi
+cong_cu,3100,123,Số vô tỉ,D,C,Sai,1399,25,14,het_luot_goi
+cong_cu,3101,123,Số vô tỉ,D,D,Đúng,6694,25,25,het_luot_goi
+cong_cu,3102,123,Số vô tỉ,D,B,Sai,2781,25,16,het_luot_goi
+cong_cu,3103,123,Số vô tỉ,D,C,Sai,1837,25,4,het_luot_goi
+cong_cu,3104,123,Số vô tỉ,A,A,Đúng,1520,25,2,het_luot_goi
+cong_cu,3105,123,Số vô tỉ,D,B,Sai,1007,15,0,ket_thuc
+cong_cu,3106,123,Số vô tỉ,A,A,Đúng,1101,14,3,ket_thuc
+cong_cu,3107,123,Số vô tỉ,A,A,Đúng,1440,25,1,het_luot_goi
+cong_cu,3108,123,Số vô tỉ,B,B,Đúng,1339,7,0,ket_thuc
+cong_cu,3109,123,Số vô tỉ,C,C,Đúng,2000,7,0,ket_thuc
+cong_cu,3110,123,Số vô tỉ,C,B,Sai,1268,25,0,het_luot_goi
+cong_cu,3111,123,Số vô tỉ,C,C,Đúng,1882,8,0,ket_thuc
+cong_cu,3112,123,Số vô tỉ,C,C,Đúng,2931,5,2,ket_thuc
+cong_cu,3113,123,Số vô tỉ,B,B,Đúng,3107,25,11,het_luot_goi
+cong_cu,3114,123,Số vô tỉ,A,A,Đúng,3655,9,2,ket_thuc
+cong_cu,3115,123,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+cong_cu,3116,123,Số vô tỉ,A,B,Sai,1358,25,0,het_luot_goi
+cong_cu,3117,123,Số vô tỉ,D,B,Sai,7410,9,0,ket_thuc
+cong_cu,3118,123,Số vô tỉ,C,C,Đúng,1366,25,23,het_luot_goi
+cong_cu,3119,123,Số vô tỉ,A,B,Sai,1110,25,2,het_luot_goi
+cong_cu,3120,123,Số vô tỉ,C,C,Đúng,2183,1,0,ket_thuc
+cong_cu,3331,126,Số hữu tỉ,C,B,Sai,3437,35,1,het_luot_goi
+cong_cu,3332,126,Số hữu tỉ,B,A,Sai,214,4,0,ket_thuc
+cong_cu,3333,126,Số hữu tỉ,C,B,Sai,3565,35,1,het_luot_goi
+cong_cu,3334,126,Số hữu tỉ,A,C,Sai,2934,35,33,het_luot_goi
+cong_cu,3335,126,Số hữu tỉ,D,A,Sai,419,8,0,ket_thuc
+cong_cu,3336,126,Số hữu tỉ,C,A,Sai,419,8,0,ket_thuc
+cong_cu,3337,126,Số hữu tỉ,A,C,Sai,3437,35,1,het_luot_goi
+cong_cu,3338,126,Số hữu tỉ,D,A,Sai,232,4,0,ket_thuc
+cong_cu,3339,126,Số hữu tỉ,D,A,Sai,216,4,0,ket_thuc
+cong_cu,3340,126,Số hữu tỉ,A,B,Sai,311,7,2,ket_thuc
+cong_cu,3341,126,Số hữu tỉ,D,B,Sai,3501,35,1,het_luot_goi
+cong_cu,3342,126,Số hữu tỉ,A,C,Sai,3503,35,1,het_luot_goi
+cong_cu,3343,126,Số hữu tỉ,B,A,Sai,184,3,0,ket_thuc
+cong_cu,3344,126,Số hữu tỉ,D,C,Sai,3437,35,1,het_luot_goi
+cong_cu,3345,126,Số hữu tỉ,B,C,Sai,3503,35,1,het_luot_goi
+cong_cu,3346,126,Số hữu tỉ,D,C,Sai,2934,35,33,het_luot_goi
+cong_cu,3347,126,Số hữu tỉ,D,A,Sai,217,4,0,ket_thuc
+cong_cu,3348,126,Số hữu tỉ,B,C,Sai,3503,35,1,het_luot_goi
+cong_cu,3349,126,Số hữu tỉ,B,A,Sai,228,4,0,ket_thuc
+cong_cu,3350,126,Số hữu tỉ,B,A,Sai,215,4,0,ket_thuc
+cong_cu,3351,126,Số hữu tỉ,B,A,Sai,214,4,0,ket_thuc
+cong_cu,3352,126,Số hữu tỉ,C,C,Đúng,3437,35,1,het_luot_goi
+cong_cu,3353,126,Số hữu tỉ,D,A,Sai,214,4,0,ket_thuc
+cong_cu,3354,126,Số hữu tỉ,D,B,Sai,3439,35,0,het_luot_goi
+cong_cu,3355,126,Số hữu tỉ,D,A,Sai,212,4,0,ket_thuc
+cong_cu,3356,126,Số hữu tỉ,A,B,Sai,216,4,0,ket_thuc
+cong_cu,3357,126,Số hữu tỉ,D,B,Sai,3437,35,1,het_luot_goi
+cong_cu,3358,126,Số hữu tỉ,A,C,Sai,2934,35,33,het_luot_goi
+cong_cu,3359,126,Số hữu tỉ,A,B,Sai,216,4,0,ket_thuc
+cong_cu,3360,126,Số hữu tỉ,B,A,Sai,371,5,1,ket_thuc
+cong_cu,3301,126,Số nguyên,B,C,Sai,2691,35,0,het_luot_goi
+cong_cu,3302,126,Số nguyên,B,C,Sai,2513,35,1,het_luot_goi
+cong_cu,3303,126,Số nguyên,D,A,Sai,367,8,0,ket_thuc
+cong_cu,3304,126,Số nguyên,A,C,Sai,2645,35,1,het_luot_goi
+cong_cu,3305,126,Số nguyên,B,C,Sai,2645,35,1,het_luot_goi
+cong_cu,3306,126,Số nguyên,D,C,Sai,2645,35,1,het_luot_goi
+cong_cu,3307,126,Số nguyên,A,B,Sai,192,4,0,ket_thuc
+cong_cu,3308,126,Số nguyên,D,A,Sai,367,8,0,ket_thuc
+cong_cu,3309,126,Số nguyên,A,B,Sai,1161,35,16,het_luot_goi
+cong_cu,3310,126,Số nguyên,B,A,Sai,184,4,0,ket_thuc
+cong_cu,3311,126,Số nguyên,D,D,Đúng,2632,35,0,het_luot_goi
+cong_cu,3312,126,Số nguyên,D,A,Sai,178,4,0,ket_thuc
+cong_cu,3313,126,Số nguyên,B,C,Sai,2645,35,1,het_luot_goi
+cong_cu,3314,126,Số nguyên,D,B,Sai,2555,35,0,het_luot_goi
+cong_cu,3315,126,Số nguyên,B,C,Sai,2645,35,1,het_luot_goi
+cong_cu,3316,126,Số nguyên,A,C,Sai,2643,35,1,het_luot_goi
+cong_cu,3317,126,Số nguyên,D,A,Sai,188,4,0,ket_thuc
+cong_cu,3318,126,Số nguyên,A,B,Sai,192,4,0,ket_thuc
+cong_cu,3319,126,Số nguyên,D,A,Sai,367,8,0,ket_thuc
+cong_cu,3320,126,Số nguyên,C,B,Sai,2645,35,1,het_luot_goi
+cong_cu,3321,126,Số nguyên,C,B,Sai,2691,35,0,het_luot_goi
+cong_cu,3322,126,Số nguyên,B,C,Sai,2555,35,0,het_luot_goi
+cong_cu,3323,126,Số nguyên,C,A,Sai,367,8,0,ket_thuc
+cong_cu,3324,126,Số nguyên,B,A,Sai,367,8,0,ket_thuc
+cong_cu,3325,126,Số nguyên,D,A,Sai,367,8,0,ket_thuc
+cong_cu,3326,126,Số nguyên,D,B,Sai,2513,35,1,het_luot_goi
+cong_cu,3327,126,Số nguyên,C,B,Sai,2645,35,1,het_luot_goi
+cong_cu,3328,126,Số nguyên,B,A,Sai,178,4,0,ket_thuc
+cong_cu,3329,126,Số nguyên,C,A,Sai,367,8,0,ket_thuc
+cong_cu,3330,126,Số nguyên,B,A,Sai,367,8,0,ket_thuc
+cong_cu,3361,126,Số vô tỉ,B,A,Sai,397,7,0,ket_thuc
+cong_cu,3362,126,Số vô tỉ,D,A,Sai,240,4,0,ket_thuc
+cong_cu,3363,126,Số vô tỉ,A,C,Sai,2789,35,17,het_luot_goi
+cong_cu,3364,126,Số vô tỉ,D,A,Sai,228,4,0,ket_thuc
+cong_cu,3365,126,Số vô tỉ,D,A,Sai,235,4,0,ket_thuc
+cong_cu,3366,126,Số vô tỉ,B,A,Sai,252,4,0,ket_thuc
+cong_cu,3367,126,Số vô tỉ,B,A,Sai,213,3,0,ket_thuc
+cong_cu,3368,126,Số vô tỉ,B,A,Sai,256,4,0,ket_thuc
+cong_cu,3369,126,Số vô tỉ,B,A,Sai,266,4,0,ket_thuc
+cong_cu,3370,126,Số vô tỉ,B,A,Sai,242,4,0,ket_thuc
+cong_cu,3371,126,Số vô tỉ,D,A,Sai,232,4,0,ket_thuc
+cong_cu,3372,126,Số vô tỉ,C,B,Sai,2857,35,17,het_luot_goi
+cong_cu,3373,126,Số vô tỉ,B,A,Sai,201,3,0,ket_thuc
+cong_cu,3374,126,Số vô tỉ,D,A,Sai,228,4,0,ket_thuc
+cong_cu,3375,126,Số vô tỉ,C,A,Sai,200,3,0,ket_thuc
+cong_cu,3376,126,Số vô tỉ,B,A,Sai,214,3,0,ket_thuc
+cong_cu,3377,126,Số vô tỉ,B,A,Sai,226,4,0,ket_thuc
+cong_cu,3378,126,Số vô tỉ,D,B,Sai,4423,35,1,het_luot_goi
+cong_cu,3379,126,Số vô tỉ,C,A,Sai,234,4,0,ket_thuc
+cong_cu,3380,126,Số vô tỉ,B,A,Sai,228,4,0,ket_thuc
+cong_cu,3381,126,Số vô tỉ,D,A,Sai,262,4,0,ket_thuc
+cong_cu,3382,126,Số vô tỉ,A,B,Sai,212,3,0,ket_thuc
+cong_cu,3383,126,Số vô tỉ,D,B,Sai,2605,35,33,het_luot_goi
+cong_cu,3384,126,Số vô tỉ,B,A,Sai,207,3,0,ket_thuc
+cong_cu,3385,126,Số vô tỉ,A,B,Sai,214,3,0,ket_thuc
+cong_cu,3386,126,Số vô tỉ,C,A,Sai,236,4,0,ket_thuc
+cong_cu,3387,126,Số vô tỉ,A,C,Sai,2789,35,17,het_luot_goi
+cong_cu,3388,126,Số vô tỉ,A,C,Sai,2823,35,17,het_luot_goi
+cong_cu,3389,126,Số vô tỉ,A,C,Sai,4703,35,0,het_luot_goi
+cong_cu,3390,126,Số vô tỉ,D,A,Sai,228,4,0,ket_thuc
+cong_cu,4294,135,Số hữu tỉ,A,C,Sai,1625,35,33,het_luot_goi
+cong_cu,4295,135,Số hữu tỉ,A,C,Sai,2153,35,33,het_luot_goi
+cong_cu,4296,135,Số hữu tỉ,D,B,Sai,1661,35,0,het_luot_goi
+cong_cu,4297,135,Số hữu tỉ,D,C,Sai,1689,35,33,het_luot_goi
+cong_cu,4298,135,Số hữu tỉ,D,C,Sai,2155,35,33,het_luot_goi
+cong_cu,4299,135,Số hữu tỉ,B,B,Đúng,1601,35,0,het_luot_goi
+cong_cu,4300,135,Số hữu tỉ,D,C,Sai,2155,35,33,het_luot_goi
+cong_cu,4301,135,Số hữu tỉ,B,C,Sai,1627,35,33,het_luot_goi
+cong_cu,4302,135,Số hữu tỉ,B,B,Đúng,1627,35,33,het_luot_goi
+cong_cu,4303,135,Số hữu tỉ,D,D,Đúng,2155,35,33,het_luot_goi
+cong_cu,4304,135,Số hữu tỉ,B,C,Sai,2151,35,33,het_luot_goi
+cong_cu,4305,135,Số hữu tỉ,C,B,Sai,1934,35,33,het_luot_goi
+cong_cu,4306,135,Số hữu tỉ,B,C,Sai,1625,35,33,het_luot_goi
+cong_cu,4307,135,Số hữu tỉ,A,C,Sai,1625,35,33,het_luot_goi
+cong_cu,4308,135,Số hữu tỉ,C,C,Đúng,1627,35,33,het_luot_goi
+cong_cu,4309,135,Số hữu tỉ,A,C,Sai,2153,35,33,het_luot_goi
+cong_cu,4310,135,Số hữu tỉ,A,B,Sai,1621,35,33,het_luot_goi
+cong_cu,4311,135,Số hữu tỉ,B,C,Sai,1757,35,1,het_luot_goi
+cong_cu,4312,135,Số hữu tỉ,A,B,Sai,1625,35,33,het_luot_goi
+cong_cu,4313,135,Số hữu tỉ,D,C,Sai,1731,35,0,het_luot_goi
+cong_cu,4314,135,Số hữu tỉ,C,C,Đúng,1625,35,33,het_luot_goi
+cong_cu,4315,135,Số hữu tỉ,D,B,Sai,1661,35,0,het_luot_goi
+cong_cu,4316,135,Số hữu tỉ,A,C,Sai,1687,35,33,het_luot_goi
+cong_cu,4317,135,Số hữu tỉ,D,C,Sai,1627,35,33,het_luot_goi
+cong_cu,4318,135,Số hữu tỉ,B,C,Sai,1659,35,0,het_luot_goi
+cong_cu,4319,135,Số hữu tỉ,D,C,Sai,1627,35,33,het_luot_goi
+cong_cu,4320,135,Số hữu tỉ,B,C,Sai,1662,35,0,het_luot_goi
+cong_cu,4321,135,Số hữu tỉ,D,C,Sai,2155,35,33,het_luot_goi
+cong_cu,4322,135,Số hữu tỉ,C,C,Đúng,2155,35,33,het_luot_goi
+cong_cu,4323,135,Số hữu tỉ,D,D,Đúng,2155,35,33,het_luot_goi
+cong_cu,4264,135,Số nguyên,C,C,Đúng,1621,35,33,het_luot_goi
+cong_cu,4265,135,Số nguyên,D,C,Sai,1469,35,0,het_luot_goi
+cong_cu,4266,135,Số nguyên,D,D,Đúng,2352,35,30,het_luot_goi
+cong_cu,4267,135,Số nguyên,C,C,Đúng,1621,35,33,het_luot_goi
+cong_cu,4268,135,Số nguyên,C,C,Đúng,7015,7,0,ket_thuc
+cong_cu,4269,135,Số nguyên,C,B,Sai,1750,35,27,het_luot_goi
+cong_cu,4270,135,Số nguyên,D,C,Sai,1469,35,0,het_luot_goi
+cong_cu,4271,135,Số nguyên,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4272,135,Số nguyên,A,C,Sai,1470,35,0,het_luot_goi
+cong_cu,4273,135,Số nguyên,C,C,Đúng,1621,35,33,het_luot_goi
+cong_cu,4274,135,Số nguyên,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4275,135,Số nguyên,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4276,135,Số nguyên,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4277,135,Số nguyên,B,B,Đúng,2203,35,0,het_luot_goi
+cong_cu,4278,135,Số nguyên,D,D,Đúng,2147,35,33,het_luot_goi
+cong_cu,4279,135,Số nguyên,B,C,Sai,2149,35,33,het_luot_goi
+cong_cu,4280,135,Số nguyên,D,D,Đúng,1621,35,33,het_luot_goi
+cong_cu,4281,135,Số nguyên,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4282,135,Số nguyên,A,B,Sai,1337,35,0,het_luot_goi
+cong_cu,4283,135,Số nguyên,B,C,Sai,1469,35,0,het_luot_goi
+cong_cu,4284,135,Số nguyên,B,C,Sai,2149,35,33,het_luot_goi
+cong_cu,4285,135,Số nguyên,D,D,Đúng,1467,35,1,het_luot_goi
+cong_cu,4286,135,Số nguyên,A,C,Sai,1470,35,0,het_luot_goi
+cong_cu,4287,135,Số nguyên,D,D,Đúng,1469,35,0,het_luot_goi
+cong_cu,4288,135,Số nguyên,C,C,Đúng,2147,35,33,het_luot_goi
+cong_cu,4289,135,Số nguyên,A,C,Sai,2149,35,33,het_luot_goi
+cong_cu,4290,135,Số nguyên,C,C,Đúng,2147,35,33,het_luot_goi
+cong_cu,4291,135,Số nguyên,A,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4292,135,Số nguyên,A,C,Sai,3412,35,2,het_luot_goi
+cong_cu,4293,135,Số nguyên,D,D,Đúng,1621,35,33,het_luot_goi
+cong_cu,4324,135,Số vô tỉ,C,C,Đúng,1477,35,0,het_luot_goi
+cong_cu,4325,135,Số vô tỉ,A,D,Sai,2157,35,33,het_luot_goi
+cong_cu,4326,135,Số vô tỉ,C,B,Sai,1621,35,33,het_luot_goi
+cong_cu,4327,135,Số vô tỉ,A,C,Sai,1629,35,33,het_luot_goi
+cong_cu,4328,135,Số vô tỉ,B,C,Sai,1467,35,0,het_luot_goi
+cong_cu,4329,135,Số vô tỉ,A,B,Sai,1777,35,0,het_luot_goi
+cong_cu,4330,135,Số vô tỉ,B,B,Đúng,1725,35,0,het_luot_goi
+cong_cu,4331,135,Số vô tỉ,B,C,Sai,1621,35,33,het_luot_goi
+cong_cu,4332,135,Số vô tỉ,B,C,Sai,1473,35,0,het_luot_goi
+cong_cu,4333,135,Số vô tỉ,D,C,Sai,1629,35,33,het_luot_goi
+cong_cu,4334,135,Số vô tỉ,D,D,Đúng,1912,35,13,het_luot_goi
+cong_cu,4335,135,Số vô tỉ,C,C,Đúng,1629,35,33,het_luot_goi
+cong_cu,4336,135,Số vô tỉ,C,B,Sai,1621,35,33,het_luot_goi
+cong_cu,4337,135,Số vô tỉ,D,B,Sai,1621,35,33,het_luot_goi
+cong_cu,4338,135,Số vô tỉ,C,C,Đúng,1726,35,0,het_luot_goi
+cong_cu,4339,135,Số vô tỉ,C,B,Sai,1621,35,33,het_luot_goi
+cong_cu,4340,135,Số vô tỉ,B,C,Sai,1719,35,0,het_luot_goi
+cong_cu,4341,135,Số vô tỉ,A,B,Sai,1723,35,1,het_luot_goi
+cong_cu,4342,135,Số vô tỉ,B,C,Sai,1631,35,33,het_luot_goi
+cong_cu,4343,135,Số vô tỉ,C,B,Sai,1718,35,0,het_luot_goi
+cong_cu,4344,135,Số vô tỉ,C,C,Đúng,1721,35,31,het_luot_goi
+cong_cu,4345,135,Số vô tỉ,B,C,Sai,1723,35,0,het_luot_goi
+cong_cu,4346,135,Số vô tỉ,D,D,Đúng,1479,35,0,het_luot_goi
+cong_cu,4347,135,Số vô tỉ,D,C,Sai,1629,35,33,het_luot_goi
+cong_cu,4348,135,Số vô tỉ,B,B,Đúng,1469,35,1,het_luot_goi
+cong_cu,4349,135,Số vô tỉ,B,C,Sai,1561,35,0,het_luot_goi
+cong_cu,4350,135,Số vô tỉ,C,C,Đúng,1629,35,33,het_luot_goi
+cong_cu,4351,135,Số vô tỉ,C,C,Đúng,1717,35,0,het_luot_goi
+cong_cu,4352,135,Số vô tỉ,D,D,Đúng,1595,35,0,het_luot_goi
+cong_cu,4353,135,Số vô tỉ,C,B,Sai,3183,35,0,het_luot_goi
+cong_cu,4699,136,Số hữu tỉ,A,A,Đúng,1807,30,30,het_luot_goi
+cong_cu,4700,136,Số hữu tỉ,D,C,Sai,1867,30,0,het_luot_goi
+cong_cu,4701,136,Số hữu tỉ,B,C,Sai,1665,30,0,het_luot_goi
+cong_cu,4702,136,Số hữu tỉ,D,C,Sai,2157,30,30,het_luot_goi
+cong_cu,4703,136,Số hữu tỉ,C,C,Đúng,1807,30,30,het_luot_goi
+cong_cu,4704,136,Số hữu tỉ,A,B,Sai,1593,30,15,het_luot_goi
+cong_cu,4705,136,Số hữu tỉ,B,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4706,136,Số hữu tỉ,D,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4707,136,Số hữu tỉ,B,C,Sai,1809,30,1,het_luot_goi
+cong_cu,4708,136,Số hữu tỉ,C,C,Đúng,1807,30,30,het_luot_goi
+cong_cu,4709,136,Số hữu tỉ,C,C,Đúng,1995,30,0,het_luot_goi
+cong_cu,4710,136,Số hữu tỉ,C,C,Đúng,1867,30,0,het_luot_goi
+cong_cu,4711,136,Số hữu tỉ,C,C,Đúng,1703,30,23,het_luot_goi
+cong_cu,4712,136,Số hữu tỉ,C,B,Sai,1927,30,30,het_luot_goi
+cong_cu,4713,136,Số hữu tỉ,B,C,Sai,1867,30,1,het_luot_goi
+cong_cu,4714,136,Số hữu tỉ,B,C,Sai,1809,30,1,het_luot_goi
+cong_cu,4715,136,Số hữu tỉ,B,C,Sai,1809,30,0,het_luot_goi
+cong_cu,4716,136,Số hữu tỉ,A,B,Sai,1927,30,30,het_luot_goi
+cong_cu,4717,136,Số hữu tỉ,B,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4718,136,Số hữu tỉ,C,C,Đúng,1807,30,30,het_luot_goi
+cong_cu,4719,136,Số hữu tỉ,A,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4720,136,Số hữu tỉ,A,C,Sai,1701,30,23,het_luot_goi
+cong_cu,4721,136,Số hữu tỉ,A,C,Sai,1461,30,0,het_luot_goi
+cong_cu,4722,136,Số hữu tỉ,C,C,Đúng,1809,30,1,het_luot_goi
+cong_cu,4723,136,Số hữu tỉ,D,C,Sai,1809,30,1,het_luot_goi
+cong_cu,4724,136,Số hữu tỉ,D,C,Sai,1809,30,1,het_luot_goi
+cong_cu,4725,136,Số hữu tỉ,A,C,Sai,1867,30,0,het_luot_goi
+cong_cu,4726,136,Số hữu tỉ,C,C,Đúng,1809,30,1,het_luot_goi
+cong_cu,4727,136,Số hữu tỉ,C,C,Đúng,1809,30,1,het_luot_goi
+cong_cu,4728,136,Số hữu tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4669,136,Số nguyên,C,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4670,136,Số nguyên,C,C,Đúng,1567,30,30,het_luot_goi
+cong_cu,4671,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4672,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4673,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4674,136,Số nguyên,D,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4675,136,Số nguyên,C,C,Đúng,1447,30,30,het_luot_goi
+cong_cu,4676,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4677,136,Số nguyên,D,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4678,136,Số nguyên,B,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4679,136,Số nguyên,B,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4680,136,Số nguyên,C,C,Đúng,1567,30,30,het_luot_goi
+cong_cu,4681,136,Số nguyên,B,B,Đúng,1567,30,30,het_luot_goi
+cong_cu,4682,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4683,136,Số nguyên,C,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4684,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4685,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4686,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4687,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4688,136,Số nguyên,C,C,Đúng,1567,30,30,het_luot_goi
+cong_cu,4689,136,Số nguyên,C,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4690,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4691,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4692,136,Số nguyên,B,B,Đúng,1567,30,30,het_luot_goi
+cong_cu,4693,136,Số nguyên,D,C,Sai,1567,30,30,het_luot_goi
+cong_cu,4694,136,Số nguyên,C,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4695,136,Số nguyên,D,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4696,136,Số nguyên,C,C,Đúng,1567,30,30,het_luot_goi
+cong_cu,4697,136,Số nguyên,D,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4698,136,Số nguyên,A,B,Sai,1567,30,30,het_luot_goi
+cong_cu,4729,136,Số vô tỉ,D,C,Sai,1987,30,30,het_luot_goi
+cong_cu,4730,136,Số vô tỉ,A,A,Đúng,1761,30,30,het_luot_goi
+cong_cu,4731,136,Số vô tỉ,D,C,Sai,2047,30,30,het_luot_goi
+cong_cu,4732,136,Số vô tỉ,D,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4733,136,Số vô tỉ,A,A,Đúng,1867,30,30,het_luot_goi
+cong_cu,4734,136,Số vô tỉ,C,C,Đúng,2457,30,30,het_luot_goi
+cong_cu,4735,136,Số vô tỉ,A,C,Sai,1687,30,30,het_luot_goi
+cong_cu,4736,136,Số vô tỉ,D,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4737,136,Số vô tỉ,B,C,Sai,1747,30,30,het_luot_goi
+cong_cu,4738,136,Số vô tỉ,B,B,Đúng,1867,30,30,het_luot_goi
+cong_cu,4739,136,Số vô tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4740,136,Số vô tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4741,136,Số vô tỉ,A,B,Sai,1927,30,30,het_luot_goi
+cong_cu,4742,136,Số vô tỉ,C,C,Đúng,2047,30,30,het_luot_goi
+cong_cu,4743,136,Số vô tỉ,C,C,Đúng,1761,30,30,het_luot_goi
+cong_cu,4744,136,Số vô tỉ,C,C,Đúng,2517,30,30,het_luot_goi
+cong_cu,4745,136,Số vô tỉ,A,C,Sai,1377,30,30,het_luot_goi
+cong_cu,4746,136,Số vô tỉ,A,B,Sai,1867,30,30,het_luot_goi
+cong_cu,4747,136,Số vô tỉ,A,C,Sai,1747,30,30,het_luot_goi
+cong_cu,4748,136,Số vô tỉ,D,C,Sai,1867,30,30,het_luot_goi
+cong_cu,4749,136,Số vô tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4750,136,Số vô tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4751,136,Số vô tỉ,D,C,Sai,2047,30,30,het_luot_goi
+cong_cu,4752,136,Số vô tỉ,C,B,Sai,1867,30,30,het_luot_goi
+cong_cu,4753,136,Số vô tỉ,C,C,Đúng,1867,30,30,het_luot_goi
+cong_cu,4754,136,Số vô tỉ,C,C,Đúng,1687,30,30,het_luot_goi
+cong_cu,4755,136,Số vô tỉ,C,C,Đúng,1689,30,0,het_luot_goi
+cong_cu,4756,136,Số vô tỉ,D,C,Sai,1927,30,30,het_luot_goi
+cong_cu,4757,136,Số vô tỉ,C,C,Đúng,2107,30,30,het_luot_goi
+cong_cu,4758,136,Số vô tỉ,B,C,Sai,1867,30,30,het_luot_goi
+cong_cu,1087,138,Số hữu tỉ,C,C,Đúng,3177,50,1,het_luot_goi
+cong_cu,1088,138,Số hữu tỉ,C,C,Đúng,3739,50,22,het_luot_goi
+cong_cu,1089,138,Số hữu tỉ,C,C,Đúng,3653,50,47,het_luot_goi
+cong_cu,1090,138,Số hữu tỉ,C,B,Sai,1593,31,0,ket_thuc
+cong_cu,1091,138,Số hữu tỉ,A,C,Sai,2743,50,46,het_luot_goi
+cong_cu,1092,138,Số hữu tỉ,C,C,Đúng,617,11,0,ket_thuc
+cong_cu,1093,138,Số hữu tỉ,C,B,Sai,3725,50,0,het_luot_goi
+cong_cu,1094,138,Số hữu tỉ,D,B,Sai,3194,50,0,het_luot_goi
+cong_cu,1095,138,Số hữu tỉ,D,D,Đúng,1122,15,0,ket_thuc
+cong_cu,1096,138,Số hữu tỉ,B,C,Sai,3146,39,3,ket_thuc
+cong_cu,1097,138,Số hữu tỉ,C,B,Sai,2579,50,46,het_luot_goi
+cong_cu,1098,138,Số hữu tỉ,A,A,Đúng,723,12,0,ket_thuc
+cong_cu,1099,138,Số hữu tỉ,A,C,Sai,1587,50,0,het_luot_goi
+cong_cu,1100,138,Số hữu tỉ,C,C,Đúng,3705,50,42,het_luot_goi
+cong_cu,1101,138,Số hữu tỉ,A,D,Sai,2285,50,0,het_luot_goi
+cong_cu,1102,138,Số hữu tỉ,D,D,Đúng,3529,50,46,het_luot_goi
+cong_cu,1103,138,Số hữu tỉ,B,C,Sai,2399,50,46,het_luot_goi
+cong_cu,1104,138,Số hữu tỉ,D,D,Đúng,1029,20,0,ket_thuc
+cong_cu,1105,138,Số hữu tỉ,D,D,Đúng,1035,20,0,ket_thuc
+cong_cu,1106,138,Số hữu tỉ,A,C,Sai,4787,50,43,het_luot_goi
+cong_cu,1107,138,Số hữu tỉ,D,B,Sai,3051,50,0,het_luot_goi
+cong_cu,1108,138,Số hữu tỉ,A,A,Đúng,1011,20,0,ket_thuc
+cong_cu,1109,138,Số hữu tỉ,A,C,Sai,2765,50,46,het_luot_goi
+cong_cu,1110,138,Số hữu tỉ,B,B,Đúng,2573,50,46,het_luot_goi
+cong_cu,1111,138,Số hữu tỉ,B,C,Sai,1681,50,1,het_luot_goi
+cong_cu,1112,138,Số hữu tỉ,B,B,Đúng,3010,50,1,het_luot_goi
+cong_cu,1113,138,Số hữu tỉ,A,C,Sai,1028,19,0,ket_thuc
+cong_cu,1114,138,Số hữu tỉ,D,D,Đúng,2275,50,1,het_luot_goi
+cong_cu,1115,138,Số hữu tỉ,B,A,Sai,682,12,0,ket_thuc
+cong_cu,1116,138,Số hữu tỉ,A,A,Đúng,1965,30,0,ket_thuc
+cong_cu,1057,138,Số nguyên,C,,KXĐ,9216,11,1,het_token
+cong_cu,1058,138,Số nguyên,C,C,Đúng,3730,50,0,het_luot_goi
+cong_cu,1059,138,Số nguyên,A,C,Sai,649,12,0,ket_thuc
+cong_cu,1060,138,Số nguyên,B,,KXĐ,9216,21,2,het_token
+cong_cu,1061,138,Số nguyên,C,C,Đúng,3705,50,50,het_luot_goi
+cong_cu,1062,138,Số nguyên,B,B,Đúng,530,9,0,ket_thuc
+cong_cu,1063,138,Số nguyên,B,,KXĐ,9216,6,0,het_token
+cong_cu,1064,138,Số nguyên,B,B,Đúng,1669,50,0,het_luot_goi
+cong_cu,1065,138,Số nguyên,D,D,Đúng,1409,50,0,het_luot_goi
+cong_cu,1066,138,Số nguyên,C,C,Đúng,3093,50,0,het_luot_goi
+cong_cu,1067,138,Số nguyên,D,D,Đúng,2657,50,0,het_luot_goi
+cong_cu,1068,138,Số nguyên,C,C,Đúng,2527,50,46,het_luot_goi
+cong_cu,1069,138,Số nguyên,C,C,Đúng,1731,50,0,het_luot_goi
+cong_cu,1070,138,Số nguyên,D,D,Đúng,9185,50,0,het_luot_goi
+cong_cu,1071,138,Số nguyên,D,D,Đúng,1158,15,1,ket_thuc
+cong_cu,1072,138,Số nguyên,B,B,Đúng,3735,50,0,het_luot_goi
+cong_cu,1073,138,Số nguyên,C,C,Đúng,2623,14,2,ket_thuc
+cong_cu,1074,138,Số nguyên,C,B,Sai,510,10,1,ket_thuc
+cong_cu,1075,138,Số nguyên,A,C,Sai,6141,50,9,het_luot_goi
+cong_cu,1076,138,Số nguyên,C,C,Đúng,5151,50,0,het_luot_goi
+cong_cu,1077,138,Số nguyên,D,D,Đúng,4435,50,0,het_luot_goi
+cong_cu,1078,138,Số nguyên,C,C,Đúng,2151,50,0,het_luot_goi
+cong_cu,1079,138,Số nguyên,B,B,Đúng,498,11,0,ket_thuc
+cong_cu,1080,138,Số nguyên,C,C,Đúng,2007,50,0,het_luot_goi
+cong_cu,1081,138,Số nguyên,A,C,Sai,1775,50,0,het_luot_goi
+cong_cu,1082,138,Số nguyên,C,C,Đúng,3603,50,50,het_luot_goi
+cong_cu,1083,138,Số nguyên,D,B,Sai,371,9,0,ket_thuc
+cong_cu,1084,138,Số nguyên,B,B,Đúng,2130,50,0,het_luot_goi
+cong_cu,1085,138,Số nguyên,D,D,Đúng,1526,34,0,ket_thuc
+cong_cu,1086,138,Số nguyên,B,B,Đúng,1699,50,0,het_luot_goi
+cong_cu,1117,138,Số vô tỉ,A,C,Sai,3069,50,22,het_luot_goi
+cong_cu,1118,138,Số vô tỉ,B,C,Sai,4036,50,46,het_luot_goi
+cong_cu,1119,138,Số vô tỉ,C,C,Đúng,3871,50,0,het_luot_goi
+cong_cu,1120,138,Số vô tỉ,D,D,Đúng,7259,50,48,het_luot_goi
+cong_cu,1121,138,Số vô tỉ,B,B,Đúng,5697,50,49,het_luot_goi
+cong_cu,1122,138,Số vô tỉ,B,,KXĐ,9216,30,0,het_token
+cong_cu,1123,138,Số vô tỉ,A,C,Sai,4450,50,0,het_luot_goi
+cong_cu,1124,138,Số vô tỉ,C,C,Đúng,7171,50,48,het_luot_goi
+cong_cu,1125,138,Số vô tỉ,B,C,Sai,6901,50,47,het_luot_goi
+cong_cu,1126,138,Số vô tỉ,A,C,Sai,4424,50,0,het_luot_goi
+cong_cu,1127,138,Số vô tỉ,B,B,Đúng,3358,50,4,het_luot_goi
+cong_cu,1128,138,Số vô tỉ,B,B,Đúng,1551,14,0,ket_thuc
+cong_cu,1129,138,Số vô tỉ,D,D,Đúng,5937,50,0,het_luot_goi
+cong_cu,1130,138,Số vô tỉ,D,D,Đúng,1208,12,0,ket_thuc
+cong_cu,1131,138,Số vô tỉ,C,C,Đúng,2418,50,49,het_luot_goi
+cong_cu,1132,138,Số vô tỉ,B,B,Đúng,7257,50,0,het_luot_goi
+cong_cu,1133,138,Số vô tỉ,B,C,Sai,4262,50,0,het_luot_goi
+cong_cu,1134,138,Số vô tỉ,C,C,Đúng,5841,24,1,ket_thuc
+cong_cu,1135,138,Số vô tỉ,A,C,Sai,2001,50,46,het_luot_goi
+cong_cu,1136,138,Số vô tỉ,C,,KXĐ,1463,11,0,ket_thuc
+cong_cu,1137,138,Số vô tỉ,A,C,Sai,3150,50,0,het_luot_goi
+cong_cu,1138,138,Số vô tỉ,D,A,Sai,472,9,0,ket_thuc
+cong_cu,1139,138,Số vô tỉ,A,D,Sai,1409,19,0,ket_thuc
+cong_cu,1140,138,Số vô tỉ,C,C,Đúng,4424,50,0,het_luot_goi
+cong_cu,1141,138,Số vô tỉ,C,C,Đúng,2733,50,43,het_luot_goi
+cong_cu,1142,138,Số vô tỉ,D,B,Sai,1994,30,0,ket_thuc
+cong_cu,1143,138,Số vô tỉ,B,B,Đúng,2693,50,45,het_luot_goi
+cong_cu,1144,138,Số vô tỉ,D,B,Sai,1787,50,1,het_luot_goi
+cong_cu,1145,138,Số vô tỉ,B,B,Đúng,3170,50,0,het_luot_goi
+cong_cu,1146,138,Số vô tỉ,B,B,Đúng,2557,50,0,het_luot_goi
+cong_cu,2152,139,Số hữu tỉ,B,C,Sai,1953,25,0,het_luot_goi
+cong_cu,2153,139,Số hữu tỉ,C,C,Đúng,1073,25,20,het_luot_goi
+cong_cu,2154,139,Số hữu tỉ,C,C,Đúng,937,25,0,het_luot_goi
+cong_cu,2155,139,Số hữu tỉ,B,C,Sai,1336,25,1,het_luot_goi
+cong_cu,2156,139,Số hữu tỉ,A,C,Sai,1077,25,20,het_luot_goi
+cong_cu,2157,139,Số hữu tỉ,B,C,Sai,1001,25,7,het_luot_goi
+cong_cu,2158,139,Số hữu tỉ,B,,KXĐ,749,17,5,ket_thuc
+cong_cu,2159,139,Số hữu tỉ,D,B,Sai,916,25,8,het_luot_goi
+cong_cu,2160,139,Số hữu tỉ,B,C,Sai,1659,25,25,het_luot_goi
+cong_cu,2161,139,Số hữu tỉ,A,C,Sai,1689,25,0,het_luot_goi
+cong_cu,2162,139,Số hữu tỉ,B,C,Sai,965,25,0,het_luot_goi
+cong_cu,2163,139,Số hữu tỉ,D,C,Sai,1107,25,0,het_luot_goi
+cong_cu,2164,139,Số hữu tỉ,D,C,Sai,2593,25,25,het_luot_goi
+cong_cu,2165,139,Số hữu tỉ,A,D,Sai,1658,25,23,het_luot_goi
+cong_cu,2166,139,Số hữu tỉ,A,C,Sai,933,25,0,het_luot_goi
+cong_cu,2167,139,Số hữu tỉ,A,C,Sai,1403,25,18,het_luot_goi
+cong_cu,2168,139,Số hữu tỉ,C,C,Đúng,1077,25,20,het_luot_goi
+cong_cu,2169,139,Số hữu tỉ,C,D,Sai,885,25,0,het_luot_goi
+cong_cu,2170,139,Số hữu tỉ,D,D,Đúng,1101,25,0,het_luot_goi
+cong_cu,2171,139,Số hữu tỉ,B,C,Sai,1073,25,20,het_luot_goi
+cong_cu,2172,139,Số hữu tỉ,C,D,Sai,1017,25,0,het_luot_goi
+cong_cu,2173,139,Số hữu tỉ,C,C,Đúng,588,25,11,het_luot_goi
+cong_cu,2174,139,Số hữu tỉ,D,B,Sai,1115,25,0,het_luot_goi
+cong_cu,2175,139,Số hữu tỉ,B,,KXĐ,515,11,0,ket_thuc
+cong_cu,2176,139,Số hữu tỉ,C,D,Sai,1709,25,25,het_luot_goi
+cong_cu,2177,139,Số hữu tỉ,D,C,Sai,1659,25,25,het_luot_goi
+cong_cu,2178,139,Số hữu tỉ,A,A,Đúng,1709,25,25,het_luot_goi
+cong_cu,2179,139,Số hữu tỉ,D,C,Sai,4018,25,23,het_luot_goi
+cong_cu,2180,139,Số hữu tỉ,C,C,Đúng,1515,25,0,het_luot_goi
+cong_cu,2181,139,Số hữu tỉ,B,C,Sai,1197,25,0,het_luot_goi
+cong_cu,2122,139,Số nguyên,D,B,Sai,1659,25,25,het_luot_goi
+cong_cu,2123,139,Số nguyên,B,C,Sai,1482,25,25,het_luot_goi
+cong_cu,2124,139,Số nguyên,D,D,Đúng,1659,25,25,het_luot_goi
+cong_cu,2125,139,Số nguyên,B,C,Sai,1559,25,25,het_luot_goi
+cong_cu,2126,139,Số nguyên,B,B,Đúng,1459,25,25,het_luot_goi
+cong_cu,2127,139,Số nguyên,D,,KXĐ,9216,6,1,het_token
+cong_cu,2128,139,Số nguyên,C,C,Đúng,1276,25,25,het_luot_goi
+cong_cu,2129,139,Số nguyên,A,C,Sai,1559,25,25,het_luot_goi
+cong_cu,2130,139,Số nguyên,D,C,Sai,1482,25,25,het_luot_goi
+cong_cu,2131,139,Số nguyên,B,C,Sai,1459,25,25,het_luot_goi
+cong_cu,2132,139,Số nguyên,B,C,Sai,1276,25,25,het_luot_goi
+cong_cu,2133,139,Số nguyên,C,C,Đúng,1259,25,4,het_luot_goi
+cong_cu,2134,139,Số nguyên,C,B,Sai,1659,25,25,het_luot_goi
+cong_cu,2135,139,Số nguyên,A,A,Đúng,1659,25,25,het_luot_goi
+cong_cu,2136,139,Số nguyên,B,C,Sai,1459,25,25,het_luot_goi
+cong_cu,2137,139,Số nguyên,D,B,Sai,1276,25,25,het_luot_goi
+cong_cu,2138,139,Số nguyên,A,A,Đúng,1548,25,3,het_luot_goi
+cong_cu,2139,139,Số nguyên,B,B,Đúng,1659,25,25,het_luot_goi
+cong_cu,2140,139,Số nguyên,B,B,Đúng,1482,25,25,het_luot_goi
+cong_cu,2141,139,Số nguyên,B,C,Sai,1482,25,25,het_luot_goi
+cong_cu,2142,139,Số nguyên,B,C,Sai,1069,25,9,het_luot_goi
+cong_cu,2143,139,Số nguyên,D,B,Sai,1459,25,25,het_luot_goi
+cong_cu,2144,139,Số nguyên,A,A,Đúng,1459,25,25,het_luot_goi
+cong_cu,2145,139,Số nguyên,B,B,Đúng,1659,25,25,het_luot_goi
+cong_cu,2146,139,Số nguyên,C,B,Sai,1659,25,25,het_luot_goi
+cong_cu,2147,139,Số nguyên,D,B,Sai,1657,25,25,het_luot_goi
+cong_cu,2148,139,Số nguyên,D,B,Sai,1459,25,25,het_luot_goi
+cong_cu,2149,139,Số nguyên,C,B,Sai,1276,25,25,het_luot_goi
+cong_cu,2150,139,Số nguyên,C,C,Đúng,5391,6,1,ket_thuc
+cong_cu,2151,139,Số nguyên,B,C,Sai,1259,25,4,het_luot_goi
+cong_cu,2182,139,Số vô tỉ,D,D,Đúng,1545,25,25,het_luot_goi
+cong_cu,2183,139,Số vô tỉ,A,C,Sai,1514,25,25,het_luot_goi
+cong_cu,2184,139,Số vô tỉ,D,D,Đúng,1592,25,25,het_luot_goi
+cong_cu,2185,139,Số vô tỉ,D,D,Đúng,2082,25,1,het_luot_goi
+cong_cu,2186,139,Số vô tỉ,A,C,Sai,2002,25,25,het_luot_goi
+cong_cu,2187,139,Số vô tỉ,A,D,Sai,1910,25,25,het_luot_goi
+cong_cu,2188,139,Số vô tỉ,B,C,Sai,1759,25,25,het_luot_goi
+cong_cu,2189,139,Số vô tỉ,A,C,Sai,1466,25,1,het_luot_goi
+cong_cu,2190,139,Số vô tỉ,B,C,Sai,1866,25,25,het_luot_goi
+cong_cu,2191,139,Số vô tỉ,D,D,Đúng,1858,25,25,het_luot_goi
+cong_cu,2192,139,Số vô tỉ,B,D,Sai,1796,25,23,het_luot_goi
+cong_cu,2193,139,Số vô tỉ,B,C,Sai,1705,25,25,het_luot_goi
+cong_cu,2194,139,Số vô tỉ,D,D,Đúng,1978,25,25,het_luot_goi
+cong_cu,2195,139,Số vô tỉ,A,A,Đúng,1951,25,25,het_luot_goi
+cong_cu,2196,139,Số vô tỉ,D,D,Đúng,1451,25,25,het_luot_goi
+cong_cu,2197,139,Số vô tỉ,D,D,Đúng,1934,25,25,het_luot_goi
+cong_cu,2198,139,Số vô tỉ,A,C,Sai,1943,25,25,het_luot_goi
+cong_cu,2199,139,Số vô tỉ,D,D,Đúng,1910,25,25,het_luot_goi
+cong_cu,2200,139,Số vô tỉ,B,D,Sai,1947,25,25,het_luot_goi
+cong_cu,2201,139,Số vô tỉ,B,C,Sai,1514,25,25,het_luot_goi
+cong_cu,2202,139,Số vô tỉ,A,C,Sai,1855,25,25,het_luot_goi
+cong_cu,2203,139,Số vô tỉ,D,D,Đúng,1636,25,23,het_luot_goi
+cong_cu,2204,139,Số vô tỉ,D,D,Đúng,1855,25,25,het_luot_goi
+cong_cu,2205,139,Số vô tỉ,D,D,Đúng,1983,25,2,het_luot_goi
+cong_cu,2206,139,Số vô tỉ,D,D,Đúng,1426,25,25,het_luot_goi
+cong_cu,2207,139,Số vô tỉ,A,C,Sai,1381,25,4,het_luot_goi
+cong_cu,2208,139,Số vô tỉ,A,A,Đúng,1860,25,25,het_luot_goi
+cong_cu,2209,139,Số vô tỉ,B,D,Sai,1474,25,25,het_luot_goi
+cong_cu,2210,139,Số vô tỉ,D,D,Đúng,1594,25,2,het_luot_goi
+cong_cu,2211,139,Số vô tỉ,C,C,Đúng,1609,25,25,het_luot_goi
+cong_cu,2497,140,Số hữu tỉ,A,D,Sai,2623,35,0,het_luot_goi
+cong_cu,2498,140,Số hữu tỉ,B,D,Sai,1421,35,16,het_luot_goi
+cong_cu,2499,140,Số hữu tỉ,D,D,Đúng,2691,35,0,het_luot_goi
+cong_cu,2500,140,Số hữu tỉ,B,C,Sai,1487,35,16,het_luot_goi
+cong_cu,2501,140,Số hữu tỉ,A,D,Sai,1581,35,0,het_luot_goi
+cong_cu,2502,140,Số hữu tỉ,C,C,Đúng,1369,35,0,het_luot_goi
+cong_cu,2503,140,Số hữu tỉ,A,D,Sai,4527,35,0,het_luot_goi
+cong_cu,2504,140,Số hữu tỉ,C,D,Sai,2697,35,0,het_luot_goi
+cong_cu,2505,140,Số hữu tỉ,B,D,Sai,5191,35,0,het_luot_goi
+cong_cu,2506,140,Số hữu tỉ,B,D,Sai,2623,35,0,het_luot_goi
+cong_cu,2507,140,Số hữu tỉ,C,D,Sai,5245,35,0,het_luot_goi
+cong_cu,2508,140,Số hữu tỉ,D,D,Đúng,1909,35,0,het_luot_goi
+cong_cu,2509,140,Số hữu tỉ,D,D,Đúng,2691,35,0,het_luot_goi
+cong_cu,2510,140,Số hữu tỉ,C,D,Sai,2575,35,1,het_luot_goi
+cong_cu,2511,140,Số hữu tỉ,D,D,Đúng,2591,35,0,het_luot_goi
+cong_cu,2512,140,Số hữu tỉ,B,D,Sai,2623,35,0,het_luot_goi
+cong_cu,2513,140,Số hữu tỉ,C,C,Đúng,1465,35,0,het_luot_goi
+cong_cu,2514,140,Số hữu tỉ,A,D,Sai,2051,35,33,het_luot_goi
+cong_cu,2515,140,Số hữu tỉ,C,C,Đúng,1951,35,1,het_luot_goi
+cong_cu,2516,140,Số hữu tỉ,D,D,Đúng,1601,35,0,het_luot_goi
+cong_cu,2517,140,Số hữu tỉ,A,D,Sai,2820,35,3,het_luot_goi
+cong_cu,2518,140,Số hữu tỉ,D,D,Đúng,1905,35,17,het_luot_goi
+cong_cu,2519,140,Số hữu tỉ,A,D,Sai,1607,35,0,het_luot_goi
+cong_cu,2520,140,Số hữu tỉ,A,D,Sai,1771,35,0,het_luot_goi
+cong_cu,2521,140,Số hữu tỉ,B,D,Sai,1931,35,31,het_luot_goi
+cong_cu,2522,140,Số hữu tỉ,A,B,Sai,1233,35,0,het_luot_goi
+cong_cu,2523,140,Số hữu tỉ,B,C,Sai,1569,35,17,het_luot_goi
+cong_cu,2524,140,Số hữu tỉ,B,C,Sai,1349,35,0,het_luot_goi
+cong_cu,2525,140,Số hữu tỉ,D,D,Đúng,1577,35,0,het_luot_goi
+cong_cu,2526,140,Số hữu tỉ,C,C,Đúng,2623,35,0,het_luot_goi
+cong_cu,2467,140,Số nguyên,D,D,Đúng,4196,35,0,het_luot_goi
+cong_cu,2468,140,Số nguyên,C,C,Đúng,3400,35,0,het_luot_goi
+cong_cu,2469,140,Số nguyên,C,C,Đúng,4385,35,0,het_luot_goi
+cong_cu,2470,140,Số nguyên,B,B,Đúng,2109,35,1,het_luot_goi
+cong_cu,2471,140,Số nguyên,D,D,Đúng,2717,35,0,het_luot_goi
+cong_cu,2472,140,Số nguyên,C,C,Đúng,2109,35,1,het_luot_goi
+cong_cu,2473,140,Số nguyên,B,D,Sai,1819,35,1,het_luot_goi
+cong_cu,2474,140,Số nguyên,C,C,Đúng,3392,35,0,het_luot_goi
+cong_cu,2475,140,Số nguyên,C,D,Sai,1277,35,0,het_luot_goi
+cong_cu,2476,140,Số nguyên,A,A,Đúng,2113,35,1,het_luot_goi
+cong_cu,2477,140,Số nguyên,C,D,Sai,2113,35,1,het_luot_goi
+cong_cu,2478,140,Số nguyên,A,A,Đúng,4196,35,0,het_luot_goi
+cong_cu,2479,140,Số nguyên,C,C,Đúng,1991,35,0,het_luot_goi
+cong_cu,2480,140,Số nguyên,A,C,Sai,989,35,35,het_luot_goi
+cong_cu,2481,140,Số nguyên,B,C,Sai,2109,35,1,het_luot_goi
+cong_cu,2482,140,Số nguyên,B,,KXĐ,9216,5,0,het_token
+cong_cu,2483,140,Số nguyên,A,D,Sai,4322,35,0,het_luot_goi
+cong_cu,2484,140,Số nguyên,A,C,Sai,3934,35,0,het_luot_goi
+cong_cu,2485,140,Số nguyên,A,C,Sai,989,35,35,het_luot_goi
+cong_cu,2486,140,Số nguyên,A,,KXĐ,9216,35,0,het_luot_goi
+cong_cu,2487,140,Số nguyên,C,C,Đúng,4083,35,0,het_luot_goi
+cong_cu,2488,140,Số nguyên,A,B,Sai,3491,35,0,het_luot_goi
+cong_cu,2489,140,Số nguyên,B,B,Đúng,2343,35,1,het_luot_goi
+cong_cu,2490,140,Số nguyên,D,D,Đúng,3470,35,0,het_luot_goi
+cong_cu,2491,140,Số nguyên,B,D,Sai,1977,35,1,het_luot_goi
+cong_cu,2492,140,Số nguyên,A,C,Sai,989,35,35,het_luot_goi
+cong_cu,2493,140,Số nguyên,A,A,Đúng,2113,35,1,het_luot_goi
+cong_cu,2494,140,Số nguyên,D,D,Đúng,3681,35,0,het_luot_goi
+cong_cu,2495,140,Số nguyên,A,A,Đúng,4322,35,0,het_luot_goi
+cong_cu,2496,140,Số nguyên,B,B,Đúng,4385,35,0,het_luot_goi
+cong_cu,2527,140,Số vô tỉ,D,D,Đúng,5377,35,0,het_luot_goi
+cong_cu,2528,140,Số vô tỉ,B,B,Đúng,1597,35,0,het_luot_goi
+cong_cu,2529,140,Số vô tỉ,B,D,Sai,5469,35,0,het_luot_goi
+cong_cu,2530,140,Số vô tỉ,D,D,Đúng,5470,35,0,het_luot_goi
+cong_cu,2531,140,Số vô tỉ,C,C,Đúng,2157,35,17,het_luot_goi
+cong_cu,2532,140,Số vô tỉ,B,,KXĐ,3122,30,0,het_token
+cong_cu,2533,140,Số vô tỉ,B,D,Sai,2139,35,0,het_luot_goi
+cong_cu,2534,140,Số vô tỉ,B,D,Sai,1345,35,0,het_luot_goi
+cong_cu,2535,140,Số vô tỉ,C,C,Đúng,2783,35,2,het_luot_goi
+cong_cu,2536,140,Số vô tỉ,A,A,Đúng,3167,35,0,het_luot_goi
+cong_cu,2537,140,Số vô tỉ,C,D,Sai,3027,35,1,het_luot_goi
+cong_cu,2538,140,Số vô tỉ,D,C,Sai,5305,35,0,het_luot_goi
+cong_cu,2539,140,Số vô tỉ,C,C,Đúng,2969,35,2,het_luot_goi
+cong_cu,2540,140,Số vô tỉ,A,D,Sai,1074,35,1,het_luot_goi
+cong_cu,2541,140,Số vô tỉ,C,C,Đúng,3093,35,2,het_luot_goi
+cong_cu,2542,140,Số vô tỉ,B,B,Đúng,5499,35,0,het_luot_goi
+cong_cu,2543,140,Số vô tỉ,C,,KXĐ,9216,35,0,het_luot_goi
+cong_cu,2544,140,Số vô tỉ,D,D,Đúng,989,35,35,het_luot_goi
+cong_cu,2545,140,Số vô tỉ,A,,KXĐ,9216,35,1,het_luot_goi
+cong_cu,2546,140,Số vô tỉ,C,C,Đúng,3155,35,0,het_luot_goi
+cong_cu,2547,140,Số vô tỉ,A,A,Đúng,4705,1,0,ket_thuc
+cong_cu,2548,140,Số vô tỉ,D,,KXĐ,9216,35,0,het_luot_goi
+cong_cu,2549,140,Số vô tỉ,A,D,Sai,5449,35,0,het_luot_goi
+cong_cu,2550,140,Số vô tỉ,B,D,Sai,8397,35,0,het_luot_goi
+cong_cu,2551,140,Số vô tỉ,B,C,Sai,5503,35,0,het_luot_goi
+cong_cu,2552,140,Số vô tỉ,D,D,Đúng,3291,35,0,het_luot_goi
+cong_cu,2553,140,Số vô tỉ,B,A,Sai,2855,35,0,het_luot_goi
+cong_cu,2554,140,Số vô tỉ,D,D,Đúng,1433,35,0,het_luot_goi
+cong_cu,2555,140,Số vô tỉ,B,A,Sai,2243,35,0,het_luot_goi
+cong_cu,2556,140,Số vô tỉ,C,C,Đúng,5155,35,0,het_luot_goi
+cong_cu,4204,141,Số hữu tỉ,B,C,Sai,1430,25,25,het_luot_goi
+cong_cu,4205,141,Số hữu tỉ,A,C,Sai,1526,25,25,het_luot_goi
+cong_cu,4206,141,Số hữu tỉ,B,C,Sai,1135,25,2,het_luot_goi
+cong_cu,4207,141,Số hữu tỉ,D,B,Sai,1255,25,24,het_luot_goi
+cong_cu,4208,141,Số hữu tỉ,B,C,Sai,1683,25,25,het_luot_goi
+cong_cu,4209,141,Số hữu tỉ,A,C,Sai,1260,25,25,het_luot_goi
+cong_cu,4210,141,Số hữu tỉ,A,C,Sai,1209,25,20,het_luot_goi
+cong_cu,4211,141,Số hữu tỉ,A,C,Sai,2123,25,4,het_luot_goi
+cong_cu,4212,141,Số hữu tỉ,D,B,Sai,1703,25,25,het_luot_goi
+cong_cu,4213,141,Số hữu tỉ,D,B,Sai,1131,25,25,het_luot_goi
+cong_cu,4214,141,Số hữu tỉ,C,B,Sai,1478,25,25,het_luot_goi
+cong_cu,4215,141,Số hữu tỉ,C,B,Sai,1105,25,24,het_luot_goi
+cong_cu,4216,141,Số hữu tỉ,C,B,Sai,5005,25,10,het_luot_goi
+cong_cu,4217,141,Số hữu tỉ,D,B,Sai,1118,25,24,het_luot_goi
+cong_cu,4218,141,Số hữu tỉ,A,C,Sai,1810,25,17,het_luot_goi
+cong_cu,4219,141,Số hữu tỉ,B,,KXĐ,9216,3,0,het_token
+cong_cu,4220,141,Số hữu tỉ,D,B,Sai,1997,25,2,het_luot_goi
+cong_cu,4221,141,Số hữu tỉ,D,B,Sai,1351,25,12,het_luot_goi
+cong_cu,4222,141,Số hữu tỉ,A,C,Sai,2017,25,24,het_luot_goi
+cong_cu,4223,141,Số hữu tỉ,A,C,Sai,1781,25,25,het_luot_goi
+cong_cu,4224,141,Số hữu tỉ,C,B,Sai,1578,25,25,het_luot_goi
+cong_cu,4225,141,Số hữu tỉ,D,B,Sai,1017,25,5,het_luot_goi
+cong_cu,4226,141,Số hữu tỉ,A,,KXĐ,9216,13,0,het_token
+cong_cu,4227,141,Số hữu tỉ,A,C,Sai,1804,25,25,het_luot_goi
+cong_cu,4228,141,Số hữu tỉ,D,B,Sai,1319,25,22,het_luot_goi
+cong_cu,4229,141,Số hữu tỉ,D,,KXĐ,9216,1,0,het_token
+cong_cu,4230,141,Số hữu tỉ,D,B,Sai,1523,25,25,het_luot_goi
+cong_cu,4231,141,Số hữu tỉ,C,B,Sai,1370,25,25,het_luot_goi
+cong_cu,4232,141,Số hữu tỉ,C,,KXĐ,9216,4,1,het_token
+cong_cu,4233,141,Số hữu tỉ,D,B,Sai,1659,25,6,het_luot_goi
+cong_cu,4174,141,Số nguyên,B,C,Sai,1302,25,25,het_luot_goi
+cong_cu,4175,141,Số nguyên,D,B,Sai,1315,25,25,het_luot_goi
+cong_cu,4176,141,Số nguyên,B,,KXĐ,9216,23,23,het_token
+cong_cu,4177,141,Số nguyên,D,B,Sai,1229,25,25,het_luot_goi
+cong_cu,4178,141,Số nguyên,C,C,Đúng,1230,25,25,het_luot_goi
+cong_cu,4179,141,Số nguyên,A,C,Sai,1248,25,25,het_luot_goi
+cong_cu,4180,141,Số nguyên,C,B,Sai,1582,25,25,het_luot_goi
+cong_cu,4181,141,Số nguyên,A,C,Sai,1063,25,25,het_luot_goi
+cong_cu,4182,141,Số nguyên,C,C,Đúng,1395,25,25,het_luot_goi
+cong_cu,4183,141,Số nguyên,B,B,Đúng,1712,25,24,het_luot_goi
+cong_cu,4184,141,Số nguyên,C,B,Sai,1003,25,25,het_luot_goi
+cong_cu,4185,141,Số nguyên,A,B,Sai,1317,25,25,het_luot_goi
+cong_cu,4186,141,Số nguyên,A,C,Sai,1166,25,25,het_luot_goi
+cong_cu,4187,141,Số nguyên,B,C,Sai,1063,25,25,het_luot_goi
+cong_cu,4188,141,Số nguyên,A,C,Sai,1314,25,25,het_luot_goi
+cong_cu,4189,141,Số nguyên,C,B,Sai,1179,25,9,het_luot_goi
+cong_cu,4190,141,Số nguyên,D,B,Sai,1581,25,25,het_luot_goi
+cong_cu,4191,141,Số nguyên,C,C,Đúng,1288,25,25,het_luot_goi
+cong_cu,4192,141,Số nguyên,D,D,Đúng,1327,25,25,het_luot_goi
+cong_cu,4193,141,Số nguyên,B,B,Đúng,1228,25,25,het_luot_goi
+cong_cu,4194,141,Số nguyên,D,B,Sai,1187,25,25,het_luot_goi
+cong_cu,4195,141,Số nguyên,B,B,Đúng,1263,25,25,het_luot_goi
+cong_cu,4196,141,Số nguyên,C,C,Đúng,1044,25,25,het_luot_goi
+cong_cu,4197,141,Số nguyên,B,B,Đúng,1307,25,25,het_luot_goi
+cong_cu,4198,141,Số nguyên,C,C,Đúng,1698,25,25,het_luot_goi
+cong_cu,4199,141,Số nguyên,D,D,Đúng,1282,25,25,het_luot_goi
+cong_cu,4200,141,Số nguyên,D,B,Sai,1594,25,25,het_luot_goi
+cong_cu,4201,141,Số nguyên,D,B,Sai,1480,25,25,het_luot_goi
+cong_cu,4202,141,Số nguyên,B,C,Sai,1063,25,25,het_luot_goi
+cong_cu,4203,141,Số nguyên,D,D,Đúng,1231,25,25,het_luot_goi
+cong_cu,4234,141,Số vô tỉ,C,C,Đúng,1461,25,25,het_luot_goi
+cong_cu,4235,141,Số vô tỉ,A,A,Đúng,1194,25,25,het_luot_goi
+cong_cu,4236,141,Số vô tỉ,C,C,Đúng,994,25,5,het_luot_goi
+cong_cu,4237,141,Số vô tỉ,A,B,Sai,1987,25,21,het_luot_goi
+cong_cu,4238,141,Số vô tỉ,B,B,Đúng,1142,25,25,het_luot_goi
+cong_cu,4239,141,Số vô tỉ,D,D,Đúng,1264,25,4,het_luot_goi
+cong_cu,4240,141,Số vô tỉ,B,C,Sai,1507,25,25,het_luot_goi
+cong_cu,4241,141,Số vô tỉ,C,C,Đúng,1551,25,25,het_luot_goi
+cong_cu,4242,141,Số vô tỉ,A,C,Sai,1253,25,25,het_luot_goi
+cong_cu,4243,141,Số vô tỉ,D,D,Đúng,2905,25,2,het_luot_goi
+cong_cu,4244,141,Số vô tỉ,D,D,Đúng,1229,25,25,het_luot_goi
+cong_cu,4245,141,Số vô tỉ,B,B,Đúng,1708,25,25,het_luot_goi
+cong_cu,4246,141,Số vô tỉ,D,,KXĐ,9216,21,15,het_token
+cong_cu,4247,141,Số vô tỉ,B,B,Đúng,6734,25,3,het_luot_goi
+cong_cu,4248,141,Số vô tỉ,C,C,Đúng,5976,5,1,ket_thuc
+cong_cu,4249,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+cong_cu,4250,141,Số vô tỉ,B,,KXĐ,9216,10,9,het_token
+cong_cu,4251,141,Số vô tỉ,A,C,Sai,3413,17,0,ket_thuc
+cong_cu,4252,141,Số vô tỉ,D,D,Đúng,869,25,13,het_luot_goi
+cong_cu,4253,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+cong_cu,4254,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+cong_cu,4255,141,Số vô tỉ,D,C,Sai,4158,0,0,ket_thuc
+cong_cu,4256,141,Số vô tỉ,C,C,Đúng,7761,0,0,ket_thuc
+cong_cu,4257,141,Số vô tỉ,B,B,Đúng,2281,25,22,het_luot_goi
+cong_cu,4258,141,Số vô tỉ,B,B,Đúng,2024,25,24,het_luot_goi
+cong_cu,4259,141,Số vô tỉ,C,C,Đúng,1668,25,25,het_luot_goi
+cong_cu,4260,141,Số vô tỉ,B,B,Đúng,967,25,25,het_luot_goi
+cong_cu,4261,141,Số vô tỉ,A,C,Sai,1103,25,1,het_luot_goi
+cong_cu,4262,141,Số vô tỉ,D,,KXĐ,9216,3,0,het_token
+cong_cu,4263,141,Số vô tỉ,D,D,Đúng,1389,25,23,het_luot_goi
+cong_cu,4873,142,Số hữu tỉ,A,B,Sai,2509,25,0,het_luot_goi
+cong_cu,4874,142,Số hữu tỉ,D,A,Sai,1955,25,0,het_luot_goi
+cong_cu,4875,142,Số hữu tỉ,D,C,Sai,2133,25,1,het_luot_goi
+cong_cu,4876,142,Số hữu tỉ,D,D,Đúng,1913,25,0,het_luot_goi
+cong_cu,4877,142,Số hữu tỉ,C,C,Đúng,1427,25,1,het_luot_goi
+cong_cu,4878,142,Số hữu tỉ,A,C,Sai,3343,25,15,het_luot_goi
+cong_cu,4879,142,Số hữu tỉ,B,C,Sai,1913,25,0,het_luot_goi
+cong_cu,4880,142,Số hữu tỉ,A,B,Sai,1571,25,12,het_luot_goi
+cong_cu,4881,142,Số hữu tỉ,C,C,Đúng,1897,25,0,het_luot_goi
+cong_cu,4882,142,Số hữu tỉ,B,C,Sai,1763,25,0,het_luot_goi
+cong_cu,4883,142,Số hữu tỉ,A,B,Sai,1419,25,1,het_luot_goi
+cong_cu,4884,142,Số hữu tỉ,D,D,Đúng,1423,25,1,het_luot_goi
+cong_cu,4885,142,Số hữu tỉ,A,B,Sai,1541,25,1,het_luot_goi
+cong_cu,4886,142,Số hữu tỉ,B,C,Sai,1265,25,3,het_luot_goi
+cong_cu,4887,142,Số hữu tỉ,C,C,Đúng,1589,25,0,het_luot_goi
+cong_cu,4888,142,Số hữu tỉ,C,C,Đúng,2205,25,1,het_luot_goi
+cong_cu,4889,142,Số hữu tỉ,B,C,Sai,853,25,2,het_luot_goi
+cong_cu,4890,142,Số hữu tỉ,B,C,Sai,945,25,0,het_luot_goi
+cong_cu,4891,142,Số hữu tỉ,A,C,Sai,1525,25,1,het_luot_goi
+cong_cu,4892,142,Số hữu tỉ,C,C,Đúng,1421,25,1,het_luot_goi
+cong_cu,4893,142,Số hữu tỉ,A,B,Sai,3623,25,0,het_luot_goi
+cong_cu,4894,142,Số hữu tỉ,C,B,Sai,1329,25,1,het_luot_goi
+cong_cu,4895,142,Số hữu tỉ,B,B,Đúng,1547,25,0,het_luot_goi
+cong_cu,4896,142,Số hữu tỉ,D,C,Sai,927,25,0,het_luot_goi
+cong_cu,4897,142,Số hữu tỉ,B,B,Đúng,2087,25,0,het_luot_goi
+cong_cu,4898,142,Số hữu tỉ,D,C,Sai,2945,25,0,het_luot_goi
+cong_cu,4899,142,Số hữu tỉ,B,C,Sai,1385,25,0,het_luot_goi
+cong_cu,4900,142,Số hữu tỉ,D,A,Sai,865,25,0,het_luot_goi
+cong_cu,4901,142,Số hữu tỉ,D,D,Đúng,3139,25,0,het_luot_goi
+cong_cu,4902,142,Số hữu tỉ,A,B,Sai,3241,25,0,het_luot_goi
+cong_cu,4843,142,Số nguyên,B,C,Sai,1385,25,10,het_luot_goi
+cong_cu,4844,142,Số nguyên,D,B,Sai,1799,25,0,het_luot_goi
+cong_cu,4845,142,Số nguyên,D,B,Sai,1405,25,0,het_luot_goi
+cong_cu,4846,142,Số nguyên,D,A,Sai,1727,25,0,het_luot_goi
+cong_cu,4847,142,Số nguyên,A,B,Sai,1409,25,0,het_luot_goi
+cong_cu,4848,142,Số nguyên,B,A,Sai,1003,25,0,het_luot_goi
+cong_cu,4849,142,Số nguyên,C,C,Đúng,1301,25,0,het_luot_goi
+cong_cu,4850,142,Số nguyên,C,C,Đúng,3497,25,0,het_luot_goi
+cong_cu,4851,142,Số nguyên,D,D,Đúng,1403,25,0,het_luot_goi
+cong_cu,4852,142,Số nguyên,A,B,Sai,859,25,0,het_luot_goi
+cong_cu,4853,142,Số nguyên,D,A,Sai,1491,25,0,het_luot_goi
+cong_cu,4854,142,Số nguyên,D,D,Đúng,1427,25,0,het_luot_goi
+cong_cu,4855,142,Số nguyên,B,A,Sai,1187,25,1,het_luot_goi
+cong_cu,4856,142,Số nguyên,B,B,Đúng,1649,25,0,het_luot_goi
+cong_cu,4857,142,Số nguyên,C,C,Đúng,985,25,16,het_luot_goi
+cong_cu,4858,142,Số nguyên,B,B,Đúng,2653,25,0,het_luot_goi
+cong_cu,4859,142,Số nguyên,A,B,Sai,1285,25,0,het_luot_goi
+cong_cu,4860,142,Số nguyên,C,C,Đúng,1773,25,13,het_luot_goi
+cong_cu,4861,142,Số nguyên,B,A,Sai,2199,25,0,het_luot_goi
+cong_cu,4862,142,Số nguyên,D,A,Sai,1229,25,0,het_luot_goi
+cong_cu,4863,142,Số nguyên,C,C,Đúng,1505,25,0,het_luot_goi
+cong_cu,4864,142,Số nguyên,B,C,Sai,1491,25,2,het_luot_goi
+cong_cu,4865,142,Số nguyên,B,B,Đúng,1395,25,0,het_luot_goi
+cong_cu,4866,142,Số nguyên,D,D,Đúng,1289,25,0,het_luot_goi
+cong_cu,4867,142,Số nguyên,B,B,Đúng,1413,25,1,het_luot_goi
+cong_cu,4868,142,Số nguyên,B,B,Đúng,1479,25,0,het_luot_goi
+cong_cu,4869,142,Số nguyên,A,B,Sai,2019,25,0,het_luot_goi
+cong_cu,4870,142,Số nguyên,A,B,Sai,1385,25,2,het_luot_goi
+cong_cu,4871,142,Số nguyên,B,B,Đúng,1847,25,2,het_luot_goi
+cong_cu,4872,142,Số nguyên,A,B,Sai,1355,25,0,het_luot_goi
+cong_cu,4903,142,Số vô tỉ,C,C,Đúng,2005,25,19,het_luot_goi
+cong_cu,4904,142,Số vô tỉ,B,B,Đúng,1909,25,1,het_luot_goi
+cong_cu,4905,142,Số vô tỉ,B,C,Sai,2157,25,0,het_luot_goi
+cong_cu,4906,142,Số vô tỉ,C,C,Đúng,2187,25,0,het_luot_goi
+cong_cu,4907,142,Số vô tỉ,B,C,Sai,2003,25,0,het_luot_goi
+cong_cu,4908,142,Số vô tỉ,A,B,Sai,2619,25,17,het_luot_goi
+cong_cu,4909,142,Số vô tỉ,C,C,Đúng,1491,25,2,het_luot_goi
+cong_cu,4910,142,Số vô tỉ,B,,KXĐ,9216,19,0,het_token
+cong_cu,4911,142,Số vô tỉ,A,B,Sai,1541,25,0,het_luot_goi
+cong_cu,4912,142,Số vô tỉ,B,C,Sai,6359,25,1,het_luot_goi
+cong_cu,4913,142,Số vô tỉ,B,C,Sai,1115,25,0,het_luot_goi
+cong_cu,4914,142,Số vô tỉ,A,C,Sai,4801,25,0,het_luot_goi
+cong_cu,4915,142,Số vô tỉ,C,C,Đúng,1559,25,0,het_luot_goi
+cong_cu,4916,142,Số vô tỉ,A,C,Sai,951,25,0,het_luot_goi
+cong_cu,4917,142,Số vô tỉ,B,C,Sai,1581,25,0,het_luot_goi
+cong_cu,4918,142,Số vô tỉ,A,C,Sai,1695,25,0,het_luot_goi
+cong_cu,4919,142,Số vô tỉ,D,D,Đúng,2263,25,0,het_luot_goi
+cong_cu,4920,142,Số vô tỉ,A,A,Đúng,6369,25,1,het_luot_goi
+cong_cu,4921,142,Số vô tỉ,A,B,Sai,1107,25,16,het_luot_goi
+cong_cu,4922,142,Số vô tỉ,B,C,Sai,3389,25,0,het_luot_goi
+cong_cu,4923,142,Số vô tỉ,B,C,Sai,1783,25,19,het_luot_goi
+cong_cu,4924,142,Số vô tỉ,C,C,Đúng,1285,25,8,het_luot_goi
+cong_cu,4925,142,Số vô tỉ,C,C,Đúng,1157,25,0,het_luot_goi
+cong_cu,4926,142,Số vô tỉ,D,C,Sai,1735,25,0,het_luot_goi
+cong_cu,4927,142,Số vô tỉ,D,D,Đúng,3513,25,0,het_luot_goi
+cong_cu,4928,142,Số vô tỉ,B,C,Sai,3905,25,0,het_luot_goi
+cong_cu,4929,142,Số vô tỉ,D,C,Sai,3631,25,0,het_luot_goi
+cong_cu,4930,142,Số vô tỉ,D,D,Đúng,1429,25,1,het_luot_goi
+cong_cu,4931,142,Số vô tỉ,A,C,Sai,1245,25,1,het_luot_goi
+cong_cu,4932,142,Số vô tỉ,B,C,Sai,1053,25,3,het_luot_goi

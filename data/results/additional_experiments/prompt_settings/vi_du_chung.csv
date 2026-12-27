@@ -1,0 +1,811 @@
+﻿thiet_lap,stt,dang,loai_so,dap_an,chon,ket_qua,token,luot_goi,luot_loi,ly_do_dung
+vi_du_chung,3061,123,Số hữu tỉ,A,A,Đúng,5425,0,0,ket_thuc
+vi_du_chung,3062,123,Số hữu tỉ,B,B,Đúng,5900,0,0,ket_thuc
+vi_du_chung,3063,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3064,123,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3065,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3066,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3067,123,Số hữu tỉ,C,C,Đúng,4277,0,0,ket_thuc
+vi_du_chung,3068,123,Số hữu tỉ,C,C,Đúng,8781,0,0,ket_thuc
+vi_du_chung,3069,123,Số hữu tỉ,D,D,Đúng,8742,0,0,ket_thuc
+vi_du_chung,3070,123,Số hữu tỉ,D,D,Đúng,8621,0,0,ket_thuc
+vi_du_chung,3071,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3072,123,Số hữu tỉ,D,D,Đúng,7346,0,0,ket_thuc
+vi_du_chung,3073,123,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3074,123,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3075,123,Số hữu tỉ,C,C,Đúng,6710,0,0,ket_thuc
+vi_du_chung,3076,123,Số hữu tỉ,D,D,Đúng,5462,0,0,ket_thuc
+vi_du_chung,3077,123,Số hữu tỉ,A,A,Đúng,6843,0,0,ket_thuc
+vi_du_chung,3078,123,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3079,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3080,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3081,123,Số hữu tỉ,D,B,Sai,6529,0,0,ket_thuc
+vi_du_chung,3082,123,Số hữu tỉ,D,D,Đúng,5978,0,0,ket_thuc
+vi_du_chung,3083,123,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3084,123,Số hữu tỉ,C,C,Đúng,3136,0,0,ket_thuc
+vi_du_chung,3085,123,Số hữu tỉ,B,B,Đúng,5066,0,0,ket_thuc
+vi_du_chung,3086,123,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3087,123,Số hữu tỉ,B,C,Sai,7597,0,0,ket_thuc
+vi_du_chung,3088,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3089,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3090,123,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3031,123,Số nguyên,A,A,Đúng,6728,0,0,ket_thuc
+vi_du_chung,3032,123,Số nguyên,C,C,Đúng,7182,0,0,ket_thuc
+vi_du_chung,3033,123,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3034,123,Số nguyên,B,C,Sai,2966,0,0,ket_thuc
+vi_du_chung,3035,123,Số nguyên,B,B,Đúng,7314,0,0,ket_thuc
+vi_du_chung,3036,123,Số nguyên,C,C,Đúng,7012,0,0,ket_thuc
+vi_du_chung,3037,123,Số nguyên,D,D,Đúng,5681,0,0,ket_thuc
+vi_du_chung,3038,123,Số nguyên,D,D,Đúng,3579,0,0,ket_thuc
+vi_du_chung,3039,123,Số nguyên,C,C,Đúng,1789,0,0,ket_thuc
+vi_du_chung,3040,123,Số nguyên,C,C,Đúng,6530,0,0,ket_thuc
+vi_du_chung,3041,123,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3042,123,Số nguyên,A,C,Sai,2354,0,0,ket_thuc
+vi_du_chung,3043,123,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3044,123,Số nguyên,C,C,Đúng,2128,0,0,ket_thuc
+vi_du_chung,3045,123,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3046,123,Số nguyên,C,C,Đúng,4597,0,0,ket_thuc
+vi_du_chung,3047,123,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3048,123,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3049,123,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3050,123,Số nguyên,A,A,Đúng,5507,0,0,ket_thuc
+vi_du_chung,3051,123,Số nguyên,C,B,Sai,5647,0,0,ket_thuc
+vi_du_chung,3052,123,Số nguyên,C,C,Đúng,3661,0,0,ket_thuc
+vi_du_chung,3053,123,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3054,123,Số nguyên,A,C,Sai,2079,0,0,ket_thuc
+vi_du_chung,3055,123,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3056,123,Số nguyên,D,B,Sai,4762,0,0,ket_thuc
+vi_du_chung,3057,123,Số nguyên,C,C,Đúng,3832,0,0,ket_thuc
+vi_du_chung,3058,123,Số nguyên,A,C,Sai,5525,0,0,ket_thuc
+vi_du_chung,3059,123,Số nguyên,D,B,Sai,2907,0,0,ket_thuc
+vi_du_chung,3060,123,Số nguyên,D,B,Sai,4096,0,0,ket_thuc
+vi_du_chung,3091,123,Số vô tỉ,C,B,Sai,4434,0,0,ket_thuc
+vi_du_chung,3092,123,Số vô tỉ,B,B,Đúng,5284,0,0,ket_thuc
+vi_du_chung,3093,123,Số vô tỉ,C,C,Đúng,7374,0,0,ket_thuc
+vi_du_chung,3094,123,Số vô tỉ,A,A,Đúng,7105,0,0,ket_thuc
+vi_du_chung,3095,123,Số vô tỉ,B,B,Đúng,4971,0,0,ket_thuc
+vi_du_chung,3096,123,Số vô tỉ,D,D,Đúng,5003,0,0,ket_thuc
+vi_du_chung,3097,123,Số vô tỉ,B,B,Đúng,7103,0,0,ket_thuc
+vi_du_chung,3098,123,Số vô tỉ,C,C,Đúng,5432,0,0,ket_thuc
+vi_du_chung,3099,123,Số vô tỉ,C,C,Đúng,8544,0,0,ket_thuc
+vi_du_chung,3100,123,Số vô tỉ,D,D,Đúng,4449,0,0,ket_thuc
+vi_du_chung,3101,123,Số vô tỉ,D,D,Đúng,4527,0,0,ket_thuc
+vi_du_chung,3102,123,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3103,123,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3104,123,Số vô tỉ,A,A,Đúng,5104,0,0,ket_thuc
+vi_du_chung,3105,123,Số vô tỉ,D,B,Sai,2517,0,0,ket_thuc
+vi_du_chung,3106,123,Số vô tỉ,A,A,Đúng,4053,0,0,ket_thuc
+vi_du_chung,3107,123,Số vô tỉ,A,A,Đúng,6356,0,0,ket_thuc
+vi_du_chung,3108,123,Số vô tỉ,B,B,Đúng,3228,0,0,ket_thuc
+vi_du_chung,3109,123,Số vô tỉ,C,C,Đúng,4005,0,0,ket_thuc
+vi_du_chung,3110,123,Số vô tỉ,C,C,Đúng,4764,0,0,ket_thuc
+vi_du_chung,3111,123,Số vô tỉ,C,C,Đúng,5055,0,0,ket_thuc
+vi_du_chung,3112,123,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3113,123,Số vô tỉ,B,B,Đúng,6360,0,0,ket_thuc
+vi_du_chung,3114,123,Số vô tỉ,A,A,Đúng,6783,0,0,ket_thuc
+vi_du_chung,3115,123,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3116,123,Số vô tỉ,A,A,Đúng,7488,0,0,ket_thuc
+vi_du_chung,3117,123,Số vô tỉ,D,B,Sai,5304,0,0,ket_thuc
+vi_du_chung,3118,123,Số vô tỉ,C,C,Đúng,4775,0,0,ket_thuc
+vi_du_chung,3119,123,Số vô tỉ,A,A,Đúng,2802,0,0,ket_thuc
+vi_du_chung,3120,123,Số vô tỉ,C,C,Đúng,4618,0,0,ket_thuc
+vi_du_chung,3331,126,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3332,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3333,126,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3334,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3335,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3336,126,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3337,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3338,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3339,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3340,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3341,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3342,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3343,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3344,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3345,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3346,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3347,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3348,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3349,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3350,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3351,126,Số hữu tỉ,B,C,Sai,8856,0,0,ket_thuc
+vi_du_chung,3352,126,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3353,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3354,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3355,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3356,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3357,126,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3358,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3359,126,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3360,126,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3301,126,Số nguyên,B,B,Đúng,7245,0,0,ket_thuc
+vi_du_chung,3302,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3303,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3304,126,Số nguyên,A,A,Đúng,7996,0,0,ket_thuc
+vi_du_chung,3305,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3306,126,Số nguyên,D,D,Đúng,7326,0,0,ket_thuc
+vi_du_chung,3307,126,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3308,126,Số nguyên,D,D,Đúng,4987,0,0,ket_thuc
+vi_du_chung,3309,126,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3310,126,Số nguyên,B,B,Đúng,6005,0,0,ket_thuc
+vi_du_chung,3311,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3312,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3313,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3314,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3315,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3316,126,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3317,126,Số nguyên,D,D,Đúng,6555,0,0,ket_thuc
+vi_du_chung,3318,126,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3319,126,Số nguyên,D,B,Sai,8769,0,0,ket_thuc
+vi_du_chung,3320,126,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3321,126,Số nguyên,C,C,Đúng,5065,0,0,ket_thuc
+vi_du_chung,3322,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3323,126,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3324,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3325,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3326,126,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3327,126,Số nguyên,C,C,Đúng,6024,0,0,ket_thuc
+vi_du_chung,3328,126,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3329,126,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3330,126,Số nguyên,B,C,Sai,7396,0,0,ket_thuc
+vi_du_chung,3361,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3362,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3363,126,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3364,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3365,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3366,126,Số vô tỉ,B,B,Đúng,7797,0,0,ket_thuc
+vi_du_chung,3367,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3368,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3369,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3370,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3371,126,Số vô tỉ,D,D,Đúng,7843,0,0,ket_thuc
+vi_du_chung,3372,126,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3373,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3374,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3375,126,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3376,126,Số vô tỉ,B,B,Đúng,9000,0,0,ket_thuc
+vi_du_chung,3377,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3378,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3379,126,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3380,126,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,3381,126,Số vô tỉ,D,D,Đúng,7980,0,0,ket_thuc
+vi_du_chung,3382,126,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3383,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,3384,126,Số vô tỉ,B,C,Sai,8475,0,0,ket_thuc
+vi_du_chung,3385,126,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3386,126,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,3387,126,Số vô tỉ,A,C,Sai,8411,0,0,ket_thuc
+vi_du_chung,3388,126,Số vô tỉ,A,B,Sai,8833,0,0,ket_thuc
+vi_du_chung,3389,126,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,3390,126,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4294,135,Số hữu tỉ,A,A,Đúng,7165,0,0,ket_thuc
+vi_du_chung,4295,135,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4296,135,Số hữu tỉ,D,D,Đúng,8281,0,0,ket_thuc
+vi_du_chung,4297,135,Số hữu tỉ,D,D,Đúng,7017,0,0,ket_thuc
+vi_du_chung,4298,135,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4299,135,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4300,135,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4301,135,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4302,135,Số hữu tỉ,B,B,Đúng,4192,0,0,ket_thuc
+vi_du_chung,4303,135,Số hữu tỉ,D,D,Đúng,6931,0,0,ket_thuc
+vi_du_chung,4304,135,Số hữu tỉ,B,B,Đúng,9180,0,0,ket_thuc
+vi_du_chung,4305,135,Số hữu tỉ,C,C,Đúng,5083,0,0,ket_thuc
+vi_du_chung,4306,135,Số hữu tỉ,B,B,Đúng,5560,0,0,ket_thuc
+vi_du_chung,4307,135,Số hữu tỉ,A,A,Đúng,8498,0,0,ket_thuc
+vi_du_chung,4308,135,Số hữu tỉ,C,C,Đúng,7761,0,0,ket_thuc
+vi_du_chung,4309,135,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4310,135,Số hữu tỉ,A,A,Đúng,6318,0,0,ket_thuc
+vi_du_chung,4311,135,Số hữu tỉ,B,B,Đúng,8767,0,0,ket_thuc
+vi_du_chung,4312,135,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4313,135,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4314,135,Số hữu tỉ,C,C,Đúng,8927,0,0,ket_thuc
+vi_du_chung,4315,135,Số hữu tỉ,D,D,Đúng,7647,0,0,ket_thuc
+vi_du_chung,4316,135,Số hữu tỉ,A,A,Đúng,5454,0,0,ket_thuc
+vi_du_chung,4317,135,Số hữu tỉ,D,D,Đúng,8278,0,0,ket_thuc
+vi_du_chung,4318,135,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4319,135,Số hữu tỉ,D,D,Đúng,7242,0,0,ket_thuc
+vi_du_chung,4320,135,Số hữu tỉ,B,B,Đúng,6348,0,0,ket_thuc
+vi_du_chung,4321,135,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4322,135,Số hữu tỉ,C,C,Đúng,4742,0,0,ket_thuc
+vi_du_chung,4323,135,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4264,135,Số nguyên,C,B,Sai,6086,0,0,ket_thuc
+vi_du_chung,4265,135,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4266,135,Số nguyên,D,D,Đúng,6082,0,0,ket_thuc
+vi_du_chung,4267,135,Số nguyên,C,C,Đúng,5110,0,0,ket_thuc
+vi_du_chung,4268,135,Số nguyên,C,C,Đúng,5588,0,0,ket_thuc
+vi_du_chung,4269,135,Số nguyên,C,C,Đúng,5478,0,0,ket_thuc
+vi_du_chung,4270,135,Số nguyên,D,D,Đúng,5784,0,0,ket_thuc
+vi_du_chung,4271,135,Số nguyên,B,B,Đúng,6188,0,0,ket_thuc
+vi_du_chung,4272,135,Số nguyên,A,A,Đúng,8002,0,0,ket_thuc
+vi_du_chung,4273,135,Số nguyên,C,C,Đúng,6299,0,0,ket_thuc
+vi_du_chung,4274,135,Số nguyên,B,B,Đúng,4384,0,0,ket_thuc
+vi_du_chung,4275,135,Số nguyên,B,B,Đúng,4999,0,0,ket_thuc
+vi_du_chung,4276,135,Số nguyên,B,B,Đúng,6460,0,0,ket_thuc
+vi_du_chung,4277,135,Số nguyên,B,B,Đúng,5358,0,0,ket_thuc
+vi_du_chung,4278,135,Số nguyên,D,D,Đúng,4617,0,0,ket_thuc
+vi_du_chung,4279,135,Số nguyên,B,B,Đúng,8176,0,0,ket_thuc
+vi_du_chung,4280,135,Số nguyên,D,D,Đúng,4422,0,0,ket_thuc
+vi_du_chung,4281,135,Số nguyên,B,B,Đúng,6068,0,0,ket_thuc
+vi_du_chung,4282,135,Số nguyên,A,A,Đúng,4560,0,0,ket_thuc
+vi_du_chung,4283,135,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4284,135,Số nguyên,B,B,Đúng,5587,0,0,ket_thuc
+vi_du_chung,4285,135,Số nguyên,D,D,Đúng,7132,0,0,ket_thuc
+vi_du_chung,4286,135,Số nguyên,A,A,Đúng,4524,0,0,ket_thuc
+vi_du_chung,4287,135,Số nguyên,D,D,Đúng,4485,0,0,ket_thuc
+vi_du_chung,4288,135,Số nguyên,C,C,Đúng,5958,0,0,ket_thuc
+vi_du_chung,4289,135,Số nguyên,A,A,Đúng,6807,0,0,ket_thuc
+vi_du_chung,4290,135,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4291,135,Số nguyên,A,A,Đúng,3524,0,0,ket_thuc
+vi_du_chung,4292,135,Số nguyên,A,A,Đúng,8691,0,0,ket_thuc
+vi_du_chung,4293,135,Số nguyên,D,D,Đúng,5142,0,0,ket_thuc
+vi_du_chung,4324,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4325,135,Số vô tỉ,A,A,Đúng,6146,0,0,ket_thuc
+vi_du_chung,4326,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4327,135,Số vô tỉ,A,C,Sai,3386,0,0,ket_thuc
+vi_du_chung,4328,135,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4329,135,Số vô tỉ,A,A,Đúng,5496,0,0,ket_thuc
+vi_du_chung,4330,135,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4331,135,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4332,135,Số vô tỉ,B,B,Đúng,8967,0,0,ket_thuc
+vi_du_chung,4333,135,Số vô tỉ,D,D,Đúng,5741,0,0,ket_thuc
+vi_du_chung,4334,135,Số vô tỉ,D,D,Đúng,8137,0,0,ket_thuc
+vi_du_chung,4335,135,Số vô tỉ,C,C,Đúng,5330,0,0,ket_thuc
+vi_du_chung,4336,135,Số vô tỉ,C,C,Đúng,6009,0,0,ket_thuc
+vi_du_chung,4337,135,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4338,135,Số vô tỉ,C,C,Đúng,8848,0,0,ket_thuc
+vi_du_chung,4339,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4340,135,Số vô tỉ,B,B,Đúng,5623,0,0,ket_thuc
+vi_du_chung,4341,135,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4342,135,Số vô tỉ,B,B,Đúng,8009,0,0,ket_thuc
+vi_du_chung,4343,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4344,135,Số vô tỉ,C,C,Đúng,7408,0,0,ket_thuc
+vi_du_chung,4345,135,Số vô tỉ,B,B,Đúng,5228,0,0,ket_thuc
+vi_du_chung,4346,135,Số vô tỉ,D,D,Đúng,4420,0,0,ket_thuc
+vi_du_chung,4347,135,Số vô tỉ,D,D,Đúng,6134,0,0,ket_thuc
+vi_du_chung,4348,135,Số vô tỉ,B,B,Đúng,5468,0,0,ket_thuc
+vi_du_chung,4349,135,Số vô tỉ,B,B,Đúng,6140,0,0,ket_thuc
+vi_du_chung,4350,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4351,135,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4352,135,Số vô tỉ,D,D,Đúng,5425,0,0,ket_thuc
+vi_du_chung,4353,135,Số vô tỉ,C,C,Đúng,5102,0,0,ket_thuc
+vi_du_chung,4699,136,Số hữu tỉ,A,A,Đúng,3903,0,0,ket_thuc
+vi_du_chung,4700,136,Số hữu tỉ,D,D,Đúng,7116,0,0,ket_thuc
+vi_du_chung,4701,136,Số hữu tỉ,B,B,Đúng,3515,0,0,ket_thuc
+vi_du_chung,4702,136,Số hữu tỉ,D,D,Đúng,2807,0,0,ket_thuc
+vi_du_chung,4703,136,Số hữu tỉ,C,C,Đúng,2029,0,0,ket_thuc
+vi_du_chung,4704,136,Số hữu tỉ,A,A,Đúng,4694,0,0,ket_thuc
+vi_du_chung,4705,136,Số hữu tỉ,B,B,Đúng,2124,0,0,ket_thuc
+vi_du_chung,4706,136,Số hữu tỉ,D,D,Đúng,2595,0,0,ket_thuc
+vi_du_chung,4707,136,Số hữu tỉ,B,B,Đúng,9207,0,0,ket_thuc
+vi_du_chung,4708,136,Số hữu tỉ,C,C,Đúng,2492,0,0,ket_thuc
+vi_du_chung,4709,136,Số hữu tỉ,C,C,Đúng,3485,0,0,ket_thuc
+vi_du_chung,4710,136,Số hữu tỉ,C,C,Đúng,6653,0,0,ket_thuc
+vi_du_chung,4711,136,Số hữu tỉ,C,C,Đúng,5000,0,0,ket_thuc
+vi_du_chung,4712,136,Số hữu tỉ,C,C,Đúng,3522,0,0,ket_thuc
+vi_du_chung,4713,136,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4714,136,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4715,136,Số hữu tỉ,B,B,Đúng,4684,0,0,ket_thuc
+vi_du_chung,4716,136,Số hữu tỉ,A,A,Đúng,3170,0,0,ket_thuc
+vi_du_chung,4717,136,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4718,136,Số hữu tỉ,C,C,Đúng,3028,0,0,ket_thuc
+vi_du_chung,4719,136,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4720,136,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4721,136,Số hữu tỉ,A,A,Đúng,3667,0,0,ket_thuc
+vi_du_chung,4722,136,Số hữu tỉ,C,C,Đúng,4490,0,0,ket_thuc
+vi_du_chung,4723,136,Số hữu tỉ,D,D,Đúng,5657,0,0,ket_thuc
+vi_du_chung,4724,136,Số hữu tỉ,D,D,Đúng,3332,0,0,ket_thuc
+vi_du_chung,4725,136,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4726,136,Số hữu tỉ,C,C,Đúng,5731,0,0,ket_thuc
+vi_du_chung,4727,136,Số hữu tỉ,C,C,Đúng,3035,0,0,ket_thuc
+vi_du_chung,4728,136,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4669,136,Số nguyên,C,C,Đúng,2099,0,0,ket_thuc
+vi_du_chung,4670,136,Số nguyên,C,C,Đúng,3693,0,0,ket_thuc
+vi_du_chung,4671,136,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4672,136,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4673,136,Số nguyên,A,A,Đúng,3193,0,0,ket_thuc
+vi_du_chung,4674,136,Số nguyên,D,D,Đúng,3867,0,0,ket_thuc
+vi_du_chung,4675,136,Số nguyên,C,C,Đúng,3083,0,0,ket_thuc
+vi_du_chung,4676,136,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4677,136,Số nguyên,D,D,Đúng,2336,0,0,ket_thuc
+vi_du_chung,4678,136,Số nguyên,B,B,Đúng,2822,0,0,ket_thuc
+vi_du_chung,4679,136,Số nguyên,B,B,Đúng,2471,0,0,ket_thuc
+vi_du_chung,4680,136,Số nguyên,C,C,Đúng,1935,0,0,ket_thuc
+vi_du_chung,4681,136,Số nguyên,B,B,Đúng,1928,0,0,ket_thuc
+vi_du_chung,4682,136,Số nguyên,D,D,Đúng,2159,0,0,ket_thuc
+vi_du_chung,4683,136,Số nguyên,C,C,Đúng,1458,0,0,ket_thuc
+vi_du_chung,4684,136,Số nguyên,A,A,Đúng,4433,0,0,ket_thuc
+vi_du_chung,4685,136,Số nguyên,D,D,Đúng,6168,0,0,ket_thuc
+vi_du_chung,4686,136,Số nguyên,D,D,Đúng,3614,0,0,ket_thuc
+vi_du_chung,4687,136,Số nguyên,A,A,Đúng,2752,0,0,ket_thuc
+vi_du_chung,4688,136,Số nguyên,C,C,Đúng,2261,0,0,ket_thuc
+vi_du_chung,4689,136,Số nguyên,C,C,Đúng,6092,0,0,ket_thuc
+vi_du_chung,4690,136,Số nguyên,D,D,Đúng,2968,0,0,ket_thuc
+vi_du_chung,4691,136,Số nguyên,A,A,Đúng,6332,0,0,ket_thuc
+vi_du_chung,4692,136,Số nguyên,B,B,Đúng,2540,0,0,ket_thuc
+vi_du_chung,4693,136,Số nguyên,D,D,Đúng,3445,0,0,ket_thuc
+vi_du_chung,4694,136,Số nguyên,C,C,Đúng,3370,0,0,ket_thuc
+vi_du_chung,4695,136,Số nguyên,D,D,Đúng,2167,0,0,ket_thuc
+vi_du_chung,4696,136,Số nguyên,C,C,Đúng,4738,0,0,ket_thuc
+vi_du_chung,4697,136,Số nguyên,D,D,Đúng,2914,0,0,ket_thuc
+vi_du_chung,4698,136,Số nguyên,A,A,Đúng,2065,0,0,ket_thuc
+vi_du_chung,4729,136,Số vô tỉ,D,D,Đúng,6197,0,0,ket_thuc
+vi_du_chung,4730,136,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4731,136,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4732,136,Số vô tỉ,D,D,Đúng,3170,0,0,ket_thuc
+vi_du_chung,4733,136,Số vô tỉ,A,B,Sai,6047,0,0,ket_thuc
+vi_du_chung,4734,136,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4735,136,Số vô tỉ,A,A,Đúng,2898,0,0,ket_thuc
+vi_du_chung,4736,136,Số vô tỉ,D,A,Sai,4539,0,0,ket_thuc
+vi_du_chung,4737,136,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4738,136,Số vô tỉ,B,A,Sai,7181,0,0,ket_thuc
+vi_du_chung,4739,136,Số vô tỉ,C,C,Đúng,2667,0,0,ket_thuc
+vi_du_chung,4740,136,Số vô tỉ,C,C,Đúng,2906,0,0,ket_thuc
+vi_du_chung,4741,136,Số vô tỉ,A,A,Đúng,4396,0,0,ket_thuc
+vi_du_chung,4742,136,Số vô tỉ,C,C,Đúng,5244,0,0,ket_thuc
+vi_du_chung,4743,136,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4744,136,Số vô tỉ,C,C,Đúng,3121,0,0,ket_thuc
+vi_du_chung,4745,136,Số vô tỉ,A,A,Đúng,3224,0,0,ket_thuc
+vi_du_chung,4746,136,Số vô tỉ,A,A,Đúng,2894,0,0,ket_thuc
+vi_du_chung,4747,136,Số vô tỉ,A,A,Đúng,2606,0,0,ket_thuc
+vi_du_chung,4748,136,Số vô tỉ,D,D,Đúng,5780,0,0,ket_thuc
+vi_du_chung,4749,136,Số vô tỉ,C,A,Sai,4877,0,0,ket_thuc
+vi_du_chung,4750,136,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4751,136,Số vô tỉ,D,D,Đúng,3722,0,0,ket_thuc
+vi_du_chung,4752,136,Số vô tỉ,C,C,Đúng,2317,0,0,ket_thuc
+vi_du_chung,4753,136,Số vô tỉ,C,C,Đúng,2620,0,0,ket_thuc
+vi_du_chung,4754,136,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4755,136,Số vô tỉ,C,C,Đúng,4298,0,0,ket_thuc
+vi_du_chung,4756,136,Số vô tỉ,D,D,Đúng,3363,0,0,ket_thuc
+vi_du_chung,4757,136,Số vô tỉ,C,A,Sai,8410,0,0,ket_thuc
+vi_du_chung,4758,136,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1087,138,Số hữu tỉ,C,C,Đúng,6523,0,0,ket_thuc
+vi_du_chung,1088,138,Số hữu tỉ,C,C,Đúng,6316,0,0,ket_thuc
+vi_du_chung,1089,138,Số hữu tỉ,C,C,Đúng,3575,0,0,ket_thuc
+vi_du_chung,1090,138,Số hữu tỉ,C,C,Đúng,8917,0,0,ket_thuc
+vi_du_chung,1091,138,Số hữu tỉ,A,A,Đúng,2519,0,0,ket_thuc
+vi_du_chung,1092,138,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1093,138,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1094,138,Số hữu tỉ,D,D,Đúng,7233,0,0,ket_thuc
+vi_du_chung,1095,138,Số hữu tỉ,D,D,Đúng,8074,0,0,ket_thuc
+vi_du_chung,1096,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1097,138,Số hữu tỉ,C,C,Đúng,7983,0,0,ket_thuc
+vi_du_chung,1098,138,Số hữu tỉ,A,A,Đúng,5063,0,0,ket_thuc
+vi_du_chung,1099,138,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1100,138,Số hữu tỉ,C,C,Đúng,6510,0,0,ket_thuc
+vi_du_chung,1101,138,Số hữu tỉ,A,A,Đúng,9083,0,0,ket_thuc
+vi_du_chung,1102,138,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1103,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1104,138,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1105,138,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1106,138,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1107,138,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1108,138,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1109,138,Số hữu tỉ,A,A,Đúng,4515,0,0,ket_thuc
+vi_du_chung,1110,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1111,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1112,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1113,138,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1114,138,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1115,138,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1116,138,Số hữu tỉ,A,A,Đúng,7599,0,0,ket_thuc
+vi_du_chung,1057,138,Số nguyên,C,C,Đúng,3147,0,0,ket_thuc
+vi_du_chung,1058,138,Số nguyên,C,C,Đúng,2509,0,0,ket_thuc
+vi_du_chung,1059,138,Số nguyên,A,A,Đúng,4200,0,0,ket_thuc
+vi_du_chung,1060,138,Số nguyên,B,B,Đúng,8229,0,0,ket_thuc
+vi_du_chung,1061,138,Số nguyên,C,C,Đúng,2331,0,0,ket_thuc
+vi_du_chung,1062,138,Số nguyên,B,B,Đúng,4089,0,0,ket_thuc
+vi_du_chung,1063,138,Số nguyên,B,B,Đúng,2599,0,0,ket_thuc
+vi_du_chung,1064,138,Số nguyên,B,B,Đúng,2923,0,0,ket_thuc
+vi_du_chung,1065,138,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1066,138,Số nguyên,C,C,Đúng,9019,0,0,ket_thuc
+vi_du_chung,1067,138,Số nguyên,D,D,Đúng,2343,0,0,ket_thuc
+vi_du_chung,1068,138,Số nguyên,C,C,Đúng,2563,0,0,ket_thuc
+vi_du_chung,1069,138,Số nguyên,C,C,Đúng,1837,0,0,ket_thuc
+vi_du_chung,1070,138,Số nguyên,D,D,Đúng,3813,0,0,ket_thuc
+vi_du_chung,1071,138,Số nguyên,D,D,Đúng,2070,0,0,ket_thuc
+vi_du_chung,1072,138,Số nguyên,B,B,Đúng,3124,0,0,ket_thuc
+vi_du_chung,1073,138,Số nguyên,C,C,Đúng,3723,0,0,ket_thuc
+vi_du_chung,1074,138,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1075,138,Số nguyên,A,A,Đúng,5871,0,0,ket_thuc
+vi_du_chung,1076,138,Số nguyên,C,C,Đúng,2364,0,0,ket_thuc
+vi_du_chung,1077,138,Số nguyên,D,D,Đúng,2930,0,0,ket_thuc
+vi_du_chung,1078,138,Số nguyên,C,C,Đúng,1815,0,0,ket_thuc
+vi_du_chung,1079,138,Số nguyên,B,B,Đúng,2221,0,0,ket_thuc
+vi_du_chung,1080,138,Số nguyên,C,C,Đúng,2914,0,0,ket_thuc
+vi_du_chung,1081,138,Số nguyên,A,A,Đúng,1249,0,0,ket_thuc
+vi_du_chung,1082,138,Số nguyên,C,C,Đúng,2234,0,0,ket_thuc
+vi_du_chung,1083,138,Số nguyên,D,D,Đúng,5585,0,0,ket_thuc
+vi_du_chung,1084,138,Số nguyên,B,B,Đúng,2350,0,0,ket_thuc
+vi_du_chung,1085,138,Số nguyên,D,D,Đúng,2172,0,0,ket_thuc
+vi_du_chung,1086,138,Số nguyên,B,B,Đúng,1718,0,0,ket_thuc
+vi_du_chung,1117,138,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1118,138,Số vô tỉ,B,B,Đúng,6553,0,0,ket_thuc
+vi_du_chung,1119,138,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1120,138,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1121,138,Số vô tỉ,B,B,Đúng,4829,0,0,ket_thuc
+vi_du_chung,1122,138,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1123,138,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1124,138,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1125,138,Số vô tỉ,B,B,Đúng,4753,0,0,ket_thuc
+vi_du_chung,1126,138,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1127,138,Số vô tỉ,B,B,Đúng,5565,0,0,ket_thuc
+vi_du_chung,1128,138,Số vô tỉ,B,B,Đúng,4287,0,0,ket_thuc
+vi_du_chung,1129,138,Số vô tỉ,D,D,Đúng,7821,0,0,ket_thuc
+vi_du_chung,1130,138,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1131,138,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1132,138,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,1133,138,Số vô tỉ,B,B,Đúng,6378,0,0,ket_thuc
+vi_du_chung,1134,138,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,1135,138,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,1136,138,Số vô tỉ,C,C,Đúng,8111,0,0,ket_thuc
+vi_du_chung,1137,138,Số vô tỉ,A,C,Sai,7765,0,0,ket_thuc
+vi_du_chung,1138,138,Số vô tỉ,D,D,Đúng,5745,0,0,ket_thuc
+vi_du_chung,1139,138,Số vô tỉ,A,C,Sai,6793,0,0,ket_thuc
+vi_du_chung,1140,138,Số vô tỉ,C,C,Đúng,6133,0,0,ket_thuc
+vi_du_chung,1141,138,Số vô tỉ,C,C,Đúng,2536,0,0,ket_thuc
+vi_du_chung,1142,138,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,1143,138,Số vô tỉ,B,B,Đúng,6512,0,0,ket_thuc
+vi_du_chung,1144,138,Số vô tỉ,D,D,Đúng,2221,0,0,ket_thuc
+vi_du_chung,1145,138,Số vô tỉ,B,B,Đúng,6233,0,0,ket_thuc
+vi_du_chung,1146,138,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2152,139,Số hữu tỉ,B,B,Đúng,5479,0,0,ket_thuc
+vi_du_chung,2153,139,Số hữu tỉ,C,C,Đúng,6725,0,0,ket_thuc
+vi_du_chung,2154,139,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2155,139,Số hữu tỉ,B,B,Đúng,5546,0,0,ket_thuc
+vi_du_chung,2156,139,Số hữu tỉ,A,A,Đúng,8378,0,0,ket_thuc
+vi_du_chung,2157,139,Số hữu tỉ,B,B,Đúng,6038,0,0,ket_thuc
+vi_du_chung,2158,139,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2159,139,Số hữu tỉ,D,D,Đúng,8102,0,0,ket_thuc
+vi_du_chung,2160,139,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2161,139,Số hữu tỉ,A,A,Đúng,4738,0,0,ket_thuc
+vi_du_chung,2162,139,Số hữu tỉ,B,B,Đúng,5060,0,0,ket_thuc
+vi_du_chung,2163,139,Số hữu tỉ,D,D,Đúng,5232,0,0,ket_thuc
+vi_du_chung,2164,139,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2165,139,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2166,139,Số hữu tỉ,A,A,Đúng,7404,0,0,ket_thuc
+vi_du_chung,2167,139,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2168,139,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2169,139,Số hữu tỉ,C,C,Đúng,5724,0,0,ket_thuc
+vi_du_chung,2170,139,Số hữu tỉ,D,D,Đúng,8405,0,0,ket_thuc
+vi_du_chung,2171,139,Số hữu tỉ,B,B,Đúng,5639,0,0,ket_thuc
+vi_du_chung,2172,139,Số hữu tỉ,C,C,Đúng,7546,0,0,ket_thuc
+vi_du_chung,2173,139,Số hữu tỉ,C,C,Đúng,7549,0,0,ket_thuc
+vi_du_chung,2174,139,Số hữu tỉ,D,D,Đúng,8383,0,0,ket_thuc
+vi_du_chung,2175,139,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2176,139,Số hữu tỉ,C,C,Đúng,4656,0,0,ket_thuc
+vi_du_chung,2177,139,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2178,139,Số hữu tỉ,A,A,Đúng,8300,0,0,ket_thuc
+vi_du_chung,2179,139,Số hữu tỉ,D,D,Đúng,3800,0,0,ket_thuc
+vi_du_chung,2180,139,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2181,139,Số hữu tỉ,B,B,Đúng,4778,0,0,ket_thuc
+vi_du_chung,2122,139,Số nguyên,D,D,Đúng,5771,0,0,ket_thuc
+vi_du_chung,2123,139,Số nguyên,B,B,Đúng,4011,0,0,ket_thuc
+vi_du_chung,2124,139,Số nguyên,D,D,Đúng,4189,0,0,ket_thuc
+vi_du_chung,2125,139,Số nguyên,B,B,Đúng,5952,0,0,ket_thuc
+vi_du_chung,2126,139,Số nguyên,B,B,Đúng,5370,0,0,ket_thuc
+vi_du_chung,2127,139,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2128,139,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2129,139,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2130,139,Số nguyên,D,D,Đúng,7774,0,0,ket_thuc
+vi_du_chung,2131,139,Số nguyên,B,B,Đúng,7081,0,0,ket_thuc
+vi_du_chung,2132,139,Số nguyên,B,B,Đúng,8659,0,0,ket_thuc
+vi_du_chung,2133,139,Số nguyên,C,C,Đúng,7105,0,0,ket_thuc
+vi_du_chung,2134,139,Số nguyên,C,C,Đúng,7541,0,0,ket_thuc
+vi_du_chung,2135,139,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2136,139,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2137,139,Số nguyên,D,D,Đúng,5842,0,0,ket_thuc
+vi_du_chung,2138,139,Số nguyên,A,A,Đúng,6367,0,0,ket_thuc
+vi_du_chung,2139,139,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2140,139,Số nguyên,B,B,Đúng,5904,0,0,ket_thuc
+vi_du_chung,2141,139,Số nguyên,B,B,Đúng,5551,0,0,ket_thuc
+vi_du_chung,2142,139,Số nguyên,B,B,Đúng,7539,0,0,ket_thuc
+vi_du_chung,2143,139,Số nguyên,D,D,Đúng,6550,0,0,ket_thuc
+vi_du_chung,2144,139,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2145,139,Số nguyên,B,B,Đúng,8961,0,0,ket_thuc
+vi_du_chung,2146,139,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2147,139,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2148,139,Số nguyên,D,D,Đúng,7158,0,0,ket_thuc
+vi_du_chung,2149,139,Số nguyên,C,C,Đúng,5036,0,0,ket_thuc
+vi_du_chung,2150,139,Số nguyên,C,C,Đúng,7159,0,0,ket_thuc
+vi_du_chung,2151,139,Số nguyên,B,B,Đúng,4861,0,0,ket_thuc
+vi_du_chung,2182,139,Số vô tỉ,D,D,Đúng,4693,0,0,ket_thuc
+vi_du_chung,2183,139,Số vô tỉ,A,A,Đúng,9053,0,0,ket_thuc
+vi_du_chung,2184,139,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2185,139,Số vô tỉ,D,D,Đúng,4532,0,0,ket_thuc
+vi_du_chung,2186,139,Số vô tỉ,A,A,Đúng,6176,0,0,ket_thuc
+vi_du_chung,2187,139,Số vô tỉ,A,A,Đúng,6224,0,0,ket_thuc
+vi_du_chung,2188,139,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2189,139,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2190,139,Số vô tỉ,B,B,Đúng,4513,0,0,ket_thuc
+vi_du_chung,2191,139,Số vô tỉ,D,D,Đúng,5693,0,0,ket_thuc
+vi_du_chung,2192,139,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2193,139,Số vô tỉ,B,B,Đúng,5515,0,0,ket_thuc
+vi_du_chung,2194,139,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2195,139,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2196,139,Số vô tỉ,D,D,Đúng,4876,0,0,ket_thuc
+vi_du_chung,2197,139,Số vô tỉ,D,D,Đúng,6141,0,0,ket_thuc
+vi_du_chung,2198,139,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2199,139,Số vô tỉ,D,D,Đúng,8321,0,0,ket_thuc
+vi_du_chung,2200,139,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2201,139,Số vô tỉ,B,B,Đúng,6415,0,0,ket_thuc
+vi_du_chung,2202,139,Số vô tỉ,A,A,Đúng,7616,0,0,ket_thuc
+vi_du_chung,2203,139,Số vô tỉ,D,D,Đúng,5884,0,0,ket_thuc
+vi_du_chung,2204,139,Số vô tỉ,D,D,Đúng,9208,0,0,ket_thuc
+vi_du_chung,2205,139,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2206,139,Số vô tỉ,D,D,Đúng,3582,0,0,ket_thuc
+vi_du_chung,2207,139,Số vô tỉ,A,A,Đúng,5917,0,0,ket_thuc
+vi_du_chung,2208,139,Số vô tỉ,A,A,Đúng,3939,0,0,ket_thuc
+vi_du_chung,2209,139,Số vô tỉ,B,B,Đúng,5387,0,0,ket_thuc
+vi_du_chung,2210,139,Số vô tỉ,D,D,Đúng,5532,0,0,ket_thuc
+vi_du_chung,2211,139,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2497,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2498,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2499,140,Số hữu tỉ,D,D,Đúng,8808,0,0,ket_thuc
+vi_du_chung,2500,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2501,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2502,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2503,140,Số hữu tỉ,A,A,Đúng,5598,0,0,ket_thuc
+vi_du_chung,2504,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2505,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2506,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2507,140,Số hữu tỉ,C,C,Đúng,6510,0,0,ket_thuc
+vi_du_chung,2508,140,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2509,140,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2510,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2511,140,Số hữu tỉ,D,D,Đúng,6571,0,0,ket_thuc
+vi_du_chung,2512,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2513,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2514,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2515,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2516,140,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2517,140,Số hữu tỉ,A,A,Đúng,8054,0,0,ket_thuc
+vi_du_chung,2518,140,Số hữu tỉ,D,D,Đúng,7624,0,0,ket_thuc
+vi_du_chung,2519,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2520,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2521,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2522,140,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2523,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2524,140,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2525,140,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2526,140,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2467,140,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2468,140,Số nguyên,C,C,Đúng,3802,0,0,ket_thuc
+vi_du_chung,2469,140,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2470,140,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2471,140,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2472,140,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2473,140,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2474,140,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2475,140,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2476,140,Số nguyên,A,A,Đúng,7951,0,0,ket_thuc
+vi_du_chung,2477,140,Số nguyên,C,C,Đúng,4380,0,0,ket_thuc
+vi_du_chung,2478,140,Số nguyên,A,A,Đúng,5725,0,0,ket_thuc
+vi_du_chung,2479,140,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2480,140,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2481,140,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2482,140,Số nguyên,B,B,Đúng,7706,0,0,ket_thuc
+vi_du_chung,2483,140,Số nguyên,A,A,Đúng,5546,0,0,ket_thuc
+vi_du_chung,2484,140,Số nguyên,A,A,Đúng,4945,0,0,ket_thuc
+vi_du_chung,2485,140,Số nguyên,A,A,Đúng,4621,0,0,ket_thuc
+vi_du_chung,2486,140,Số nguyên,A,A,Đúng,7471,0,0,ket_thuc
+vi_du_chung,2487,140,Số nguyên,C,C,Đúng,4877,0,0,ket_thuc
+vi_du_chung,2488,140,Số nguyên,A,A,Đúng,6899,0,0,ket_thuc
+vi_du_chung,2489,140,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2490,140,Số nguyên,D,D,Đúng,5728,0,0,ket_thuc
+vi_du_chung,2491,140,Số nguyên,B,B,Đúng,6236,0,0,ket_thuc
+vi_du_chung,2492,140,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2493,140,Số nguyên,A,A,Đúng,4422,0,0,ket_thuc
+vi_du_chung,2494,140,Số nguyên,D,D,Đúng,6536,0,0,ket_thuc
+vi_du_chung,2495,140,Số nguyên,A,A,Đúng,8749,0,0,ket_thuc
+vi_du_chung,2496,140,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2527,140,Số vô tỉ,D,D,Đúng,7783,0,0,ket_thuc
+vi_du_chung,2528,140,Số vô tỉ,B,B,Đúng,8122,0,0,ket_thuc
+vi_du_chung,2529,140,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2530,140,Số vô tỉ,D,D,Đúng,4758,0,0,ket_thuc
+vi_du_chung,2531,140,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2532,140,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2533,140,Số vô tỉ,B,B,Đúng,6768,0,0,ket_thuc
+vi_du_chung,2534,140,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,2535,140,Số vô tỉ,C,C,Đúng,6834,0,0,ket_thuc
+vi_du_chung,2536,140,Số vô tỉ,A,A,Đúng,8322,0,0,ket_thuc
+vi_du_chung,2537,140,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2538,140,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2539,140,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2540,140,Số vô tỉ,A,A,Đúng,4293,0,0,ket_thuc
+vi_du_chung,2541,140,Số vô tỉ,C,C,Đúng,7700,0,0,ket_thuc
+vi_du_chung,2542,140,Số vô tỉ,B,B,Đúng,7334,0,0,ket_thuc
+vi_du_chung,2543,140,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2544,140,Số vô tỉ,D,D,Đúng,5824,0,0,ket_thuc
+vi_du_chung,2545,140,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2546,140,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,2547,140,Số vô tỉ,A,A,Đúng,8082,0,0,ket_thuc
+vi_du_chung,2548,140,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2549,140,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,2550,140,Số vô tỉ,B,B,Đúng,3662,0,0,ket_thuc
+vi_du_chung,2551,140,Số vô tỉ,B,B,Đúng,9028,0,0,ket_thuc
+vi_du_chung,2552,140,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2553,140,Số vô tỉ,B,B,Đúng,6969,0,0,ket_thuc
+vi_du_chung,2554,140,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,2555,140,Số vô tỉ,B,B,Đúng,5923,0,0,ket_thuc
+vi_du_chung,2556,140,Số vô tỉ,C,C,Đúng,3070,0,0,ket_thuc
+vi_du_chung,4204,141,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4205,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4206,141,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4207,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4208,141,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4209,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4210,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4211,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4212,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4213,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4214,141,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4215,141,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4216,141,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4217,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4218,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4219,141,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4220,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4221,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4222,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4223,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4224,141,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4225,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4226,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4227,141,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4228,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4229,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4230,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4231,141,Số hữu tỉ,C,C,Đúng,7817,0,0,ket_thuc
+vi_du_chung,4232,141,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4233,141,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4174,141,Số nguyên,B,B,Đúng,6658,0,0,ket_thuc
+vi_du_chung,4175,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4176,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4177,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4178,141,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4179,141,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4180,141,Số nguyên,C,C,Đúng,7408,0,0,ket_thuc
+vi_du_chung,4181,141,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4182,141,Số nguyên,C,C,Đúng,4614,0,0,ket_thuc
+vi_du_chung,4183,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4184,141,Số nguyên,C,C,Đúng,8578,0,0,ket_thuc
+vi_du_chung,4185,141,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4186,141,Số nguyên,A,C,Sai,5139,0,0,ket_thuc
+vi_du_chung,4187,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4188,141,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4189,141,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4190,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4191,141,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4192,141,Số nguyên,D,D,Đúng,5851,0,0,ket_thuc
+vi_du_chung,4193,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4194,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4195,141,Số nguyên,B,B,Đúng,6483,0,0,ket_thuc
+vi_du_chung,4196,141,Số nguyên,C,C,Đúng,7476,0,0,ket_thuc
+vi_du_chung,4197,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4198,141,Số nguyên,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4199,141,Số nguyên,D,D,Đúng,5688,0,0,ket_thuc
+vi_du_chung,4200,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4201,141,Số nguyên,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4202,141,Số nguyên,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4203,141,Số nguyên,D,D,Đúng,5555,0,0,ket_thuc
+vi_du_chung,4234,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4235,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4236,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4237,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4238,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4239,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4240,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4241,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4242,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4243,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4244,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4245,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4246,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4247,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4248,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4249,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4250,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4251,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4252,141,Số vô tỉ,D,C,Sai,8122,0,0,ket_thuc
+vi_du_chung,4253,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4254,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4255,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4256,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4257,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4258,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4259,141,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4260,141,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4261,141,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4262,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4263,141,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4873,142,Số hữu tỉ,A,A,Đúng,7834,0,0,ket_thuc
+vi_du_chung,4874,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4875,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4876,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4877,142,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4878,142,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4879,142,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4880,142,Số hữu tỉ,A,A,Đúng,7207,0,0,ket_thuc
+vi_du_chung,4881,142,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4882,142,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4883,142,Số hữu tỉ,A,A,Đúng,8003,0,0,ket_thuc
+vi_du_chung,4884,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4885,142,Số hữu tỉ,A,A,Đúng,5291,0,0,ket_thuc
+vi_du_chung,4886,142,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4887,142,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4888,142,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4889,142,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4890,142,Số hữu tỉ,B,B,Đúng,7263,0,0,ket_thuc
+vi_du_chung,4891,142,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4892,142,Số hữu tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4893,142,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4894,142,Số hữu tỉ,C,C,Đúng,8974,0,0,ket_thuc
+vi_du_chung,4895,142,Số hữu tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4896,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4897,142,Số hữu tỉ,B,B,Đúng,6635,0,0,ket_thuc
+vi_du_chung,4898,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4899,142,Số hữu tỉ,B,B,Đúng,5746,0,0,ket_thuc
+vi_du_chung,4900,142,Số hữu tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4901,142,Số hữu tỉ,D,D,Đúng,8563,0,0,ket_thuc
+vi_du_chung,4902,142,Số hữu tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4843,142,Số nguyên,B,B,Đúng,6556,0,0,ket_thuc
+vi_du_chung,4844,142,Số nguyên,D,D,Đúng,5247,0,0,ket_thuc
+vi_du_chung,4845,142,Số nguyên,D,D,Đúng,5043,0,0,ket_thuc
+vi_du_chung,4846,142,Số nguyên,D,D,Đúng,5349,0,0,ket_thuc
+vi_du_chung,4847,142,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4848,142,Số nguyên,B,B,Đúng,5309,0,0,ket_thuc
+vi_du_chung,4849,142,Số nguyên,C,C,Đúng,3512,0,0,ket_thuc
+vi_du_chung,4850,142,Số nguyên,C,C,Đúng,5687,0,0,ket_thuc
+vi_du_chung,4851,142,Số nguyên,D,D,Đúng,4226,0,0,ket_thuc
+vi_du_chung,4852,142,Số nguyên,A,A,Đúng,5407,0,0,ket_thuc
+vi_du_chung,4853,142,Số nguyên,D,C,Sai,6130,0,0,ket_thuc
+vi_du_chung,4854,142,Số nguyên,D,D,Đúng,5107,0,0,ket_thuc
+vi_du_chung,4855,142,Số nguyên,B,B,Đúng,6106,0,0,ket_thuc
+vi_du_chung,4856,142,Số nguyên,B,B,Đúng,5040,0,0,ket_thuc
+vi_du_chung,4857,142,Số nguyên,C,C,Đúng,5855,0,0,ket_thuc
+vi_du_chung,4858,142,Số nguyên,B,B,Đúng,5197,0,0,ket_thuc
+vi_du_chung,4859,142,Số nguyên,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4860,142,Số nguyên,C,C,Đúng,6657,0,0,ket_thuc
+vi_du_chung,4861,142,Số nguyên,B,B,Đúng,3561,0,0,ket_thuc
+vi_du_chung,4862,142,Số nguyên,D,D,Đúng,5541,0,0,ket_thuc
+vi_du_chung,4863,142,Số nguyên,C,C,Đúng,3979,0,0,ket_thuc
+vi_du_chung,4864,142,Số nguyên,B,B,Đúng,4282,0,0,ket_thuc
+vi_du_chung,4865,142,Số nguyên,B,B,Đúng,6022,0,0,ket_thuc
+vi_du_chung,4866,142,Số nguyên,D,D,Đúng,3886,0,0,ket_thuc
+vi_du_chung,4867,142,Số nguyên,B,B,Đúng,4801,0,0,ket_thuc
+vi_du_chung,4868,142,Số nguyên,B,B,Đúng,4908,0,0,ket_thuc
+vi_du_chung,4869,142,Số nguyên,A,A,Đúng,7056,0,0,ket_thuc
+vi_du_chung,4870,142,Số nguyên,A,A,Đúng,6474,0,0,ket_thuc
+vi_du_chung,4871,142,Số nguyên,B,B,Đúng,6361,0,0,ket_thuc
+vi_du_chung,4872,142,Số nguyên,A,A,Đúng,3193,0,0,ket_thuc
+vi_du_chung,4903,142,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4904,142,Số vô tỉ,B,B,Đúng,7628,0,0,ket_thuc
+vi_du_chung,4905,142,Số vô tỉ,B,B,Đúng,4283,0,0,ket_thuc
+vi_du_chung,4906,142,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4907,142,Số vô tỉ,B,B,Đúng,5260,0,0,ket_thuc
+vi_du_chung,4908,142,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4909,142,Số vô tỉ,C,C,Đúng,5280,0,0,ket_thuc
+vi_du_chung,4910,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4911,142,Số vô tỉ,A,A,Đúng,6625,0,0,ket_thuc
+vi_du_chung,4912,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4913,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4914,142,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4915,142,Số vô tỉ,C,,KXĐ,9216,0,0,het_token
+vi_du_chung,4916,142,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4917,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4918,142,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4919,142,Số vô tỉ,D,D,Đúng,5697,0,0,ket_thuc
+vi_du_chung,4920,142,Số vô tỉ,A,A,Đúng,8162,0,0,ket_thuc
+vi_du_chung,4921,142,Số vô tỉ,A,,KXĐ,9216,0,0,het_token
+vi_du_chung,4922,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4923,142,Số vô tỉ,B,,KXĐ,9216,0,0,het_token
+vi_du_chung,4924,142,Số vô tỉ,C,C,Đúng,6734,0,0,ket_thuc
+vi_du_chung,4925,142,Số vô tỉ,C,C,Đúng,7748,0,0,ket_thuc
+vi_du_chung,4926,142,Số vô tỉ,D,D,Đúng,6361,0,0,ket_thuc
+vi_du_chung,4927,142,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4928,142,Số vô tỉ,B,B,Đúng,5129,0,0,ket_thuc
+vi_du_chung,4929,142,Số vô tỉ,D,D,Đúng,7146,0,0,ket_thuc
+vi_du_chung,4930,142,Số vô tỉ,D,,KXĐ,9216,0,0,het_token
+vi_du_chung,4931,142,Số vô tỉ,A,A,Đúng,5629,0,0,ket_thuc
+vi_du_chung,4932,142,Số vô tỉ,B,B,Đúng,5142,0,0,ket_thuc

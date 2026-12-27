@@ -1,5 +1,8 @@
 # Models
 
+The router of the thesis is [`router_lora_deepseek_1_5b_141/`](router_lora_deepseek_1_5b_141/). The adapters below are the
+earlier router and the ones it was compared with.
+
 ## `router_lora/` - the router that reached 100%
 
 LoRA adapter on **Qwen/Qwen3-0.6B** that reads a question and says which of the 142 dạng it is. It is the router of the

@@ -1,0 +1,91 @@
+﻿thiet_lap,stt,dang,loai_so,dap_an,chon,ket_qua,token,luot_goi,luot_loi,ly_do_dung
+react_calculator,3061,123,Số hữu tỉ,A,A,Đúng,666,17,0,ket_thuc
+react_calculator,3070,123,Số hữu tỉ,D,D,Đúng,755,20,0,ket_thuc
+react_calculator,3079,123,Số hữu tỉ,B,A,Sai,766,19,0,ket_thuc
+react_calculator,3088,123,Số hữu tỉ,B,C,Sai,815,25,10,het_luot_goi
+react_calculator,3037,123,Số nguyên,D,D,Đúng,786,22,2,ket_thuc
+react_calculator,3046,123,Số nguyên,C,C,Đúng,776,21,2,ket_thuc
+react_calculator,3055,123,Số nguyên,B,B,Đúng,769,19,1,ket_thuc
+react_calculator,3094,123,Số vô tỉ,A,D,Sai,807,25,25,het_luot_goi
+react_calculator,3103,123,Số vô tỉ,D,D,Đúng,611,20,0,ket_thuc
+react_calculator,3112,123,Số vô tỉ,C,C,Đúng,759,19,0,ket_thuc
+react_calculator,3331,126,Số hữu tỉ,C,D,Sai,1545,33,0,ket_thuc
+react_calculator,3340,126,Số hữu tỉ,A,,KXĐ,9216,35,35,het_luot_goi
+react_calculator,3349,126,Số hữu tỉ,B,B,Đúng,1131,25,1,ket_thuc
+react_calculator,3358,126,Số hữu tỉ,A,A,Đúng,1122,22,0,ket_thuc
+react_calculator,3307,126,Số nguyên,A,B,Sai,1422,28,2,ket_thuc
+react_calculator,3316,126,Số nguyên,A,A,Đúng,1248,26,1,ket_thuc
+react_calculator,3325,126,Số nguyên,D,D,Đúng,1161,25,0,ket_thuc
+react_calculator,3364,126,Số vô tỉ,D,D,Đúng,1354,27,1,ket_thuc
+react_calculator,3373,126,Số vô tỉ,B,B,Đúng,1406,24,0,ket_thuc
+react_calculator,3382,126,Số vô tỉ,A,A,Đúng,1487,21,0,ket_thuc
+react_calculator,4294,135,Số hữu tỉ,A,B,Sai,1679,35,0,het_luot_goi
+react_calculator,4303,135,Số hữu tỉ,D,D,Đúng,1286,24,0,ket_thuc
+react_calculator,4312,135,Số hữu tỉ,A,A,Đúng,1148,21,0,ket_thuc
+react_calculator,4321,135,Số hữu tỉ,D,D,Đúng,1037,23,0,ket_thuc
+react_calculator,4270,135,Số nguyên,D,A,Sai,1074,21,1,ket_thuc
+react_calculator,4279,135,Số nguyên,B,D,Sai,2979,35,28,het_luot_goi
+react_calculator,4288,135,Số nguyên,C,C,Đúng,2085,35,28,het_luot_goi
+react_calculator,4327,135,Số vô tỉ,A,A,Đúng,1196,22,0,ket_thuc
+react_calculator,4336,135,Số vô tỉ,C,C,Đúng,1287,23,0,ket_thuc
+react_calculator,4345,135,Số vô tỉ,B,B,Đúng,1227,21,0,ket_thuc
+react_calculator,4699,136,Số hữu tỉ,A,A,Đúng,865,15,0,ket_thuc
+react_calculator,4708,136,Số hữu tỉ,C,C,Đúng,1007,19,0,ket_thuc
+react_calculator,4717,136,Số hữu tỉ,B,A,Sai,794,15,0,ket_thuc
+react_calculator,4726,136,Số hữu tỉ,C,C,Đúng,974,18,0,ket_thuc
+react_calculator,4675,136,Số nguyên,C,C,Đúng,917,17,0,ket_thuc
+react_calculator,4684,136,Số nguyên,A,A,Đúng,851,16,0,ket_thuc
+react_calculator,4693,136,Số nguyên,D,D,Đúng,978,18,0,ket_thuc
+react_calculator,4732,136,Số vô tỉ,D,D,Đúng,983,18,0,ket_thuc
+react_calculator,4741,136,Số vô tỉ,A,A,Đúng,840,15,0,ket_thuc
+react_calculator,4750,136,Số vô tỉ,C,C,Đúng,933,17,0,ket_thuc
+react_calculator,1087,138,Số hữu tỉ,C,A,Sai,1444,24,0,ket_thuc
+react_calculator,1096,138,Số hữu tỉ,B,B,Đúng,1843,24,0,ket_thuc
+react_calculator,1105,138,Số hữu tỉ,D,D,Đúng,1815,24,0,ket_thuc
+react_calculator,1114,138,Số hữu tỉ,D,D,Đúng,1560,24,0,ket_thuc
+react_calculator,1063,138,Số nguyên,B,B,Đúng,1073,16,1,ket_thuc
+react_calculator,1072,138,Số nguyên,B,B,Đúng,4020,50,0,het_luot_goi
+react_calculator,1081,138,Số nguyên,A,A,Đúng,983,25,0,ket_thuc
+react_calculator,1120,138,Số vô tỉ,D,D,Đúng,2828,50,0,het_luot_goi
+react_calculator,1129,138,Số vô tỉ,D,B,Sai,1786,50,28,het_luot_goi
+react_calculator,1138,138,Số vô tỉ,D,D,Đúng,1690,26,1,ket_thuc
+react_calculator,2152,139,Số hữu tỉ,B,B,Đúng,762,6,0,ket_thuc
+react_calculator,2161,139,Số hữu tỉ,A,A,Đúng,679,5,0,ket_thuc
+react_calculator,2170,139,Số hữu tỉ,D,D,Đúng,864,8,0,ket_thuc
+react_calculator,2179,139,Số hữu tỉ,D,D,Đúng,864,8,0,ket_thuc
+react_calculator,2128,139,Số nguyên,C,C,Đúng,763,7,0,ket_thuc
+react_calculator,2137,139,Số nguyên,D,D,Đúng,808,8,0,ket_thuc
+react_calculator,2146,139,Số nguyên,C,C,Đúng,768,7,0,ket_thuc
+react_calculator,2185,139,Số vô tỉ,D,D,Đúng,893,8,0,ket_thuc
+react_calculator,2194,139,Số vô tỉ,D,D,Đúng,903,9,1,ket_thuc
+react_calculator,2203,139,Số vô tỉ,D,D,Đúng,899,9,1,ket_thuc
+react_calculator,2497,140,Số hữu tỉ,A,A,Đúng,1852,14,0,ket_thuc
+react_calculator,2506,140,Số hữu tỉ,B,B,Đúng,1953,15,0,ket_thuc
+react_calculator,2515,140,Số hữu tỉ,C,C,Đúng,2753,19,3,ket_thuc
+react_calculator,2524,140,Số hữu tỉ,B,B,Đúng,1672,15,0,ket_thuc
+react_calculator,2473,140,Số nguyên,B,B,Đúng,1575,15,0,ket_thuc
+react_calculator,2482,140,Số nguyên,B,B,Đúng,1553,15,0,ket_thuc
+react_calculator,2491,140,Số nguyên,B,C,Sai,1551,7,0,ket_thuc
+react_calculator,2530,140,Số vô tỉ,D,C,Sai,2593,35,0,het_luot_goi
+react_calculator,2539,140,Số vô tỉ,C,C,Đúng,1872,16,0,ket_thuc
+react_calculator,2548,140,Số vô tỉ,D,,KXĐ,9216,7,1,het_token
+react_calculator,4204,141,Số hữu tỉ,B,A,Sai,347,9,0,ket_thuc
+react_calculator,4213,141,Số hữu tỉ,D,A,Sai,332,9,0,ket_thuc
+react_calculator,4222,141,Số hữu tỉ,A,A,Đúng,331,9,0,ket_thuc
+react_calculator,4231,141,Số hữu tỉ,C,A,Sai,333,9,0,ket_thuc
+react_calculator,4180,141,Số nguyên,C,,KXĐ,9216,25,25,het_luot_goi
+react_calculator,4189,141,Số nguyên,C,C,Đúng,408,12,1,ket_thuc
+react_calculator,4198,141,Số nguyên,C,C,Đúng,1476,25,25,het_luot_goi
+react_calculator,4237,141,Số vô tỉ,A,A,Đúng,365,9,0,ket_thuc
+react_calculator,4246,141,Số vô tỉ,D,A,Sai,876,25,0,het_luot_goi
+react_calculator,4255,141,Số vô tỉ,D,A,Sai,673,25,5,het_luot_goi
+react_calculator,4873,142,Số hữu tỉ,A,A,Đúng,292,10,0,ket_thuc
+react_calculator,4882,142,Số hữu tỉ,B,D,Sai,987,9,0,ket_thuc
+react_calculator,4891,142,Số hữu tỉ,A,D,Sai,1000,9,0,ket_thuc
+react_calculator,4900,142,Số hữu tỉ,D,D,Đúng,1000,9,0,ket_thuc
+react_calculator,4849,142,Số nguyên,C,D,Sai,922,9,0,ket_thuc
+react_calculator,4858,142,Số nguyên,B,A,Sai,1580,25,6,het_luot_goi
+react_calculator,4867,142,Số nguyên,B,B,Đúng,807,7,0,ket_thuc
+react_calculator,4906,142,Số vô tỉ,C,B,Sai,1390,25,22,het_luot_goi
+react_calculator,4915,142,Số vô tỉ,C,C,Đúng,1369,25,25,het_luot_goi
+react_calculator,4924,142,Số vô tỉ,C,C,Đúng,967,9,1,ket_thuc

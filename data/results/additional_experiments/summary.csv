@@ -1,0 +1,58 @@
+﻿experiment,setting,correct,total,percent
+classification,deepseek_1_5b | ngu_lieu_1 | sum,12860,12860,100.0
+classification,deepseek_1_5b | ngu_lieu_1 | mean,12860,12860,100.0
+classification,deepseek_1_5b | ngu_lieu_2 | sum,2070,2070,100.0
+classification,deepseek_1_5b | ngu_lieu_2 | mean,2070,2070,100.0
+classification,deepseek_1_5b | ngu_lieu_3 | sum,83,93,89.2
+classification,deepseek_1_5b | ngu_lieu_3 | mean,87,93,93.5
+classification,qwen3_4b | ngu_lieu_1 | sum,12860,12860,100.0
+classification,qwen3_4b | ngu_lieu_1 | mean,12860,12860,100.0
+classification,qwen3_4b | ngu_lieu_2 | sum,2064,2070,99.7
+classification,qwen3_4b | ngu_lieu_2 | mean,2066,2070,99.8
+classification,qwen3_4b | ngu_lieu_3 | sum,83,93,89.2
+classification,qwen3_4b | ngu_lieu_3 | mean,85,93,91.4
+classification,qwen3_06b | ngu_lieu_1 | sum,12860,12860,100.0
+classification,qwen3_06b | ngu_lieu_1 | mean,12860,12860,100.0
+classification,qwen3_06b | ngu_lieu_2 | sum,2047,2070,98.9
+classification,qwen3_06b | ngu_lieu_2 | mean,2059,2070,99.5
+classification,qwen3_06b | ngu_lieu_3 | sum,83,93,89.2
+classification,qwen3_06b | ngu_lieu_3 | mean,84,93,90.3
+classification,llama_3b | ngu_lieu_1 | sum,12860,12860,100.0
+classification,llama_3b | ngu_lieu_1 | mean,12860,12860,100.0
+classification,llama_3b | ngu_lieu_2 | sum,2067,2070,99.9
+classification,llama_3b | ngu_lieu_2 | mean,2063,2070,99.7
+classification,llama_3b | ngu_lieu_3 | sum,82,93,88.2
+classification,llama_3b | ngu_lieu_3 | mean,83,93,89.2
+classification,bge_tinh_chinh | ngu_lieu_1,12858,12860,100.0
+classification,bge_tinh_chinh | ngu_lieu_2,2009,2070,97.1
+classification,bge_tinh_chinh | ngu_lieu_3,70,93,75.3
+classification,bm25 | ngu_lieu_1,10839,12860,84.3
+classification,bm25 | ngu_lieu_2,1933,2070,93.4
+classification,bm25 | ngu_lieu_3,60,93,64.5
+prompt_settings,vi_du_chung,405,810,50.0
+prompt_settings,vi_du,549,810,67.8
+prompt_settings,huong_dan,683,810,84.3
+prompt_settings,huong_dan_vi_du_chung,699,810,86.3
+prompt_settings,huong_dan_vi_du,729,810,90.0
+prompt_settings,cong_cu,325,810,40.1
+prompt_settings,vi_du_cong_cu,674,810,83.2
+prompt_settings,react_calculator,806,810,99.5
+prompt_settings,huong_dan_cong_cu,453,810,55.9
+sampling_parameters,t0.3_p0.0_s42,805,810,99.4
+sampling_parameters,t0.3_p1.2_s42,806,810,99.5
+sampling_parameters,t0.6_p1.2_s42,804,810,99.3
+model_selection,Qwen3-8B_react_calculator,77,90,85.6
+model_selection,Qwen3-8B_zero_shot,46,90,51.1
+model_selection,SmolLM3-3B_react_calculator,64,90,71.1
+model_selection,SmolLM3-3B_zero_shot,40,90,44.4
+model_selection,Phi-4-mini-reasoning_react_calculator,59,90,65.6
+model_selection,Phi-4-mini-reasoning_zero_shot,27,90,30.0
+full_pipeline,dang_dung,88,93,94.6
+full_pipeline,qwen4b_tong,88,93,94.6
+full_pipeline,qwen4b_tb,88,93,94.6
+full_pipeline,qwen06b_tong,86,93,92.5
+full_pipeline,qwen06b_tb,87,93,93.5
+full_pipeline,llama3b_tong,87,93,93.5
+full_pipeline,llama3b_tb,86,93,92.5
+full_pipeline,deepseek15b_tong,87,93,93.5
+full_pipeline,deepseek15b_tb,87,93,93.5

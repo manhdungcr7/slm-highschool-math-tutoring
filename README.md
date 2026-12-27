@@ -13,6 +13,19 @@ real-world test)**, so a new contributor can pick up the work from here.
 > Vietnamese notes for the next steps: [`data/results/pipeline_realworld/VAN_DE_HIEN_TAI.md`](data/results/pipeline_realworld/VAN_DE_HIEN_TAI.md)
 > (the open problems, short) and [`PHAN_TICH_LOI.md`](data/results/pipeline_realworld/PHAN_TICH_LOI.md) (the detailed error analysis).
 
+## Final configuration of the thesis (December 2026)
+
+| Step | Choice | Result |
+|---|---|---|
+| Problem type | DeepSeek-R1-Distill-Qwen-1.5B + LoRA, mean log-probability of the 141 label strings ([adapter](models/router_lora_deepseek_1_5b_141/)) | 100% on the 12,860 and the 2,070 generated questions, 87/93 (93.5%) on exam questions |
+| Solving | Qwen3-4B, ReAct-Calculator for 55 types, zero-shot for the other 86 | 4,950/4,950 on the 55 types |
+| Both, on the 93 exam questions | | 87/93 (93.5%) |
+
+All comparisons (prompt settings, sampling parameters, other SLMs, scoring rules, BM25 and bge-m3) are in
+[`data/results/additional_experiments/`](data/results/additional_experiments/) and the code in
+[`experiments/Additional-Experiments/`](experiments/Additional-Experiments/). The sections below describe the earlier system,
+whose router was Qwen3-0.6B.
+
 ## The system
 
 ```

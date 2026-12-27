@@ -10,6 +10,7 @@ Both notebooks download this folder from the repository, so nothing has to be up
 | Folder | What it is |
 |---|---|
 | `prompt/` | The prompts of every setting (`prompts.json`), the 810 questions of 9 Complex Numbers types, the runner and the Calculators |
-| `quy_trinh/` | The published pipeline code with the predicted type read from `router_predictions.csv`. A question is solved once per distinct type given by the two scoring rules (sum and mean of the label log-probability over all 141 labels) |
+| `quy_trinh/` | The published pipeline code with the predicted type read from `router_predictions.csv`. A question is solved once per distinct type given by the four fine-tuned SLMs, the two scoring rules and the true label |
+| `../../data/results/additional_experiments/` | The results |
 | `nhan/` | Label scoring: log-probability of the 141 label strings for each question |
 | `bge/` | bge-m3 fine-tuned with a contrastive loss; the type of the nearest training question is the prediction |
