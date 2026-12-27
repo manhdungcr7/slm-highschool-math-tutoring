@@ -15,6 +15,8 @@ THAM_SO = [(float(a), float(b), int(c)) for a, b, c in (x.split('/') for x in os
 CHI_CUOI = None
 CAU_HINH = dict(temperature=TEMPERATURE, presence_penalty=0.0, seed=SEED)
 MAX_NEW_TOKENS, MAX_MODEL_LEN = 9216, 24576
+# CP_KHONG_EP=1: không viết sẵn "<think> Thought:" ở đầu lời giải. CP_CRLF=1: giữ ký tự xuống dòng \r\n của đề như các lần chạy trong prompt_settings
+KHONG_EP = os.environ.get('CP_KHONG_EP', '0') == '1'; CRLF = os.environ.get('CP_CRLF', '0') == '1'
 CO_CONG_CU = {'cong_cu', 'vi_du_cong_cu', 'huong_dan_cong_cu', 'react_calculator'}
 THIET_LAP = os.environ.get('CP_THIET_LAP', 'react_calculator,huong_dan_cong_cu,vi_du_cong_cu,cong_cu,huong_dan_vi_du,huong_dan_vi_du_chung,huong_dan,vi_du,vi_du_chung').split(',')
 # giới hạn số lượt gọi, ẩn tự do và máy tính của từng dạng, như trong notebook ReAct-Calculator gốc
@@ -63,7 +65,7 @@ def lay_dap_an(text):
 class Cau:
     def __init__(s, q, prompt, cc, thiet_lap):
         s.q, s.prompt, s.cc = q, prompt, cc
-        s.text = '<think>\nThought:' if cc else ''           # như notebook gốc: ReAct bắt đầu bằng Thought
+        s.text = '<think>\nThought:' if cc and not KHONG_EP else ''           # như notebook gốc: ReAct bắt đầu bằng Thought
         s.tok = s.calls = s.loi = 0; s.xong = s.chot = False; s.ly_do = ''; s.nhat_ky = []
         s.max_calls, an, may = DANG[q['dang']]
         if thiet_lap in ('cong_cu', 'vi_du_cong_cu', 'huong_dan_cong_cu'): an = AN_THUC | AN_PHUC   # không có hướng dẫn giải: ẩn được nêu trong prompt
@@ -145,9 +147,9 @@ def mot_cau_hinh(OUT, llm, tok, SamplingParams, prompts, cau_hoi):
         t0 = time.time(); ds = []
         for tl, d in viec:
             for q in [q for q in cau_hoi if q['dang'] == d][::max(1, 90 // SO_CAU)][:1 if QUICK else None]:
-                de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', q['de_bai'].replace('\r', '').strip())
+                de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', (q['de_bai'] if CRLF else q['de_bai'].replace('\r', '')).strip())
                 p = tok.apply_chat_template([{'role': 'user', 'content': de}], tokenize=False, add_generation_prompt=True, enable_thinking=True)
-                if tl in CO_CONG_CU and p.rstrip().endswith('<think>'): p = p.rstrip()[:-len('<think>')]      # lời giải ReAct tự mở thẻ <think>
+                if tl in CO_CONG_CU and not KHONG_EP and p.rstrip().endswith('<think>'): p = p.rstrip()[:-len('<think>')]      # lời giải ReAct tự mở thẻ <think>
                 c = Cau(q, p, tl in CO_CONG_CU, tl)
                 c.tl = tl; ds.append(c)
         giai(ds, llm, tok, SamplingParams); giay = time.time() - t0; r = []
