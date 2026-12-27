@@ -6,7 +6,7 @@ import pandas as pd
 import sympy as sp
 import may_tinh_a, may_tinh_b                # may_tinh_b tạo tiến trình con trước khi CUDA khởi tạo
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.environ.get('CP_OUT', './ket_qua'); QUICK = os.environ.get('CP_QUICK', '0') == '1'
+OUT = os.environ.get('CP_OUT', './ket_qua'); QUICK = os.environ.get('CP_QUICK', '0') == '1'; SO_CAU = int(os.environ.get('CP_SO_CAU', '90'))      # số câu mỗi dạng, lấy cách đều
 MODEL = os.environ.get('CP_MODEL', 'Qwen/Qwen3-4B')      # đổi mô hình cho thí nghiệm lựa chọn mô hình
 KHONG_SUY_LUAN = 'Llama-3.2' in MODEL                  # mô hình không có phần suy luận <think> riêng
 TEMPERATURE, TOP_P, TOP_K, SEED = 0.6, 0.95, 20, 42      # cấu hình của Zero-shot, dùng cho mọi thiết lập
@@ -51,9 +51,9 @@ Yêu cầu trình bày:
 
 def lay_dap_an(text):
     """Phương án được kết luận sau </think>; chưa đóng </think> thì chưa có kết luận (KXĐ)."""
-    if '</think>' not in text:                                # viết kết luận mà quên đóng thẻ thì vẫn tính
-        m = re.search(r'Final Answer:\s*\\boxed\{([A-D])\}\s*$', text)
-        return m.group(1) if m else ''
+    m = re.search(r'Final Answer:\s*\\boxed\{([A-D])\}\s*(?:</think>\s*)?$', text)      # kết luận nằm ngay cuối lời giải, trước thẻ đóng hoặc quên thẻ đóng
+    if m: return m.group(1)
+    if '</think>' not in text: return ''
     body, vt, chu = text.split('</think>')[-1], -1, ''
     for p in KET_LUAN:
         for m in re.finditer(p, body, flags=re.I):
@@ -144,7 +144,7 @@ def mot_cau_hinh(OUT, llm, tok, SamplingParams, prompts, cau_hoi):
         if not viec: print('da co', tls, ds_dang, flush=True); continue
         t0 = time.time(); ds = []
         for tl, d in viec:
-            for q in [q for q in cau_hoi if q['dang'] == d][:1 if QUICK else None]:
+            for q in [q for q in cau_hoi if q['dang'] == d][::max(1, 90 // SO_CAU)][:1 if QUICK else None]:
                 de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', q['de_bai'].strip())
                 p = tok.apply_chat_template([{'role': 'user', 'content': de}], tokenize=False, add_generation_prompt=True, enable_thinking=True)
                 if tl in CO_CONG_CU and p.rstrip().endswith('<think>'): p = p.rstrip()[:-len('<think>')]      # lời giải ReAct tự mở thẻ <think>
