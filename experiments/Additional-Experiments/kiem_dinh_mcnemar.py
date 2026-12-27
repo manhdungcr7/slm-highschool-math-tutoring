@@ -42,3 +42,10 @@ ok = lambda name: rd(ADD / f'prompt_settings/{name}.csv').set_index('stt')['ket_
 for a, b in (('huong_dan_vi_du', 'huong_dan'), ('huong_dan_vi_du_chung', 'huong_dan'), ('vi_du_cong_cu', 'vi_du'),
              ('react_calculator', 'huong_dan_vi_du'), ('cong_cu', 'vi_du_chung'), ('huong_dan_cong_cu', 'huong_dan_vi_du_chung')):
     show(f'{a} / {b}', ok(a), ok(b))
+
+print('\n93 exam questions: whole method against Qwen3-4B Zero-shot')
+solved = rd(ADD / 'full_pipeline/solutions_by_question_and_type.csv')
+solved = {(r.id.split('#')[0], r.dang_du_doan): r.ket_qua == 'Đúng' for r in solved.itertuples()}
+types = rd(ADD / 'full_pipeline/predicted_types.csv')
+method = pd.Series({r.id: solved[(r.id, r.deepseek15b_tb)] for r in types.itertuples()})
+show('method / zero-shot', method, rd(ADD / 'full_pipeline/zero_shot_93_questions.csv').set_index('id')['ket_qua'] == 'Đúng')
