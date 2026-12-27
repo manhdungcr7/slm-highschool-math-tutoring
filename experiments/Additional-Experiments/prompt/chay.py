@@ -145,7 +145,7 @@ def mot_cau_hinh(OUT, llm, tok, SamplingParams, prompts, cau_hoi):
         t0 = time.time(); ds = []
         for tl, d in viec:
             for q in [q for q in cau_hoi if q['dang'] == d][::max(1, 90 // SO_CAU)][:1 if QUICK else None]:
-                de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', q['de_bai'].strip())
+                de = (ZERO_SHOT if tl == 'zero_shot' else prompts[str(d)][tl]).replace('{de_bai}', q['de_bai'].replace('\r', '').strip())
                 p = tok.apply_chat_template([{'role': 'user', 'content': de}], tokenize=False, add_generation_prompt=True, enable_thinking=True)
                 if tl in CO_CONG_CU and p.rstrip().endswith('<think>'): p = p.rstrip()[:-len('<think>')]      # lời giải ReAct tự mở thẻ <think>
                 c = Cau(q, p, tl in CO_CONG_CU, tl)
