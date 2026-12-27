@@ -21,6 +21,7 @@ def tinh_chinh(ten, D, B, out, quick=False):
     tr, va = cap(*B['train']), cap(*B['val']); dai = [len(a) + len(b) for a, b in tr]; bo = sum(d > MAX_LEN for d in dai); tr = [x for x, d in zip(tr, dai) if d <= MAX_LEN]
     m = AutoModelForCausalLM.from_pretrained(MH[ten], dtype=torch.float32).cuda(); m.config.use_cache = False
     m = get_peft_model(m, LoraConfig(r=R, lora_alpha=ALPHA, lora_dropout=DROPOUT, bias='none', task_type='CAUSAL_LM', target_modules=['q_proj', 'k_proj', 'v_proj', 'o_proj', 'gate_proj', 'up_proj', 'down_proj']))
+    m.enable_input_require_grads(); m.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant': False})          # như bản Qwen3, giảm bộ nhớ
     def tinh(lo):
         W = max(len(a) + len(b) for a, b in lo); x = torch.zeros((len(lo), W), dtype=torch.long); k = torch.zeros_like(x); y = torch.full_like(x, -100)
         for i, (a, b) in enumerate(lo): n = len(a) + len(b); x[i, :n] = torch.tensor(a + b); k[i, :n] = 1; y[i, len(a):n] = torch.tensor(b)
