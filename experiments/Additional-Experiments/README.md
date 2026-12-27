@@ -14,3 +14,8 @@ Both notebooks download this folder from the repository, so nothing has to be up
 | `../../data/results/additional_experiments/` | The results |
 | `nhan/` | Label scoring: log-probability of the 141 label strings for each question |
 | `bge/` | bge-m3 fine-tuned with a contrastive loss; the type of the nearest training question is the prediction |
+
+## Other files
+- `bm25/` — BM25 retrieval for the problem-type task (`python bm25.py`, writes `ket_qua/` in the current folder).
+- `kiem_dinh_mcnemar.py` — the McNemar p-values quoted in the thesis, recomputed from the result files.
+- `KLTN_ZeroShot_93cau_Colab.ipynb` — Qwen3-4B Zero-shot on the 93 exam questions.
