@@ -1,0 +1,258 @@
+﻿ma_cau,chu_de,so_dang,de_bai,dap_an,nguon_url
+BT-49,Số phức,137,"Cho $z_1=3+2i$, $z_2=3-2i$. Phương trình bậc hai có hai nghiệm $z_1,z_2$ là: A. $z^2+6z-13=0$; B. $z^2+6z+13=0$; C. $z^2-6z+13=0$; D. $z^2-6z-13=0$.",C,https://loigiaihay.com/de-so-80-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49246.html
+CI-16,Mũ-Logarit,19,"Cho $a,b>0$, $a\ne1$, $\sqrt a\ne b$ và $\log_a b=2$. Tính $T=\log_{\sqrt a/b}\sqrt[3]{ab}$. A. $-\frac25$; B. $\frac25$; C. $\frac23$; D. $-\frac23$.",D,https://loigiaihay.com/de-so-26-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48958.html
+CO-14,Số phức,119,Cho $z=a+bi$ thỏa mãn $(1+2i)z-(2-3i)\overline z=2+30i$. Tính $S=a+b$. A. $-2$; B. $2$; C. $8$; D. $-8$.,C,https://loigiaihay.com/de-so-76-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49241.html
+SRC-01,Mũ-Logarit,23,Tìm tập nghiệm của bất phương trình ${\left( {\dfrac{3}{4}} \right)^{x - 1}} > {\left( {\dfrac{3}{4}} \right)^{ - x + 3}}$. A. $\left( {2; + \infty } \right)$; B. $\left( { - \infty ;2} \right)$; C. $\left[ {2; + \infty } \right)$; D. $\left( { - \infty ;2} \right]$.,B,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-03,Mũ-Logarit,2,Tính đạo hàm của hàm số $y = {5^x}$. A. $y' = x{.5^{x - 1}}$; B. $y' = {5^x}$; C. $y' = \dfrac{{{5^x}}}{{\ln 5}}$; D. $y' = {5^x}.\ln 5$.,D,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-04,Mũ-Logarit,3,Tìm tập xác định của hàm số $y = {\log _{\dfrac{1}{2}}}\left( {{x^2} - 3{\rm{x}} + 2} \right)$. A. $\left( { - \infty ;1} \right) \cup \left( {2; + \infty } \right)$; B. $\left( {1;2} \right)$; C. $\left( {2; + \infty } \right)$; D. $\left( { - \infty ;1} \right)$.,A,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-05,Mũ-Logarit,49,Tìm tập nghiệm của bất phương trình ${\log _3}\left( {2{\rm{x}} - 3} \right) > 1$. A. $\left( {1; + \infty } \right)$; B. $\left( {\dfrac{1}{6}; + \infty } \right)$; C. $\left( {2; + \infty } \right)$; D. $\left( {3; + \infty } \right)$.,D,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-06,Mũ-Logarit,10,"Cho a là số thực dương khác 1. Mệnh đề nào dưới đây đúng với mọi số thực dương x,y? A. ${\log _a}\dfrac{x}{y} = {\log _a}x - {\log _a}y$; B. ${\log _a}\dfrac{x}{y} = {\log _a}x + {\log _a}y$; C. ${\log _a}\dfrac{x}{y} = {\log _a}\left( {x - y} \right)$; D. ${\log _a}\dfrac{x}{y} = \dfrac{{{{\log }_a}x}}{{{{\log }_a}y}}$.",A,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-10,Mũ-Logarit,57,Tìm tập nghiệm của bất phương trình $\log _2^2x - 4{\log _2}x + 3 > 0$. A. $\left( { - \infty ;1} \right) \cup \left( {8; + \infty } \right)$; B. $\left( {1;8} \right)$; C. $\left( {8; + \infty } \right)$; D. $\left( {0;2} \right) \cup \left( {8; + \infty } \right)$.,D,https://loigiaihay.com/de-so-10-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48857.html
+SRC-14,Mũ-Logarit,74,Tìm tập xác định D của hàm số $y = {\left( {\dfrac{1}{2}} \right)^x}$. A. $D = \left( {1; + \infty } \right)$; B. $D = \left( { - \infty ; + \infty } \right)$; C. $\left( {0; + \infty } \right)$; D. $D = \left( {0;1} \right)$.,B,https://loigiaihay.com/de-so-17-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48949.html
+SRC-19,Mũ-Logarit,55,"Với a, b là các số thực dương tùy ý và a khác 1, đặt $P = {\log _{\sqrt a }}{b^2} + {\log _{{a^3}}}{b^6}$ . Mệnh đề nào dưới đây đúng? A. $P = \dfrac{9}{2}{\log _a}b$; B. $P = 6{\log _a}b$; C. $P = \dfrac{{15}}{2}{\log _a}b$; D. $P = 9{\log _a}b$.",B,https://loigiaihay.com/de-so-21-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48953.html
+SRC-20,Mũ-Logarit,56,Tìm tập xác định D của hàm số $y = {\log _3}\dfrac{{x - 2}}{{x + 1}}$. A. $D = \left( { - \infty ; - 1} \right) \cup \left[ {2; + \infty } \right)$; B. $\left( { - 1;2} \right)$; C. $D = R\backslash \left\{ { - 1} \right\}$; D. $D = \left( { - \infty ; - 1} \right) \cup \left( {2; + \infty } \right)$.,D,https://loigiaihay.com/de-so-21-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48953.html
+SRC-21,Mũ-Logarit,1,Tìm nghiệm của phương trình ${\log _2}\left( {x - 5} \right) = 4$. A. x = 13; B. x = 3; C. x = 11; D. x = 21.,D,https://loigiaihay.com/de-so-21-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48953.html
+SRC-23,Mũ-Logarit,26,"Với $a,b>0$, $a\ne1$. Biểu thức ${\log _a}\left( {{a^2}b} \right)$ bằng. A. $2 - {\log _a}b$; B. $2 + {\log _a}b$; C. $1 + 2{\log _a}b$; D. $2{\log _a}b$.",B,https://loigiaihay.com/de-so-29-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48961.html
+SRC-29,Mũ-Logarit,54,"Cho phương trình ${3^{2x + 5}} = {3^{x + 2}} + 2$. Khi đặt $t = {3^{x + 1}}$, phương trình đã cho trở thành phương trình nào trong các phương trình dưới đây? A. $81{t^2} - 3t - 2 = 0$; B. $3{t^2} - t - 2 = 0$; C. $27{t^2} - 3t - 2 = 0$; D. $27{t^2} + 3t - 2 = 0$.",C,https://loigiaihay.com/de-so-55-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49095.html
+SRC-31,Mũ-Logarit,10,"Cho $a>0$, $a\ne1$; $x,y$ là các số thực dương. Mệnh đề nào sau đây đúng. A. ${\log _a}\dfrac{x}{{{y^2}}} = \dfrac{{{{\log }_a}x}}{{2{{\log }_a}y}}$; B. ${\log _a}\dfrac{x}{{{y^2}}} = {\log _a}x - \dfrac{1}{2}{\log _a}y$; C. ${\log _a}\dfrac{x}{{{y^2}}} = \dfrac{1}{2}\left( {{{\log }_a}x - {{\log }_a}y} \right)$; D. ${\log _a}\dfrac{x}{{{y^2}}} = {\log _a}x - 2{\log _a}y$.",D,https://loigiaihay.com/de-so-83-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49249.html
+WEB-004,Mũ-Logarit,7,"Đặt $a = {\log _{12}}6,\,\,b = {\log _{12}}7.$ Hãy biểu diễn ${\log _2}7$ theo $a$ và $b.$
+A. $\dfrac{b}{{a + 1}}.$
+B. $\dfrac{b}{{1 - a}}.$
+C. $\dfrac{a}{{b - 1}}.$
+D. $\dfrac{a}{{b + 1}}.$",B,https://loigiaihay.com/de-so-17-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48949.html
+WEB-006,Mũ-Logarit,8,"Tìm tập hợp tất cả các giá trị của tham số thực $m$ để hàm số $y = \ln \left( {{x^2} + 1} \right) - mx + 1$ đồng biến trên khoảng $\left( { - \infty ; + \infty } \right)$.
+A. $\left( { - \infty ; - 1} \right)$
+B. $\left( { - 1;{\rm{1}}} \right)$
+C. $\left[ { - 1;1} \right]$
+D. $\left( { - \infty ; - 1} \right]$",D,https://loigiaihay.com/de-so-19-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48951.html
+WEB-009,Mũ-Logarit,54,"Cho phương trình ${4^x} - {2^{x - 1}} - 3 = 0\,\,\left( 1 \right)$. Khi đặt $t = {2^x}$, phương trình (1) trở thành:
+A. ${t^2} + t - 3 = 0$
+B. ${t^2} - \dfrac{1}{2}t - 3 = 0$
+C. ${t^2} + \dfrac{1}{2}t - 3 = 0$
+D. ${t^2} - t - 4 = 0$",B,https://loigiaihay.com/de-so-23-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48955.html
+WEB-010,Mũ-Logarit,3,"Tìm tập xác định của hàm số $y = \ln \left( {{x^2} - 4} \right)$
+A. $\left( { - \infty ; - 2} \right) \cup \left( {2; + \infty } \right)$
+B. $R\backslash \left\{ {2; - 2} \right\}$
+C. $\left( { - 2;2} \right)$
+D. $\left( {2; + \infty } \right)$",A,https://loigiaihay.com/de-so-23-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48955.html
+WEB-013,Mũ-Logarit,7,"Đặt ${\log _2}5 = a,{\log _3}5 = b$. Hãy biểu diễn ${\log _6}5$ theo a và b.
+A. $\dfrac{{a + b}}{{ab}}$
+B. $\dfrac{{ab}}{{a + b}}$
+C. $a + b$
+D. $\dfrac{1}{{a + b}}$",B,https://loigiaihay.com/de-so-23-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48955.html
+WEB-019,Mũ-Logarit,62,"Có bao nhiêu giá trị nguyên của tham số m để phương trình ${4^x} - m{2^{x + 1}} + \left( {2{m^2} - 5} \right) = 0$ có hai nghiệm phân biệt?
+A. 1
+B. 5
+C. 2
+D. 4",A,https://loigiaihay.com/de-so-29-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48961.html
+THPT-008,Mũ-Logarit,28,"Tính đạo hàm của hàm số $y = {\log _2}\left( {{x^2} + 1} \right).$
+A. $y' = \dfrac{{2x}}{{\left( {{x^2} + 1} \right)\ln 2}}$
+B. $y' = \dfrac{1}{{\left( {{x^2} + 1} \right)\ln 2}}$
+C. $y' = \dfrac{{2x\ln 2}}{{\left( {{x^2} + 1} \right)}}$
+D. $y' = \dfrac{{2x}}{{\left( {{x^2} + 1} \right)}}$",A,https://loigiaihay.com/de-so-30-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48962.html
+THPT-010,Mũ-Logarit,85,"Giải phương trình ${9^{x - 1}} = {27^{x + 2}}.$
+A. $x = 0$
+B. $x = 8$
+C. $x = - 8$
+D. $x = \dfrac{1}{8}$",C,https://loigiaihay.com/de-so-35-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48986.html
+WEB-074,Số phức,120,"Cho số phức z thỏa mãn $z\left( {1 - 2i} \right) + \overline z i = 15 + i$. Tìm môđun của số phức z.
+A. $\left| z \right| = 5$
+B. $\left| z \right| = 4$
+C. $\left| z \right| = 2\sqrt 5$
+D. $\left| z \right| = 2\sqrt 3$",A,https://loigiaihay.com/de-so-74-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49172.html
+WEB-087,Số phức,133,"Trong tập các số phức, cho phương trình ${z^2} - 4z + {(m - 2)^2} = 0\,,m \in R\,\,\,\left( 1 \right)$ Gọi ${m_0}$ là một giá trị của m để phương trình (1) có hai nghiệm phân biệt ${z_1},{z_2}$ thỏa mãn $\left| {{z_1}} \right| = \left| {{z_2}} \right|$ Hỏi trong đoạn [0;2018] có bao nhiêu giá trị nguyên của ${m_o}$ ?
+A. 2019
+B. 2015
+C. 2014
+D. 2018",C,https://loigiaihay.com/de-so-87-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49253.html
+THPT-016,Mũ-Logarit,49,"Tập nghiệm của bất phương trình ${\log _{\dfrac{1}{2}}}\left( {2x - 1} \right) > - \,1$ là
+A. $\left( {\dfrac{1}{2};\;\dfrac{3}{2}} \right)$
+B. $\left( {0;\dfrac{3}{2}} \right).$
+C. $\left( {\dfrac{3}{2}; + \,\infty } \right).$
+D. $\left( {\dfrac{1}{2};\dfrac{3}{4}} \right).$",A,https://loigiaihay.com/de-so-47-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49087.html
+MOI-002,Mũ-Logarit,34,Cho ${\log _9}x = {\log _{12}}y = {\log _{16}}\left( {x + 3y} \right).$ Tính giá trị $\dfrac{x}{y}.$ A. $\dfrac{{3 - \sqrt 5 }}{2}.$ B. $\dfrac{{\sqrt 5 - 1}}{2}.$ C. $\dfrac{{3 + \sqrt {13} }}{2}.$ D. $\dfrac{{\sqrt {13} - 3}}{2}.$,D,https://loigiaihay.com/de-so-52-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49092.html
+MOI-003,Mũ-Logarit,4,"Cho hàm số $f\left( x \right) = {\left( {\dfrac{1}{2}} \right)^x}{.5^{{x^2}}}.$ Khẳng định nào sau đây là sai? A. $f\left( x \right) > 1 \Leftrightarrow {x^2} + x{\log _2}5 > 0.$ B. $f\left( x \right) > 1 \Leftrightarrow x - {x^2}{\log _2}5 < 0.$ C. $f\left( x \right) > 1 \Leftrightarrow {x^2} - x{\log _5}2 > 0.$ D. $f\left( x \right) > 1 \Leftrightarrow - \,x\ln 2 + {x^2}\ln 5 > 0.$",A,https://loigiaihay.com/de-so-42-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49081.html
+MOI-009,Mũ-Logarit,23,Tập nghiệm của bất phương trình ${3^{2x}} > {3^{x + 6}}$là: A. $\left( {0;64} \right)$. B. $\left( { - \infty ;6} \right)$. C. $\left( {6; + \infty } \right)$. D. $\left( {0;6} \right)$.,C,https://loigiaihay.com/de-so-68-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49147.html
+MOI-010,Mũ-Logarit,23,Tập nghiệm của bất phương trình ${\left( {\sqrt[3]{5}} \right)^{x - 1}} < {5^{x + 3}}$ là: A. $\left( { - \infty ; - 5} \right)$ B. $\left( { - \infty ;0} \right)$ C. $\left( { - 5; + \infty } \right)$ D. $\left( {0; + \infty } \right)$,C,https://loigiaihay.com/de-so-74-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49172.html
+MOI-011,Mũ-Logarit,23,Tập nghiệm $S$của bất phương trình ${5^{x + 2}} < {\left( {\dfrac{1}{{25}}} \right)^{ - x}}$là A. $S = \left( { - \infty ;2} \right)$. B. $S = \left( { - \infty ;1} \right)$. C. $S = \left( {1; + \infty } \right)$. D. $S = \left( {2; + \infty } \right)$.,D,https://loigiaihay.com/de-so-28-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48960.html
+MOI-012,Mũ-Logarit,58,"Tìm giá trị thực của tham số $m$ để phương trình $\log _5^2x - m{\log _5}x + m + 1 = 0$ có hai nghiệm thực ${x_1},\,\,{x_2}$ thỏa mãn ${x_1}{x_2} = 625.$ A. Không có giá trị nào của $m.$ B. $m = 4.$ C. $m = 44.$ D. $m = - \,4.$",A,https://loigiaihay.com/de-so-44-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49084.html
+MOI-013,Mũ-Logarit,58,"Tìm tất cả các giá trị của tham số m để phương trình $\log _3^2x - (m + 2){\log _3}x + 3m - 1 = 0$ có 2 nghiệm ${x_1},\,\,{x_2}$ thỏa mãn ${x_1}{x_2} = 27$. A. $m = 2$. B. $m = 1$. C. $m = - 2$. D. $m = - 1$.",B,https://loigiaihay.com/de-so-41-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49074.html
+MOI-015,Số phức,131,"Cho số phức $z$ thỏa mãn điều kiện $\left| z \right| = 3.$ Biết rằng tập hợp các điểm biểu diễn số phức $w = 3 - 2i + \left( {2 - i} \right)z$ là một đường tròn, bán kính $R$ của đường tròn đó bằng A. $3\sqrt 3 .$ B. $3\sqrt 7 .$ C. $3\sqrt 5 .$ D. $3\sqrt 2 .$",C,https://loigiaihay.com/de-so-36-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49057.html
+MOI-016,Số phức,131,Cho số phức $z$ thỏa mãn $\left| {z - 1} \right| = 5$. Biết tập hợp các điểm biểu diễn số phức $w$ xác định bởi $w = \left( {2 + 3i} \right).\overline z + 3 + 4i$ là một đường tròn bán kính $R.$ Tính $R.$ A. $R = 5\sqrt {17}$ B. $R = 5\sqrt {10}$ C. $R = 5\sqrt 5$ D. $R = 5\sqrt {13}$,D,https://loigiaihay.com/de-so-85-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49251.html
+MOI-017,Mũ-Logarit,51,Tích giá trị tất cả các nghiệm của phương trình ${\left( {\log {x^3}} \right)^2} - 20\log \sqrt x + 1 = 0$ bằng A. $10\sqrt[9]{{10}}$. B. 10. C. 1. D. $\sqrt[{10}]{{10}}$.,A,https://loigiaihay.com/de-so-51-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49091.html
+MOI-018,Mũ-Logarit,51,Tính tích tất cả các nghiệm của phương trình $\log _2^2x + {\log _2}x = \dfrac{{17}}{4}.$ A. $\dfrac{{17}}{4}.$ B. $\dfrac{1}{4}.$ C. $\dfrac{3}{2}.$ D. $\dfrac{1}{2}.$,D,https://loigiaihay.com/de-so-60-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49106.html
+MOI-020,Mũ-Logarit,9,Phương trình ${2^{x - 1}} = 8$ có nghiệm là A. $x = 4.$ B. $x = 1.$ C. $x = 3.$ D. $x = 2.$,A,https://loigiaihay.com/de-so-70-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49150.html
+MOI-022,Mũ-Logarit,74,Tìm tập xác định D của hàm số $y = {e^{{x^2} - 2x}}$. A. $D = \mathbb{R}$. B. $D = \left[ {0;2} \right]$. C. $D = \mathbb{R}{\rm{\backslash }}\left\{ {0;2} \right\}$. D. $D = \emptyset$.,A,https://loigiaihay.com/de-so-28-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48960.html
+MOI-023,Mũ-Logarit,1,Tập nghiệm của phương trình ${\log _2}\left( {x - 1} \right) = 1$ là A. $\left\{ 1 \right\}.$ B. $\left\{ {\dfrac{3}{2}} \right\}.$ C. $\left\{ 2 \right\}.$ D. $\left\{ 3 \right\}.$,D,https://loigiaihay.com/de-so-36-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49057.html
+MOI-025,Mũ-Logarit,15,Tìm đạo hàm của hàm số $y = {\log _3}x.$ A. $y' = \dfrac{1}{{x.\ln 10}}.$ B. $y' = \dfrac{1}{x}.$ C. $y' = \dfrac{1}{{x.\ln 3}}.$ D. $y' = {3^x}.\ln 3.$,C,https://loigiaihay.com/de-so-46-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49086.html
+MOI-027,Mũ-Logarit,3,Tìm tập xác định $D$ của hàm số $y = {\log _{\sqrt 3 }}({x^2} - 7x + 6)$. A. $D = \left( { - \infty ;1} \right).$ B. $D = (6; + \infty ).$ C. $D = \left( { - \infty ;1} \right) \cup \left( {6; + \infty } \right).$ D. $D = (1;6).$,C,https://loigiaihay.com/de-so-27-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48959.html
+MOI-033,Mũ-Logarit,7,"Cho $a = {\log _2}5,\,\,b = {\log _2}9$. Biểu diễn ${\log _2}\dfrac{{40}}{3}$ theo a và b là A. $P = 3 + a - \dfrac{1}{2}b$. B. $P = 3 + a - \sqrt b$ C. $P = \dfrac{{3a}}{{2b}}$. D. $P = 3 + a - 2b$.",A,https://loigiaihay.com/de-so-77-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49242.html
+MOI-035,Mũ-Logarit,11,"Tập nghiệm của bất phương trình ${\log _{\dfrac{e}{3}}}\left( {x + 1} \right) < {\log _{\dfrac{e}{3}}}\left( {2x - 5} \right)$ là A. $\left( { - 1;6} \right).$ B. $\left( {\dfrac{5}{2};6} \right).$ C. $\left( {6; + \,\infty } \right).$ D. $\left( { - \,\infty ;6} \right).$",B,https://loigiaihay.com/de-so-53-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49093.html
+MOI-036,Mũ-Logarit,11,"Tập nghiệm của bất phương trình ${\log _{0,5}}x > {\log _{0,5}}2$ là: A. $\left( {1;2} \right)$ B. $\left( { - \infty ;2} \right)$ C. $\left( {2; + \infty } \right)$ D. $\left( {0;2} \right)$",D,https://loigiaihay.com/de-so-59-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49105.html
+MOI-037,Mũ-Logarit,56,"Tìm tập xác định $D$ của hàm số $y = \log \dfrac{{2 - x}}{{x + 3}}.$ A. $D = \left( { - \,3;2} \right).$ B. $D = \left[ { - \,3;2} \right].$ C. $D = \left( { - \,\infty ; - \,3} \right) \cup \left[ {2; + \,\infty } \right).$ D. $D = \left( { - \,\infty ; - \,3} \right) \cup \left( {2; + \,\infty } \right).$",A,https://loigiaihay.com/de-so-42-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49081.html
+MOI-039,Số phức,120,Cho số phức z thỏa mãn ${\left( {1 + 2i} \right)^2}z + \overline z = 4i - 20$. Mô đun của z là : A. $\left| z \right| = 3$ B. $\left| z \right| = 4$ C. $\left| z \right| = 5$ D. $\left| z \right| = 6$,C,https://loigiaihay.com/de-so-49-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49089.html
+MOI-042,Mũ-Logarit,79,"Hàm số $y = {\log _3}\left( {3 - 2x} \right)$ có tập xác định là A. $\left( {\dfrac{3}{2}; + \,\infty } \right).$ B. $\left( { - \,\infty ;\dfrac{3}{2}} \right).$ C. $\left( { - \,\infty ;\dfrac{3}{2}} \right].$ D. $\mathbb{R}.$",B,https://loigiaihay.com/de-so-65-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49111.html
+MOI-043,Mũ-Logarit,80,Tìm nghiệm thực của phương trình ${2^x} = 7$. A. $x = {\log _7}2$ B. $x = {\log _2}7$ C. $x = \sqrt 7$ D. $x = \dfrac{7}{2}$,B,https://loigiaihay.com/de-so-63-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49109.html
+MOI-046,Số phức,106,Số phức $z = - 4 + 3i$ được biểu diễn bởi điểm M có tọa độ A. M(4;-3). B. M(-4;3). C. M(3;-4). D. M(4;3).,B,https://loigiaihay.com/de-so-54-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49094.html
+MOI-047,Mũ-Logarit,59,Cho ${\log _a}c = x > 0$ và ${\log _b}c = y > 0.$ Khi đó giá trị của ${\log _{ab}}c$ là A. $\dfrac{1}{{xy}}.$ B. $\dfrac{{xy}}{{x + y}}.$ C. $\dfrac{1}{x} + \dfrac{1}{y}.$ D. $x + y.$,B,https://loigiaihay.com/de-so-80-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49246.html
+BS-001,Số phức,125,Cho số phức $z$ thỏa mãn $\left( {3 + i} \right)\left| z \right| = \dfrac{{ - 2 + 14i}}{z} + 1 - 3i$. Chọn khẳng định đúng? A. $\dfrac{{13}}{4} < \left| z \right| < 5$ B. $1 < \left| z \right| < \dfrac{3}{2}$ C. $\dfrac{3}{2} < \left| z \right| < 2$ D. $\dfrac{7}{4} < \left| z \right| < \dfrac{{11}}{5}$,D,https://loigiaihay.com/de-so-45-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49085.html
+BS-002,Số phức,115,Cho số phức $z = 1 - \dfrac{1}{3}i$. Tìm số phức ${\rm{w}} = i\overline z + 3z$ được: A. ${\rm{w}} = \dfrac{8}{3}$ B. ${\rm{w}} = \dfrac{{10}}{3}$ C. ${\rm{w}} = \dfrac{8}{3} + i$ D. ${\rm{w}} = \dfrac{{10}}{3} + i$,A,https://loigiaihay.com/de-so-49-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49089.html
+BS-003,Số phức,99,Tìm số phức liên hợp của số phức $z = - i$. A. $- 1$. B. $1$. C. $- i$. D. $i$.,D,https://loigiaihay.com/de-so-64-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49110.html
+BS-004,Số phức,137,Cho số phức $z = a + bi$. Phương trình nào sau đây nhận $z$ và $\overline z$ làm nghiệm: A. ${z^2} - 2az + {a^2}{b^2} = 0$ B. ${z^2} - 2az + {a^2} + {b^2} = 0$ C. ${z^2} - 2az - {a^2} - {b^2} = 0$ D. ${z^2} + 2az + {a^2} + {b^2} = 0$,B,https://loigiaihay.com/de-so-69-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49149.html
+BS-005,Mũ-Logarit,2,Tính đạo hàm của hàm số $y = {2017^x}$ A. $y' = x{.2017^{x - 1}}$ B. $y' = {2017^x}.\ln 2017$ C. $y' = {2017^{x - 1}}$ D. $y' = \dfrac{{{{2017}^x}}}{{\ln 2017}}$,B,https://loigiaihay.com/de-so-23-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48955.html
+BS-006,Mũ-Logarit,1,Giải phương trình ${\log _{\dfrac{1}{2}}}(x - 1) = - 2$ A. $x = 2$. B. $x = \dfrac{5}{2}$. C. $x = \dfrac{3}{2}$. D. $x = 5$.,D,https://loigiaihay.com/de-so-28-de-thi-thu-thpt-quoc-gia-mon-toan-c47a48960.html
+BS-007,Mũ-Logarit,23,"Tìm tập nghiệm của bất phương trình ${\left( {\dfrac{{2017}}{{2018}}} \right)^{x - 1}} > {\left( {\dfrac{{2017}}{{2018}}} \right)^{ - \,x + 3}}.$ A. $\left( {2;\, + \infty } \right).$ B. $\left( { - \,\infty ;\,2} \right).$ C. $\left[ {2;\, + \infty } \right).$ D. $\left( { - \,\infty ;\,2} \right].$",B,https://loigiaihay.com/de-so-43-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49082.html
+BS-009,Mũ-Logarit,3,Tập xác định D của hàm số $y = \log \left( {2x - {x^2}} \right)$là A. $D = \left[ {0;2} \right]$. B. $D = \left( { - \infty ;0} \right) \cup \left( {2; + \infty } \right)$. C. $D = \left( {0;2} \right)$. D. $D = \left( { - \infty ;0} \right] \cup \left[ {2; + \infty } \right)$.,C,https://loigiaihay.com/de-so-77-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49242.html
+BS-010,Mũ-Logarit,85,Tập nghiệm của phương trình ${9^{x + 1}} = {27^{2x + 1}}$ là : A. $\emptyset$ B. $\left\{ { - \dfrac{1}{4}} \right\}$ C. $\left\{ 0 \right\}$ D. $\left\{ { - \dfrac{1}{4};0} \right\}$,B,https://loigiaihay.com/de-so-79-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49244.html
+BS-011,Mũ-Logarit,12,Đạo hàm của hàm số $y = {\log _2}\left( {1 + \sqrt x } \right)$ là: A. $y' = \dfrac{{\ln 2}}{{2\sqrt x \left( {1 + \sqrt x } \right)}}$ B. $y' = \dfrac{1}{{\left( {1 + \sqrt x } \right)\ln 2}}$ C. $y' = \dfrac{1}{{\sqrt x \left( {1 + \sqrt x } \right)\ln 2}}$ D. $y' = \dfrac{1}{{\sqrt x \left( {1 + \sqrt x } \right)\ln 4}}$,D,https://loigiaihay.com/de-so-79-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49244.html
+BS-012,Mũ-Logarit,11,Tìm tập nghiệm S của bất phương trình ${\log _{\dfrac{1}{2}}}\left( {x - 3} \right) \ge {\log _{\dfrac{1}{2}}}4$. A. $S = \left( {3;7} \right]$. B. $S = \left[ {3;7} \right]$. C. $S = \left( { - \infty ;7} \right]$. D. $S = \left[ {7; + \infty } \right)$.,A,https://loigiaihay.com/de-so-72-de-thi-thu-thpt-quoc-gia-mon-toan-c47a49159.html
+VD-001,Mũ-Logarit,62,"Gọi $S$ là tập hợp tất cả các giá trị nguyên của tham số $m$ sao cho phương trình $16^x-m\cdot4^{x+1}+5m^2-45=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?
+A. $13$
+B. $3$
+C. $6$
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=76
+VD-002,Mũ-Logarit,62,"Gọi $S$ là tập hợp các giá trị nguyên của tham số $m$ sao cho phương trình $9^x-m\cdot3^{x+1}+3m^2-75=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?
+A. $8$
+B. $4$
+C. $19$
+D. $5$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=77
+VD-003,Mũ-Logarit,63,"Cho $a>0,b>0$ thỏa mãn $\log_{3a+2b+1}(9a^2+b^2+1)+\log_{6ab+1}(3a+2b+1)=2$. Giá trị của $a+2b$ bằng
+A. $6$
+B. $9$
+C. $\frac72$
+D. $\frac52$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=76
+VD-004,Mũ-Logarit,63,"Cho $a>0,b>0$ thỏa mãn $\log_{4a+5b+1}(16a^2+b^2+1)+\log_{8ab+1}(4a+5b+1)=2$. Giá trị của $a+2b$ bằng
+A. $9$
+B. $6$
+C. $\frac{27}{4}$
+D. $\frac{20}{3}$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=77
+VD-005,Mũ-Logarit,63,"Cho $a>0,b>0$ thỏa mãn $\log_{2a+2b+1}(4a^2+b^2+1)+\log_{4ab+1}(2a+2b+1)=2$. Giá trị của $a+2b$ bằng
+A. $\frac{15}{4}$
+B. $5$
+C. $4$
+D. $\frac32$",A,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=77
+VD-006,Mũ-Logarit,64,"Cho phương trình $5^x+m=\log_5(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\in(-20;20)$ để phương trình đã cho có nghiệm?
+A. $20$
+B. $19$
+C. $9$
+D. $21$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=76
+VD-007,Mũ-Logarit,64,"Cho phương trình $7^x+m=\log_7(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\in(-25;25)$ để phương trình đã cho có nghiệm?
+A. $9$
+B. $25$
+C. $24$
+D. $26$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=77
+VD-008,Mũ-Logarit,64,"Cho phương trình $2^x+m=\log_2(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\in(-18;18)$ để phương trình đã cho có nghiệm?
+A. $9$
+B. $19$
+C. $17$
+D. $18$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=77
+VD-009,Mũ-Logarit,68,"Cho phương trình $\log_9(x^2)-\log_3(3x-1)=-\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?
+A. $2$
+B. $4$
+C. $3$
+D. Vô số.",A,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=78
+VD-010,Mũ-Logarit,68,"Cho phương trình $\log_9(x^2)-\log_3(5x-1)=-\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?
+A. Vô số.
+B. $5$
+C. $4$
+D. $6$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=79
+VD-011,Mũ-Logarit,68,"Cho phương trình $\log_9(x^2)-\log_3(4x-1)=-\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?
+A. $5$
+B. $3$
+C. Vô số.
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=80
+VD-012,Mũ-Logarit,69,"Cho phương trình $(4\log_2^2x+\log_2x-5)\sqrt{7^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?
+A. $49$
+B. $47$
+C. Vô số.
+D. $48$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=79
+VD-013,Mũ-Logarit,69,"Cho phương trình $(2\log_3^2x-\log_3x-1)\sqrt{5^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?
+A. $123$
+B. $125$
+C. Vô số.
+D. $124$",A,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=79
+VD-014,Mũ-Logarit,69,"Cho phương trình $(2\log_3^2x-\log_3x-1)\sqrt{4^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?
+A. Vô số.
+B. $62$
+C. $63$
+D. $64$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=80
+VD-015,Mũ-Logarit,73,"Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 728 số nguyên $y$ thỏa mãn $\log_4(x^2+y)\ge\log_3(x+y)$?
+A. $59$
+B. $58$
+C. $116$
+D. $115$",C,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=81
+VD-016,Mũ-Logarit,73,"Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 127 số nguyên $y$ thỏa mãn $\log_3(x^2+y)\ge\log_2(x+y)$?
+A. $89$
+B. $46$
+C. $45$
+D. $90$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=82
+VD-017,Mũ-Logarit,73,"Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 255 số nguyên $y$ thỏa mãn $\log_3(x^2+y)\ge\log_2(x+y)$?
+A. $80$
+B. $79$
+C. $157$
+D. $158$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=83
+VD-018,Số phức,123,"Có bao nhiêu số phức $z$ thỏa mãn $|z+3i|=\sqrt{13}$ và $\frac{z}{z+2}$ là số thuần ảo?
+A. Vô số.
+B. $2$
+C. $0$
+D. $1$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=120
+VD-019,Số phức,126,"Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-4-i)+2i=(5-i)z$?
+A. $2$
+B. $3$
+C. $1$
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=120
+VD-020,Số phức,126,"Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-6-i)+2i=(7-i)z$?
+A. $2$
+B. $3$
+C. $1$
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=121
+VD-021,Số phức,126,"Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-5-i)+2i=(6-i)z$?
+A. $1$
+B. $3$
+C. $4$
+D. $2$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=121
+VD-022,Số phức,132,"Xét các số phức $z$ thỏa mãn $|z|=\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\frac{4+iz}{1+z}$ là một đường tròn có bán kính bằng
+A. $\sqrt{34}$
+B. $26$
+C. $34$
+D. $\sqrt{26}$",A,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=122
+VD-023,Số phức,132,"Xét các số phức $z$ thỏa mãn $|z|=\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\frac{2+iz}{1+z}$ là một đường tròn có bán kính bằng
+A. $10$
+B. $\sqrt2$
+C. $2$
+D. $\sqrt{10}$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=122
+VD-024,Số phức,132,"Xét các số phức $z$ thỏa mãn $|z|=\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\frac{5+iz}{1+z}$ là một đường tròn có bán kính bằng
+A. $52$
+B. $2\sqrt{13}$
+C. $2\sqrt{11}$
+D. $44$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=123
+VD-025,Số phức,135,"Trên tập hợp số phức, xét phương trình $z^2-2(m+1)z+m^2=0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có nghiệm $z_0$ thỏa mãn $|z_0|=7$?
+A. $2$
+B. $3$
+C. $1$
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=125
+VD-026,Số phức,141,"Xét các số phức $z,w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\overline{w}-6-8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng
+A. $\frac{\sqrt{221}}5$
+B. $\sqrt5$
+C. $3$
+D. $\frac{\sqrt{29}}5$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=125
+VD-027,Số phức,141,"Xét các số phức $z,w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\overline{w}-6+8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng
+A. $3$
+B. $\frac{\sqrt{29}}5$
+C. $\sqrt5$
+D. $\frac{\sqrt{221}}5$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=126
+VD-028,Số phức,136,"Trên tập hợp số phức, xét phương trình $z^2-4az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?
+A. $3$
+B. $2$
+C. $1$
+D. $4$",A,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=127
+VD-029,Số phức,136,"Trên tập hợp số phức, xét phương trình $z^2+2az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?
+A. $2$
+B. $3$
+C. $1$
+D. $4$",B,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=128
+VD-030,Số phức,136,"Trên tập hợp số phức, xét phương trình $z^2-2az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?
+A. $2$
+B. $1$
+C. $4$
+D. $3$",D,https://file.montoan.com.vn/file-pdf/chuyen-de-trong-de-thi-tot-nghiep-thpt-quoc-gia-mon-toan-2017-2021.pdf#page=129
