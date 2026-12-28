@@ -1,924 +1,1537 @@
-﻿ma_cau,chu_de,so_dang,de_bai,dap_an
+﻿ma_cau,chu_de,so_dang,de_bai,dap_an,loi_giai
 G-SP001,Số phức,92,"Cho số phức $z = 3-2i$. Tìm phần thực và phần ảo của số phức $\overline{z}$.
 
 A. Phần thực bằng $-3$ và phần ảo bằng $-2i$.
 B. Phần thực bằng $-3$ và phần ảo bằng $-2$.
 C. Phần thực bằng $3$ và phần ảo bằng $2i$.
-D. Phần thực bằng $3$ và phần ảo bằng $2$.",D
+D. Phần thực bằng $3$ và phần ảo bằng $2$.",D,Từ $z = 3-2i$ suy ra $\overline{z} = 3+2i$. Nên phần thực của $\overline{z}$ bằng $3$ và phần ảo của $\overline{z}$ bằng $2$.
 G-SP002,Số phức,102,"Cho hai số phức $z_1 = 1+i$ và $z_2 = 2-3i$. Tính môđun của số phức $z_1+z_2$.
 
 A. $|z_1+z_2| = \sqrt{13}$.
 B. $|z_1+z_2| = \sqrt{5}$.
 C. $|z_1+z_1| = 1$.
-D. $|z_1+z_2| = 5$.",A
+D. $|z_1+z_2| = 5$.",A,Ta có $z_1+z_2 = 3-2i \Rightarrow |z_1+z_2| = \sqrt{3^2+(-2)^2} = \sqrt{13}$.
 G-SP003,Số phức,115,"Cho số phức $z = 2+5i$. Tìm số phức $w = iz+\overline{z}$.
 
 A. $w = 7-3i$.
 B. $w = -3-3i$.
 C. $w = 3+7i$.
-D. $w = -7-7i$.",B
+D. $w = -7-7i$.",B,$w = i(2+5i)+2-5i = 2i-5+2-5i = -3-3i$.
 G-SP004,Số phức,131,"Cho số phức $z$ thỏa mãn $|z| = 4$. Biết rằng tập hợp các điểm biểu diễn các số phức $w = (3+4i)z+i$ là một đường tròn. Tính bán kính $r$ của đường tròn đó.
 
 A. $r = 4$.
 B. $r = 5$.
 C. $r = 20$.
-D. $r = 22$.",C
+D. $r = 22$.",C,"Giả sử $w = x+yi$ $(x,y \in \mathbb{R})$. Ta có: $w = (3+4i)z+i \Leftrightarrow z = \dfrac{w-i}{3+4i} = \dfrac{x+(y-1)i}{3+4i} = \dfrac{3x-4(y-1)+[3(y-1)+4x]i}{25}$.
+Do đó $|z|=4 \Leftrightarrow \left(\dfrac{3x-4y+4}{25}\right)^2+\left(\dfrac{4x+3y-3}{25}\right)^2 = 16 \Leftrightarrow x^2+(y-1)^2 = 400$.
+Suy ra $r=20$."
 G-SP005,Số phức,100,"Tìm số phức liên hợp của số phức $z = i(3i+1)$.
 
 A. $\overline{z} = 3-i$.
 B. $\overline{z} = -3+i$.
 C. $\overline{z} = 3+i$.
-D. $\overline{z} = -3-i$.",D
+D. $\overline{z} = -3-i$.",D,Ta có $z = -3+i \Rightarrow \overline{z} = -3-i$.
 G-SP006,Số phức,116,"Tính môđun của số phức $z$ thỏa mãn $z(2-i)+13i = 1$.
 
 A. $|z| = \sqrt{34}$.
 B. $|z| = 34$.
 C. $|z| = \dfrac{5\sqrt{34}}{3}$.
-D. $|z| = \dfrac{\sqrt{34}}{4}$.",A
+D. $|z| = \dfrac{\sqrt{34}}{4}$.",A,"Ta có: $z(2-i)+13i = 1 \Leftrightarrow z = \dfrac{1-13i}{2-i} \Leftrightarrow z = \dfrac{(1-13i)(2+i)}{(2-i)(2+i)} = 3-5i$.
+$|z| = \sqrt{3^2+(-5)^2} = \sqrt{34}$."
 G-SP007,Số phức,119,"Cho số phức $z = a+bi$ $(a,b \in \mathbb{R})$ thỏa mãn $(1+i)z+2\overline{z} = 3+2i$. Tính $P = a+b$.
 
 A. $P = \dfrac{1}{2}$.
 B. $P = 1$.
 C. $P = -1$.
-D. $P = -\dfrac{1}{2}$.",C
+D. $P = -\dfrac{1}{2}$.",C,"Ta có: $(1+i)z+2\overline{z} = 3+2i$ $(1)$.
+Ta có: $z = a+bi \Rightarrow \overline{z} = a-bi$. Thay vào $(1)$ ta được:
+$(1+i)(a+bi)+2(a-bi) = 3+2i \Leftrightarrow (a-b)i+(3a-b) = 3+2i \Leftrightarrow \begin{cases} a-b=2 \\ 3a-b=3 \end{cases} \Leftrightarrow \begin{cases} a=\dfrac{1}{2} \\ b=-\dfrac{3}{2} \end{cases} \Rightarrow P=-1$."
 G-SP008,Số phức,125,"Xét số phức $z$ thỏa mãn $(1+2i)|z| = \dfrac{\sqrt{10}}{z}-2+i$. Mệnh đề nào dưới đây đúng?
 
 A. $\dfrac{3}{2} < |z| < 2$.
 B. $|z| > 2$.
 C. $|z| < \dfrac{1}{2}$.
-D. $\dfrac{1}{2} < |z| < \dfrac{3}{2}$.",D
+D. $\dfrac{1}{2} < |z| < \dfrac{3}{2}$.",D,"Ta có: $(1+2i)|z| = \dfrac{\sqrt{10}}{z}-2+i \Leftrightarrow (1+2i)|z| = \dfrac{\sqrt{10}}{z}+i(1+2i) \Leftrightarrow (1+2i)(|z|-i) = \dfrac{\sqrt{10}}{z}$.
+$\Rightarrow |(1+2i)(|z|-i)| = \left|\dfrac{\sqrt{10}}{z}\right| \Rightarrow |1+2i|\cdot||z|-i| = \dfrac{\sqrt{10}}{|z|}$ $(*)$.
+Đặt $t=|z|$ thì $t \in \mathbb{R}, t>0$ và $(*) \Leftrightarrow \sqrt{5}\cdot\sqrt{t^2+1} = \dfrac{\sqrt{10}}{t} \Leftrightarrow t^4+t^2=2 \Rightarrow t=1$ (do $t>0$).
+Vậy, $|z|=t=1 \Rightarrow \dfrac{1}{2}<t<\dfrac{3}{2}$."
 G-SP009,Số phức,89,"Kí hiệu $a, b$ lần lượt là phần thực và phần ảo của số phức $3-2\sqrt{2}i$. Tìm $a, b$.
 
 A. $a=3, b=2$.
 B. $a=3, b=2\sqrt{2}$.
 C. $a=3, b=\sqrt{2}$.
-D. $a=3, b=-2\sqrt{2}$.",D
+D. $a=3, b=-2\sqrt{2}$.",D,"Số phức $3-2\sqrt{2}i$ có phần thực và phần ảo lần lượt là $3$ và $-2\sqrt{2}$. Vậy, $a=3, b=-2\sqrt{2}$."
 G-SP010,Số phức,103,"Tính môđun của số phức $z$ biết $\overline{z} = (4-3i)(1+i)$.
 
 A. $|z| = 25\sqrt{2}$.
 B. $|z| = 7\sqrt{2}$.
 C. $|z| = 5\sqrt{2}$.
-D. $|z| = \sqrt{2}$.",C
+D. $|z| = \sqrt{2}$.",C,Ta có $\overline{z} = (4-3i)(1+i) = 7+i \Rightarrow |\overline{z}| = \sqrt{50} \Rightarrow |z| = \sqrt{50} = 5\sqrt{2}$.
 G-SP011,Số phức,138,"Xét các số phức $z$ thỏa mãn $|z+2-i|+|z-4-7i| = 6\sqrt{2}$. Gọi $m, M$ lần lượt là giá trị nhỏ nhất, giá trị lớn nhất của $|z-1+i|$. Tính $P = m+M$.
 
 A. $P = \sqrt{13}+\sqrt{73}$.
 B. $P = \dfrac{5\sqrt{2}+2\sqrt{73}}{2}$.
 C. $P = 5\sqrt{2}+\sqrt{73}$.
-D. $P = \dfrac{5\sqrt{2}+\sqrt{73}}{2}$.",B
+D. $P = \dfrac{5\sqrt{2}+\sqrt{73}}{2}$.",B,"Gọi $M(x;y)$ là điểm biểu diễn của $z$. Các điểm $A(-2;1), B(4;7), C(1;-1)$.
+Ta có: $|z+2-i|+|z-4-7i|=6\sqrt{2} \Leftrightarrow MA+MB=6\sqrt{2}$, mà $AB=6\sqrt{2} \Rightarrow MA+MB=AB$.
+Suy ra $M$ thuộc đoạn $AB$.
+Phương trình đường thẳng $AB: y=x+3$, với $x \in [-2;4]$.
+Ta có $|z-1+i| = MC \Rightarrow |z-1+i|^2 = MC^2 = (x-1)^2+(y+1)^2 = (x-1)^2+(x+4)^2 = 2x^2+6x+17$.
+Đặt $f(x)=2x^2+6x+15, x \in [-2;4]$.
+$f'(x)=4x+6, f'(x)=0 \Leftrightarrow x=-\dfrac{3}{2}$ (nhận).
+Ta có: $f(-2)=13; f\left(-\dfrac{3}{2}\right)=\dfrac{25}{2}; f(4)=73$.
+Vậy $f(x)_{\max}=f(4)=73; f(x)_{\min}=f\left(-\dfrac{3}{2}\right)=\dfrac{25}{2}$.
+$\Rightarrow M=\sqrt{73}, m=\dfrac{5\sqrt{2}}{2} \Rightarrow P=\dfrac{5\sqrt{2}+2\sqrt{73}}{2}$."
 G-SP012,Số phức,129,"Xét các số phức $z$ thỏa mãn $(z+2i)(\overline{z}+2)$ là số thuần ảo. Biết rằng tập hợp tất cả các điểm biểu diễn của $z$ là một đường tròn, tâm của đường tròn đó có tọa độ là
 
 A. $(1;-1)$.
 B. $(1;1)$.
 C. $(-1;1)$.
-D. $(-1;-1)$.",D
+D. $(-1;-1)$.",D,"Giả sử $z=a+bi, (a,b\in\mathbb{R})$, ta được $(z+2i)(\overline{z}+2) = [a+(b+2)i][(a+2)-bi] = [a(a+2)+b(b+2)]+[(a+2)(b+2)-ab]i$.
+$(z+2i)(\overline{z}+2)$ là số thuần ảo $\Leftrightarrow a(a+2)+b(b+2)=0 \Leftrightarrow (a+1)^2+(b+1)^2=2$ nên tập hợp tất cả các điểm biểu diễn của $z$ là một đường tròn phương trình $(x+1)^2+(y+1)^2=2$ có tâm $I(-1;-1)$."
 G-SP013,Số phức,124,"Có bao nhiêu số phức $z$ thỏa mãn $|z|^2 = 2|z+\overline{z}|+4$ và $|z-1-i| = |z-3+3i|$?
 
 A. 4.
 B. 3.
 C. 1.
-D. 2.",B
+D. 2.",B,"Gọi $z=x+yi$ $(x;y\in\mathbb{R})$.
+$|z|^2=2|z+\overline{z}|+4 \Leftrightarrow x^2+y^2=4|x|+4 \Leftrightarrow \begin{cases} x^2+y^2-4x-4=0, x\geq 0 & (1)\\ x^2+y^2+4x-4=0, x<0 & (2)\end{cases}$.
+$|z-1-i|=|z-3+3i| \Leftrightarrow (x-1)^2+(y-1)^2=(x-3)^2+(y+3)^2 \Leftrightarrow 4x=8y+16 \Leftrightarrow x=2y+4$ $(3)$.
++ Thay $(3)$ vào $(1)$ ta được: $(2y+4)^2+y^2-4(2y+4)-4=0 \Leftrightarrow 5y^2+8y-4=0 \Leftrightarrow \begin{bmatrix} y=\dfrac{2}{5} \Rightarrow x=\dfrac{24}{5} \text{ (nhận)} \\ y=-2 \Rightarrow x=0 \text{ (nhận)} \end{bmatrix}$.
++ Thay $(3)$ vào $(2)$ ta được: $(2y+4)^2+y^2+4(2y+4)-4=0 \Leftrightarrow 5y^2+24y+28=0 \Leftrightarrow \begin{bmatrix} y=-2 \Rightarrow x=0 \text{ (loại)} \\ y=-\dfrac{14}{5} \Rightarrow x=-\dfrac{8}{5} \text{ (nhận)} \end{bmatrix}$.
+Vậy có 3 số phức thỏa điều kiện."
 G-SP014,Số phức,101,"Môđun của số phức $1+2i$ bằng
 
 A. 5.
 B. $\sqrt{3}$.
 C. $\sqrt{5}$.
-D. 3.",C
+D. 3.",C,Ta có: $|1+2i| = \sqrt{1^2+2^2} = \sqrt{5}$.
 G-SP015,Số phức,94,"Cho hai số phức $z_1 = -3+i$ và $z_2 = 1-i$. Phần ảo của số phức $z_1+\overline{z_2}$ bằng
 
 A. $-2$.
 B. $2i$.
 C. $2$.
-D. $-2i$.",C
+D. $-2i$.",C,Ta có: $z_1+\overline{z_2} = -3+i+1+i = -2+2i$. Phần ảo của số phức $z_1+\overline{z_2}$ là $2$.
 G-SP016,Số phức,107,"Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z = (1+2i)^2$ là điểm nào dưới đây?
 
 A. $P(-3;4)$.
 B. $Q(5;4)$.
 C. $N(4;-3)$.
-D. $M(4;5)$.",A
+D. $M(4;5)$.",A,"Ta có: $z = (1+2i)^2 = 1+4i+4i^2 = 1+4i-4 = -3+4i$.
+Vậy, điểm biểu diễn số phức $z$ là $P(-3;4)$."
 G-SP017,Số phức,99,"Số phức liên hợp của số phức $z = 2+i$ là
 
 A. $\overline{z} = -2+i$.
 B. $\overline{z} = -2-i$.
 C. $\overline{z} = 2-i$.
-D. $\overline{z} = 2+i$.",C
+D. $\overline{z} = 2+i$.",C,Số phức liên hợp của số phức $z = 2+i$ là $\overline{z} = 2-i$.
 G-SP018,Số phức,93,"Cho hai số phức $z_1 = 2+i$ và $z_2 = 1+3i$. Phần thực của số phức $z_1+z_2$ bằng
 
 A. 1.
 B. 3.
 C. 4.
-D. $-2$.",B
+D. $-2$.",B,"Ta có $z_1+z_2 = 3+4i$.
+Phần thực của số phức $z_1+z_2$ bằng $3$."
 G-SP019,Số phức,106,"Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z = -1+2i$ là điểm nào dưới đây?
 
 A. $Q(1;2)$.
 B. $P(-1;2)$.
 C. $N(1;-2)$.
-D. $M(-1;-2)$.",B
+D. $M(-1;-2)$.",B,Điểm biểu diễn số phức $z = -1+2i$ là điểm $P(-1;2)$.
 G-SP020,Số phức,95,"Cho hai số phức $z_1 = 3-i$ và $z_2 = -1+i$. Phần ảo của số phức $z_1z_2$ bằng
 
 A. 4.
 B. $4i$.
 C. $-1$.
-D. $-i$.",A
+D. $-i$.",A,"Ta có $z_1z_2 = (3-i)(-1+i) = -2+4i$.
+Suy ra phần ảo của $z_1z_2$ bằng $4$."
 G-SP021,Số phức,101,"Môđun của số phức $z = 3-i$ bằng
 
 A. 8.
 B. $\sqrt{10}$.
 C. 10.
-D. $2\sqrt{2}$.",B
+D. $2\sqrt{2}$.",B,Ta có $z = 3-i \Rightarrow |z| = \sqrt{10}$.
 G-SP022,Số phức,114,"Cho số phức $z = 3-2i$, khi đó $2z$ bằng
 
 A. $6-2i$.
 B. $6-4i$.
 C. $3-4i$.
-D. $-6+4i$.",B
+D. $-6+4i$.",B,Ta có $2z = 2(3-2i) = 6-4i$.
 G-SP023,Số phức,111,"Trên mặt phẳng tọa độ, cho $M(2;3)$ là điểm biểu diễn của số phức $z$. Phần thực của $z$ bằng
 
 A. $2$.
 B. $3$.
 C. $-3$.
-D. $-2$.",A
+D. $-2$.",A,"Vì $M(2;3)$ là điểm biểu diễn của số phức $z$ nên $z = 2+3i$.
+
+Vậy phần thực của số phức $z$ là $2$."
 G-SP024,Số phức,117,"Cho số phức $z$ thỏa mãn $i\bar{z} = 5+2i$. Phần ảo của $z$ bằng
 
 A. $5$.
 B. $2$.
 C. $-5$.
-D. $-2$.",A
+D. $-2$.",A,"Ta có $\bar{z} = \dfrac{5+2i}{i} = 2-5i$.
+
+Suy ra $z = 2+5i$, do đó phần ảo của $z$ là $5$."
 G-SP025,Số phức,133,"Trên tập hợp các số phức, xét phương trình $z^2 - 2mz + 8m - 12 = 0$ ($m$ là tham số thực). Có bao nhiêu giá trị nguyên của $m$ để phương trình đó có hai nghiệm phân biệt $z_1, z_2$ thỏa mãn $|z_1| = |z_2|$?
 
 A. $5$.
 B. $6$.
 C. $3$.
-D. $4$.",D
+D. $4$.",D,"Ta có $\Delta' = m^2 - 8m + 12$.
+
+Nếu $\Delta' > 0$ thì phương trình có hai nghiệm thực. Khi đó, $|z_1| = |z_2| \Leftrightarrow z_1 = -z_2 \Leftrightarrow z_1 + z_2 = 0 \Leftrightarrow m = 0$ (thỏa mãn).
+
+Nếu $\Delta' < 0$, thì phương trình có hai nghiệm phức. Khi đó, là hai số phức liên hợp nên ta luôn có $|z_1| = |z_2|$ hay $m^2 - 8m + 12 < 0 \Leftrightarrow 2 < m < 6$ luôn thỏa mãn.
+
+Vậy có 4 giá trị nguyên của tham số thỏa mãn."
 G-SP026,Số phức,139,"Gọi $S$ là tập hợp tất cả các số phức $z$ sao cho số phức $w = \dfrac{1}{|z|-z}$ có phần thực bằng $\dfrac{1}{8}$. Xét các số phức $z_1, z_2 \in S$ thỏa mãn $|z_1-z_2|=2$, giá trị lớn nhất của $P = |z_1-5i|^2 - |z_2-5i|^2$ bằng
 
 A. $16$.
 B. $20$.
 C. $10$.
-D. $32$.",B
+D. $32$.",B,"Gọi $z = x+yi$ suy ra $w = \dfrac{1}{(\sqrt{x^2+y^2}-x)-yi}$.
+
+Từ đó suy ra phần thực của $w$ là $\dfrac{\sqrt{x^2+y^2}-x}{2\sqrt{x^2+y^2}\left(\sqrt{x^2+y^2}-x\right)} = \dfrac{1}{8} \Leftrightarrow \sqrt{x^2+y^2} = 4 \Leftrightarrow x^2+y^2 = 16$.
+
+Vậy tập hợp điểm biểu diễn số phức $z$ là đường tròn $(O;4)$ với $O(0;0)$.
+
+Gọi $A, B$ lần lượt là hai điểm biểu diễn số phức $z_1$ và $z_2$. Khi đó $AB = 2$ (vì $|z_1-z_2|=2$).
+
+Gọi $I(0;5) \Rightarrow \begin{cases} |z_1-5i| = AI \\ |z_2-5i| = BI \end{cases}$.
+
+Khi đó $P = AI^2 - BI^2 = (\overrightarrow{AO}+\overrightarrow{OI})^2 - (\overrightarrow{BO}+\overrightarrow{OI})^2 = 2\overrightarrow{OI}\cdot\overrightarrow{AB} \le 2OI\cdot AB = 20$.
+
+Dấu ""="" xảy ra khi $\overrightarrow{OI}$ và $\overrightarrow{AB}$ cùng hướng."
 G-SP027,Số phức,106,"Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z=7-6i$ có tọa độ là
 
 A. $(-6;7)$.
 B. $(6;7)$.
 C. $(7;6)$.
-D. $(7;-6)$.",D
+D. $(7;-6)$.",D,Điểm biểu diễn số phức $z=7-6i$ có tọa độ là $(7;-6)$.
 G-SP028,Số phức,96,"Cho số phức $z = 2+9i$, phần thực của số phức $z^2$ bằng
 
 A. $-77$.
 B. $4$.
 C. $36$.
-D. $85$.",A
+D. $85$.",A,Ta có $z^2 = (2+9i)^2 = 4+36i+81i^2 = -77+36i$ nên phần thực của số phức $z^2$ bằng $-77$.
 G-SP029,Số phức,91,"Phần ảo của số phức $z = 2-3i$ là
 
 A. $-3$.
 B. $-2$.
 C. $2$.
-D. $3$.",A
+D. $3$.",A,Phần ảo của số phức $z = 2-3i$ là $-3$.
 G-SP030,Số phức,128,"Trên mặt phẳng tọa độ, biết tập hợp điểm biểu diễn các số phức $z$ thỏa mãn $|z+2i|=1$ là một đường tròn. Tâm của đường tròn đó có tọa độ là
 
 A. $(0;2)$.
 B. $(-2;0)$.
 C. $(0;-2)$.
-D. $(2;0)$.",C
+D. $(2;0)$.",C,"Gọi $z = x+yi$, với $x,y \in \mathbb{R}$. Khi đó $z+2i = x+(y+2)i$.
+
+Ta có $|z+2i|=1 \Leftrightarrow \sqrt{x^2+(y+2)^2}=1 \Leftrightarrow x^2+(y+2)^2=1$.
+
+Vậy tập hợp điểm biểu diễn các số phức $z$ là đường tròn tâm $I(0;-2)$ bán kính $R=1$."
 G-SP031,Số phức,140,"Xét các số phức $z$ thỏa mãn $|z^2-3-4i| = 2|z|$. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của $|z|$. Giá trị của $M^2+m^2$ bằng
 
 A. $28$.
 B. $18+4\sqrt{6}$.
 C. $14$.
-D. $11+4\sqrt{6}$.",C
+D. $11+4\sqrt{6}$.",C,"Gọi $z=x+yi$, với $x,y\in\mathbb{R}$. Ta có
+
+$|z^2-3-4i|=2|z|$
+
+$\Leftrightarrow |z^2-(2+i)^2|=2|z|$
+
+$\Leftrightarrow \left((x-2)^2+(y-1)^2\right)\left((x+2)^2+(y+1)^2\right)=4(x^2+y^2)$
+
+$\Leftrightarrow (t+5)^2-(4x+2y)^2=4t$, với $t=x^2+y^2$
+
+$\Leftrightarrow (4x+2y)^2=t^2+6t+25$
+
+$\Leftrightarrow 20t \ge t^2+6t+25$ (bất đẳng thức B.C.S)
+
+$\Leftrightarrow t^2-14t+25 \le 0$
+
+$\Leftrightarrow 7-2\sqrt{6} \le t \le 7+2\sqrt{6}$
+
+$\Leftrightarrow \sqrt{6}-1 \le |z| \le \sqrt{6}+1$.
+
+Suy ra giá trị lớn nhất của $|z|$ là $M=1+\sqrt{6}$ và giá trị nhỏ nhất là $m=1-\sqrt{6}$.
+
+Vậy $M^2+m^2=14$."
 G-SP032,Số phức,134,"Trên tập hợp số phức, xét phương trình $z^2 - 2(m+1)z + m^2 = 0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có hai nghiệm phân biệt $z_1, z_2$ thỏa mãn $|z_1|+|z_2|=2$?
 
 A. $1$.
 B. $4$.
 C. $2$.
-D. $3$.",C
+D. $3$.",C,"Ta có $\Delta' = (m+1)^2-m^2=2m+1$. Ta có các trường hợp (TH) sau:
+
+TH1. $\Delta<0 \Leftrightarrow m<-\dfrac{1}{2}$. Khi đó $z_1=\overline{z_2}$, suy ra $2|z_1|=|z_1|+|z_2|=2 \Rightarrow |z_1|=1 \Rightarrow m^2=z_1z_2=|z_1|^2=1 \Rightarrow m=\pm1$.
+
+Kết hợp với điều kiện, $m<-\dfrac{1}{2}$, ta được $m=-1$.
+
+TH2. $\Delta \ge 0 \Leftrightarrow m \ge -\dfrac{1}{2}$. Khi đó phương trình đã cho có hai nghiệm thực thỏa mãn $z_1+z_2=2(m+1)$ và $z_1z_2=m^2$. Do đó
+
+$4=(|z_1|+|z_2|)^2=z_1^2+z_2^2+2|z_1z_2|=(z_1+z_2)^2-2z_1z_2+2|z_1z_2|$
+
+$\Leftrightarrow 4(m+1)^2-2m^2+2m^2=4 \Leftrightarrow \left[\begin{array}{l} m=0 \\ m=-2 \end{array}\right.$
+
+Kết hợp điều kiện $m>-\dfrac{1}{2}$, ta được $m=0$.
+
+Vậy có 2 giá trị $m=0$ hoặc $m=-1$ thỏa mãn bài toán."
 G-SP033,Số phức,98,"Số phức nào dưới đây là số thuần ảo?
 
 A. $z=-2+3i$.
 B. $z=3i$.
 C. $z=-2$.
-D. $z=\sqrt{3}+i$.",B
+D. $z=\sqrt{3}+i$.",B,Số phức là số thuần ảo nếu phần thực bằng $0$.
 G-SP034,Số phức,112,"Cho hai số phức $z_1 = 5-7i$ và $z_2 = 2+3i$. Tìm số phức $z=z_1+z_2$.
 
 A. $z=7-4i$.
 B. $z=2+5i$.
 C. $z=-2+5i$.
-D. $z=3-10i$.",A
+D. $z=3-10i$.",A,Ta có $z = 5-7i+2+3i = 7-4i$.
 G-SP035,Số phức,137,"Phương trình nào dưới đây nhận hai số phức $z=1+\sqrt{2}i$ và $1-\sqrt{2}i$ là nghiệm?
 
 A. $z^2+2z+3=0$.
 B. $z^2-2z-3=0$.
 C. $z^2-2z+3=0$.
-D. $z^2+2z-3=0$.",C
+D. $z^2+2z-3=0$.",C,Áp dụng định lý Vi-ét có tổng hai số phức là $2$ và tích của chúng là $3$ $\Rightarrow$ hai số phức là nghiệm của phương trình $z^2-2z+3=0$.
 G-SP036,Số phức,108,"Cho số phức $z=1-2i$. Điểm nào dưới đây là điểm biểu diễn của số phức $w=iz$ trên mặt phẳng tọa độ?
 
 A. $Q(1;2)$.
 B. $N(2;1)$.
 C. $M(1;-2)$.
-D. $P(-2;1)$.",B
+D. $P(-2;1)$.",B,$w=iz=2+i$. Điểm biểu diễn số phức $w$ là $N(2;1)$.
 G-SP037,Số phức,121,"Cho số phức $z=a+bi$ ($a,b \in \mathbb{R}$) thỏa mãn $z+1+3i-|z|i=0$. Tính $S=a+3b$.
 
 A. $S=\dfrac{7}{3}$.
 B. $S=-5$.
 C. $S=5$.
-D. $S=-\dfrac{7}{3}$.",B
+D. $S=-\dfrac{7}{3}$.",B,"$z+1+3i-|z|i=0 \Leftrightarrow a+bi+1+3i-\sqrt{a^2+b^2}i=0 \Leftrightarrow a+1+\left(b+3-\sqrt{a^2+b^2}\right)i=0$
+
+$\Leftrightarrow \begin{cases} a+1=0 \\ b+3-\sqrt{a^2+b^2}=0 \end{cases} \Leftrightarrow \begin{cases} a=-1 \\ \sqrt{b^2+1}=b+3 \end{cases} \Leftrightarrow \begin{cases} a=-1 \\ b=-\dfrac{4}{3} \end{cases}$.
+
+$S=a+3b=-5$."
 G-SP038,Số phức,123,"Có bao nhiêu số phức $z$ thỏa mãn $|z-3i|=5$ và $\dfrac{z}{z-4}$ là số thuần ảo?
 
 A. $0$.
 B. Vô số.
 C. $1$.
-D. $2$.",C
+D. $2$.",C,"$\begin{cases} |z-3i|=5 \\ \dfrac{z}{z-4} \text{ là số thuần ảo} \end{cases} \Leftrightarrow \begin{cases} \sqrt{a^2+(b-3)^2}=5 \\ \dfrac{(a+bi)(a-4-bi)}{(a-4+bi)(a-4-bi)} \text{ là số thuần ảo} \end{cases}$
+
+$\Leftrightarrow \begin{cases} a^2+b^2-6b=16 \\ a^2+b^2-4a=0 \\ a\ne4, b\ne0 \end{cases} \Leftrightarrow \begin{cases} 4a-6b=16 \\ a^2+b^2-4a=0 \\ a\ne4, b\ne0 \end{cases} \Leftrightarrow \begin{cases} b=\dfrac{2a-8}{3} \\ a^2+\left(\dfrac{2a-8}{3}\right)^2-4a=0 \\ a\ne4, b\ne0 \end{cases}$
+
+$\Leftrightarrow \begin{cases} b=\dfrac{2a-8}{3} \\ 13a^2-68a+64=0 \\ a\ne4, b\ne0 \end{cases} \Leftrightarrow \begin{cases} a=\dfrac{16}{13} \\ b=-\dfrac{24}{13} \end{cases}$
+
+Vậy có một số phức thỏa yêu cầu bài toán."
 G-SP039,Số phức,97,"Số phức có phần thực bằng $3$ và phần ảo bằng $4$ là
 
 A. $3+4i$.
 B. $4-3i$.
 C. $3-4i$.
-D. $4+3i$.",A
+D. $4+3i$.",A,Số phức có phần thực bằng $3$ và phần ảo bằng $4$ là $z = 3+4i$.
 G-SP040,Số phức,130,"Xét các số phức $z$ thỏa mãn $(\bar{z}+3i)(z-3)$ là số thuần ảo. Trên mặt phẳng tọa độ, tập hợp tất cả các điểm biểu diễn các số phức $z$ là một đường tròn có bán kính bằng
 
 A. $\dfrac{9}{2}$.
 B. $3\sqrt{2}$.
 C. $3$.
-D. $\dfrac{3\sqrt{2}}{2}$.",D
+D. $\dfrac{3\sqrt{2}}{2}$.",D,"Giả sử $z=x+yi \Rightarrow \bar{z}=x-yi$ trong đó $x,y\in\mathbb{R}$.
+
+Ta có $(\bar{z}+3i)(z-3) = x^2+y^2-3x-3y+(3x+3y-9)i$.
+
+Số phức $(\bar{z}+3i)(z-3)$ là số thuần ảo khi chỉ khi $x^2+y^2-3x-3y=0 \Leftrightarrow \left(x-\dfrac{3}{2}\right)^2+\left(y-\dfrac{3}{2}\right)^2=\dfrac{9}{2}$.
+
+Vậy tập hợp tất cả các điểm biểu diễn số phức $z$ thỏa mãn yêu cầu bài toán là đường tròn có bán kính bằng $\dfrac{3\sqrt{2}}{2}$."
 G-SP041,Số phức,126,"Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-3-i)+2i=(4-i)z$?
 
 A. $1$.
 B. $3$.
 C. $2$.
-D. $4$.",B
+D. $4$.",B,"Ta có $|z|(z-3-i)+2i=(4-i)z \Leftrightarrow z(4-|z|-i)=-3|z|+(2-|z|)i$.
+
+Đặt $t=|z|$, điều kiện $t\ge0, t\in\mathbb{R}$. Lấy mô-đun hai vế ta được
+
+$t|4-t-i| = |-3t+(2-t)i|$
+
+$\Leftrightarrow t\sqrt{(4-t)^2+1} = \sqrt{9t^2+(2-t)^2}$
+
+$\Leftrightarrow t^4-8t^3+6t^2+4t-3=0$
+
+$\Leftrightarrow (t-1)(t^3-7t^2-t+3)=0$
+
+$\Leftrightarrow \left[\begin{array}{l} t=1 \\ t\approx7,081 \\ t\approx0,61146 \\ t\approx-0,6928. \end{array}\right.$
+
+Do đó, có 3 giá trị $t$ thỏa mãn.
+
+Mặt khác, với mỗi $t\ge0$, ta có $z=\dfrac{-3t+(2-t)i}{4-t-i}$ nên có duy nhất một số phức $z$ thỏa mãn.
+
+Vậy có 3 số phức thỏa mãn yêu cầu bài toán."
 G-SP042,Số phức,99,"Số phức liên hợp của số phức $5-3i$ là
 
 A. $-5+3i$.
 B. $-3+5i$.
 C. $-5-3i$.
-D. $5+3i$.",D
+D. $5+3i$.",D,Số phức liên hợp của số phức $5-3i$ là $5+3i$.
 G-SP043,Số phức,109,"Cho hai số phức $z_1=-2+i$ và $z_2=1+i$. Trên mặt phẳng tọa độ $Oxy$, điểm biểu diễn số phức $2z_1+z_2$ có tọa độ là
 
 A. $(3;-3)$.
 B. $(2;-3)$.
 C. $(-3;3)$.
-D. $(-3;2)$.",C
+D. $(-3;2)$.",C,"Ta có $2z_1+z_2=-4+2i+1+i=-3+3i$.
+
+Vậy điểm biểu diễn số phức $2z_1+z_2$ có tọa độ là $(-3;3)$."
 G-SP044,Số phức,120,"Cho số phức $z$ thoả mãn $3(\bar{z}-i)-(2+3i)z=7-16i$. Mô-đun của $z$ bằng
 
 A. $\sqrt{5}$.
 B. $5$.
 C. $\sqrt{3}$.
-D. $3$.",A
+D. $3$.",A,"Đặt $z=a+bi\,(a;b\in\mathbb{R})$. Theo đề ta có
+$3(a-bi-i)-(2+3i)(a+bi)=7-16i$
+$\Leftrightarrow 3a-3bi-3i-2a-2bi-3ai+3b=7-16i$
+$\Leftrightarrow (a+3b)+(-3a-5b-3)i=7-16i$
+$\Leftrightarrow \begin{cases}a+3b=7\\-3a-5b-3=-16\end{cases}\Leftrightarrow \begin{cases}a+3b=7\\-3a-5b=-13\end{cases}\Leftrightarrow \begin{cases}a=1\\b=2.\end{cases}$
+Vậy $|z|=\sqrt{1^2+2^2}=\sqrt5$."
 G-SP045,Số phức,132,"Xét số phức $z$ thỏa mãn $|z|=\sqrt{2}$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\dfrac{3+iz}{1+z}$ là một đường tròn có bán kính bằng
 
 A. $2\sqrt{3}$.
 B. $20$.
 C. $12$.
-D. $2\sqrt{5}$.",D
+D. $2\sqrt{5}$.",D,"Ta có $w=\dfrac{3+iz}{1+z} \Leftrightarrow w+wz=3+iz \Leftrightarrow w-3=(i-w)z$. Lấy mô-đun hai vế ta được
+$|w-3|=|(i-w)z| \Leftrightarrow |w-3|=|(i-w)||z|$. $(*)$
+Gọi $w=x+yi,\, x,y\in\mathbb{R}$. Khi đó ta có
+$(*) \Leftrightarrow |w-3|=|(i-w)||z| \Leftrightarrow \sqrt{(x-3)^2+y^2}=\sqrt{x^2+(1-y)^2}\cdot\sqrt{2}$
+$\Leftrightarrow (x-3)^2+y^2=2x^2+2(1-y)^2 \Leftrightarrow x^2+y^2+6x-4y-7=0$.
+Vậy tập hợp điểm biểu diễn số phức $w$ thỏa mãn $|z|=\sqrt{2}$ là đường tròn có tâm $I(-3;2)$ và bán kính bằng $2\sqrt{5}$."
 G-SP046,Số phức,111,"Trên mặt phẳng tọa độ, biết $M(-1;3)$ là điểm biểu diễn số phức $z$. Phần thực của $z$ bằng
 
 A. $3$.
 B. $-1$.
 C. $-3$.
-D. $1$.",B
+D. $1$.",B,"Ta có $M(-1;3)$ là điểm biểu diễn số phức $z=-1+3i$.
+Do đó, phần thực của $z$ là $-1$."
 G-SP047,Số phức,112,"Cho hai số phức $z_1=3+2i$ và $z_2=2-i$. Số phức $z_1+z_2$ bằng
 
 A. $5-i$.
 B. $5+i$.
 C. $-5-i$.
-D. $-5+i$.",B
+D. $-5+i$.",B,Ta có: $z_1+z_2=(3+2i)+(2-i)=5+i$.
 G-SP048,Số phức,99,"Số phức liên hợp của số phức $z=-2+5i$ là
 
 A. $\bar{z}=2-5i$.
 B. $\bar{z}=2+5i$.
 C. $\bar{z}=-2+5i$.
-D. $\bar{z}=-2-5i$.",D
+D. $\bar{z}=-2-5i$.",D,Ta có số phức liên hợp của số phức $z=-2+5i$ là $\bar{z}=-2-5i$.
 G-SP049,Số phức,104,"Cho hai số phức $z=2+2i$ và $w=2+i$. Mô-đun của số phức $z\cdot\overline{w}$ bằng
 
 A. $40$.
 B. $8$.
 C. $2\sqrt{2}$.
-D. $2\sqrt{10}$.",D
+D. $2\sqrt{10}$.",D,"Ta có $z\cdot\overline{w}=(2+2i)(2-i)=6+2i$.
+Vậy $|z\cdot\overline{w}|=|6+2i|=\sqrt{6^2+2^2}=2\sqrt{10}$."
 G-SP050,Số phức,110,"Trong mặt phẳng tọa độ $Oxy$, điểm $M(-3;2)$ là điểm biểu diễn của số phức nào sau đây?
 
 A. $z_3=3-2i$.
 B. $z_4=3+2i$.
 C. $z_1=-3-2i$.
-D. $z_2=-3+2i$.",D
+D. $z_2=-3+2i$.",D,"Trong mặt phẳng tọa độ $Oxy$, điểm $M(-3;2)$ biểu diễn cho số phức $z_2=-3+2i$."
 G-SP051,Số phức,112,"Cho hai số phức $z=5+2i$ và $w=1-4i$. Số phức $z+w$ bằng
 
 A. $6+2i$.
 B. $4+6i$.
 C. $6-2i$.
-D. $-4-6i$.",C
+D. $-4-6i$.",C,Ta có $z+w=5+2i+1-4i=(5+1)+(2-4)i=6-2i$.
 G-SP052,Số phức,90,"Phần thực của số phức $z=6-2i$ bằng
 
 A. $-2$.
 B. $2$.
 C. $6$.
-D. $-6$.",C
+D. $-6$.",C,Phần thực của số phức $z=6-2i$ bằng $6$.
 G-SP053,Số phức,118,"Cho số phức $z$ thỏa mãn $iz=6+5i$. Số phức liên hợp của $z$ là
 
 A. $\bar{z}=5-6i$.
 B. $\bar{z}=-5+6i$.
 C. $\bar{z}=5+6i$.
-D. $\bar{z}=-5-6i$.",C
+D. $\bar{z}=-5-6i$.",C,Ta có $iz=6+5i \Leftrightarrow z=\dfrac{6+5i}{i}=5-6i$. Vậy $\bar{z}=5+6i$.
 G-SP054,Số phức,141,"Xét các số phức $z, w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\overline{w}+6+8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng
 
 A. $\dfrac{\sqrt{29}}{5}$.
 B. $\dfrac{\sqrt{221}}{5}$.
 C. $3$.
-D. $\sqrt{5}$.",A
+D. $\sqrt{5}$.",A,"Ta có $|z+i\overline{w}+6+8i| \ge |6+8i|-|z|-|i\overline{w}|=10-1-2=7$.
+Dấu bằng xảy ra khi và chỉ khi $\begin{cases}z=-\dfrac{3}{5}-\dfrac{4}{5}i\\iw=-\dfrac{6}{5}-\dfrac{8}{5}i\end{cases} \Leftrightarrow \begin{cases}z=-\dfrac{3}{5}-\dfrac{4}{5}i\\w=-\dfrac{8}{5}-\dfrac{6}{5}i.\end{cases}$
+Khi đó $|z-w|=\dfrac{\sqrt{29}}{5}$."
 G-SP055,Số phức,135,"Trên tập hợp các số phức, xét phương trình $z^2-2(m+1)z+m^2=0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có nghiệm $z_0$ thỏa mãn $|z_0|=5$?
 
 A. $2$.
 B. $3$.
 C. $1$.
-D. $4$.",B
+D. $4$.",B,"Ta có $\Delta'=2m+1$.
+- TH1: $\Delta'=0 \Leftrightarrow m=-\dfrac{1}{2}$ thì $z_0=\dfrac{1}{2}$, suy ra $m=-\dfrac{1}{2}$ (loại).
+- TH2: $\Delta'<0 \Leftrightarrow m<-\dfrac{1}{2}$ thì $z_0=m+1+\sqrt{|2m+1|}\,i$ hoặc $z_0=m+1-\sqrt{|2m+1|}\,i$.
+Theo đề bài $|z_0|=5 \Rightarrow (m+1)^2+(-2m-1)=25 \Leftrightarrow \begin{bmatrix}m=5 & (\text{loại})\\m=-5 & (\text{nhận})\end{bmatrix}$
+- TH3: $\Delta'>0 \Leftrightarrow m>-\dfrac{1}{2}$ thì phương trình có hai nghiệm thực phân biệt
+  Khi $z_0=5$: thế vào phương trình ta được $m^2-10m+15=0 \Leftrightarrow m=5\pm\sqrt{10}$ (nhận).
+  Khi $z_0=-5$: thế vào phương trình ta được $m^2+10m+35=0$ vô nghiệm.
+Vậy có 3 giá trị của $m$."
 G-SP056,Số phức,113,"Cho hai số phức $z=4+3i$ và $w=1-i$. Số phức $z-w$ bằng
 
 A. $5+2i$.
 B. $7-i$.
 C. $3+4i$.
-D. $-3-4i$.",C
+D. $-3-4i$.",C,Ta có $z-w=4+3i-(1-i)=3+4i$.
 G-SP057,Số phức,91,"Phần ảo của số phức $z=3-4i$ bằng
 
 A. $4$.
 B. $-3$.
 C. $-4$.
-D. $3$.",C
+D. $3$.",C,Phần ảo của số phức $z=3-4i$ là $-4$.
 G-SP058,Số phức,105,"Cho số phức $z=4-2i$, mô-đun của số phức $(1+i)z$ bằng
 
 A. $2\sqrt{10}$.
 B. $24$.
 C. $2\sqrt{26}$.
-D. $40$.",A
+D. $40$.",A,"Ta có $(1+i)z=(1+i)(4-2i)=6+2i$.
+Do đó mô-đun của $(1+i)z$ là $|6+2i|=\sqrt{6^2+2^2}=\sqrt{40}=2\sqrt{10}$.
+Vậy $|(1+i)z|=2\sqrt{10}$."
 G-SP059,Số phức,136,"Trên tập hợp các số phức, xét phương trình $z^2+4az+b^2+2=0$ ($a, b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1, z_2$ thỏa mãn $z_1+2iz_2=3+3i$?
 
 A. $4$.
 B. $1$.
 C. $2$.
-D. $3$.",D
+D. $3$.",D,"Trường hợp 1: $z_1$ và $z_2$ là hai nghiệm thực.
+Ta có $z_1+2iz_2=3+3i \Leftrightarrow \begin{cases}z_1=3\\z_2=\dfrac{3}{2}.\end{cases}$
+Khi đó $-4a=z_1+z_2=3+\dfrac{3}{2} \Leftrightarrow a=-\dfrac{9}{8}$ và $b^2+2=z_1\cdot z_2=3\cdot\dfrac{3}{2} \Leftrightarrow b=\pm\dfrac{\sqrt{10}}{2}$.
+Như vậy, trường hợp 1 có $(a;b)\in\left\{\left(-\dfrac{9}{8};-\dfrac{\sqrt{10}}{2}\right);\left(-\dfrac{9}{8};\dfrac{\sqrt{10}}{2}\right)\right\}$.
+
+Trường hợp 2: $z_1$ và $z_2$ là hai nghiệm phức.
+Đặt $z_1=x+yi\,(x,y\in\mathbb{R})$ thì $z_2=x-yi$. Ta có
+$z_1+2iz_2=3+3i \Leftrightarrow x+yi+2i(x-yi)=3+3i \Leftrightarrow \begin{cases}x+2y=3\\2x+y=3\end{cases} \Leftrightarrow \begin{cases}x=1\\y=1\end{cases} \Rightarrow \begin{cases}z_1=1+i\\z_2=1-i.\end{cases}$
+Khi đó $-4a=z_1+z_2=2 \Leftrightarrow a=-\dfrac{1}{2}$ và $b^2+2=z_1\cdot z_2=2 \Leftrightarrow b=0$.
+Như vậy, trường hợp 2 có $(a;b)=\left(-\dfrac{1}{2};0\right)$.
+
+Vậy có 3 cặp số thực $(a;b)$ thỏa mãn yêu cầu bài toán."
 G-SP060,Số phức,101,"Môđun của số phức $z=3+4i$ bằng
 
 A. $25$.
 B. $\sqrt{7}$.
 C. $5$.
-D. $7$.",C
+D. $7$.",C,Ta có $|z|=\sqrt{3^2+4^2}=\sqrt{25}=5$.
 G-SP061,Số phức,106,"Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z=2-7i$ có tọa độ là
 
 A. $(2;7)$.
 B. $(-2;7)$.
 C. $(2;-7)$.
-D. $(-7;2)$.",C
+D. $(-7;2)$.",C,"Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z=2-7i$ có tọa độ là $(2;-7)$."
 G-SP062,Số phức,112,"Cho hai số phức $z_1=2+3i, z_2=1-i$. Số phức $z_1+z_2$ bằng
 
 A. $5+i$.
 B. $3+2i$.
 C. $1+4i$.
-D. $3+4i$.",B
+D. $3+4i$.",B,Ta có $z_1+z_2=2+3i+1-i=3+2i$.
 G-SP063,Số phức,142,"Cho các số phức $z_1, z_2, z_3$ thỏa mãn $|z_1|=|z_2|=2|z_3|=2$ và $8(z_1+z_2)z_3=3z_1z_2$. Gọi $A, B, C$ lần lượt là các điểm biểu diễn của $z_1, z_2, z_3$ trên mặt phẳng tọa độ. Diện tích tam giác $ABC$ bằng
 
 A. $\dfrac{\sqrt{55}}{32}$.
 B. $\dfrac{\sqrt{55}}{16}$.
 C. $\dfrac{\sqrt{55}}{24}$.
-D. $\dfrac{\sqrt{55}}{8}$.",B
+D. $\dfrac{\sqrt{55}}{8}$.",B,"Ta có $8(z_1+z_2)z_3=3z_1z_2 \Leftrightarrow \dfrac{8}{z_2}+\dfrac{8}{z_1}=\dfrac{3}{z_3} \Leftrightarrow \dfrac{8\overline{z_2}}{z_2\overline{z_2}}+\dfrac{8\overline{z_1}}{z_1\overline{z_1}}=\dfrac{3\overline{z_3}}{z_3\overline{z_3}} \Leftrightarrow \dfrac{8\overline{z_2}}{|z_2|^2}+\dfrac{8\overline{z_1}}{|z_1|^2}=\dfrac{3\overline{z_3}}{|z_3|^2}$
+$\Leftrightarrow \dfrac{8\overline{z_2}}{4}+\dfrac{8\overline{z_1}}{4}=\dfrac{3\overline{z_3}}{1} \Leftrightarrow \overline{z_2}+\overline{z_1}=\dfrac{3\overline{z_3}}{2}.$ (1)
+Gọi $A', B', C'$ lần lượt là các điểm biểu diễn của $\overline{z_1}, -z_2, -z_3$ suy ra $A', B', C'$ lần lượt đối xứng với $A, B, C$ qua trục $Ox \Rightarrow S_{\triangle ABC}=S_{\triangle A'B'C'}$.
+Ta có $(1) \Leftrightarrow \overrightarrow{OA'}+\overrightarrow{OB'}=\dfrac{3}{2}\overrightarrow{OC'}=\overrightarrow{OD}$, trong đó $OA'=OB'=2OC'=2, \overrightarrow{OD}=\dfrac{3}{2}\overrightarrow{OC'}$, suy ra tứ giác $OA'DB'$ là hình thoi có $OA'=OB'=2, OD=\dfrac{3}{2}$ và $C'\in OD: OC'=1$.
+Ta có $DC'=\dfrac{1}{2} \Rightarrow IC'=ID-DC'=\dfrac{3}{4}-\dfrac{1}{2}=\dfrac{1}{4} \Rightarrow IC'=\dfrac{1}{3}ID \Rightarrow S_{\triangle A'B'C'}=\dfrac{1}{3}S_{\triangle OA'B'}$.
+$S_{\triangle OA'B'}=2S_{\triangle OA'I}=OI\cdot\sqrt{OA'^2-OI^2}=\dfrac{3}{4}\cdot\sqrt{4-\dfrac{9}{16}}=\dfrac{3\sqrt{55}}{16}$.
+Vậy $S_{\triangle ABC}=S_{\triangle A'B'C'}=\dfrac{\sqrt{55}}{16}$."
 G-SP064,Số phức,127,"Có bao nhiêu số phức $z$ thỏa mãn $|z^2|=2|z-\bar{z}|$ và $|(z-4)(\bar{z}-4i)|=|z+4i|^2$?
 
 A. $3$.
 B. $1$.
 C. $2$.
-D. $4$.",D
+D. $4$.",D,"Ta có $\overline{z}-4i=\overline{z+4i} \Rightarrow |\overline{z}-4i|=|\overline{z+4i}|=|z+4i|$. Do đó $|(z-4)(\overline{z}-4i)|=|z+4i|^2 \Leftrightarrow |z-4|\cdot|\overline{z}-4i|=|z+4i|^2 \Leftrightarrow |z-4|\cdot|z+4i|=|z+4i|^2$
+$\Leftrightarrow \begin{bmatrix}|z+4i|=0\\|z-4|=|z+4i|.\end{bmatrix}$
+Xét (1): $|z+4i|=0 \Leftrightarrow z+4i=0 \Leftrightarrow z=-4i \Rightarrow \overline{z}=4i$.
+Khi đó $\begin{cases}z^2=-16 \Rightarrow |z^2|=16\\|z-\overline{z}|=|-8i|=8\end{cases}$ suy ra $|z^2|=2|z-\overline{z}|$ (thỏa mãn yêu cầu bài toán).
+Xét (2): $|z-4|=|z+4i|$.
+Giả sử $z=a+bi$, với $a, b\in\mathbb{R}$.
+Ta có (2) $\Leftrightarrow (a-4)^2+b^2=a^2+(b+4)^2 \Leftrightarrow b=-a$.
+Hay $z=a-ai \Rightarrow z^2=-2a^2i \Rightarrow |z^2|=2a^2$ và $z-\overline{z}=-2ai \Rightarrow |z-\overline{z}|=2|a|$.
+Khi đó $|z^2|=2|z-\overline{z}| \Leftrightarrow 2a^2=4|a| \Leftrightarrow \begin{bmatrix}a=0\\a=\pm 2\end{bmatrix} \Rightarrow \begin{bmatrix}z=0\\z=2-2i\\z=-2+2i\\z=-4i.\end{bmatrix}$
+Vậy có 4 số phức $z=0, z=2-2i, z=-2+2i, z=-4i$ thỏa mãn yêu cầu bài toán."
 G-ML001,Mũ-Logarit,1,"Giải phương trình $\log_4(x-1) = 3$.
 A. $x = 63$.
 B. $x = 65$.
 C. $x = 80$.
-D. $x = 82$.",B
+D. $x = 82$.",B,"Điều kiện: $x > 1$.
+Khi đó phương trình đã cho tương đương với $x - 1 = 4^3 \Leftrightarrow x = 65$.
+Chọn đáp án B."
 G-ML002,Mũ-Logarit,2,"Tính đạo hàm của hàm số $y = 13^x$.
 A. $y' = x \cdot 13^{x-1}$.
 B. $y' = 13^x \cdot \ln 13$.
 C. $y' = 13^x$.
-D. $y' = \dfrac{13x^x}{\ln 13}$.",B
+D. $y' = \dfrac{13x^x}{\ln 13}$.",B,"Áp dụng công thức đạo hàm của $y=a^x$ ta được $(a^x)' = a^x \ln a$.
+Chọn đáp án B."
 G-ML003,Mũ-Logarit,49,"Giải bất phương trình $\log_2(3x-1) > 3$.
 A. $x > 3$.
 B. $\dfrac{1}{3} < x < 3$.
 C. $x < 3$.
-D. $x > \dfrac{10}{3}$.",A
+D. $x > \dfrac{10}{3}$.",A,"Điều kiện $x > \dfrac{1}{3}$.
+Khi đó $\log_2(3x-1) > 3 \Leftrightarrow 3x - 1 > 8 \Leftrightarrow x > 3$.
+Chọn đáp án A."
 G-ML004,Mũ-Logarit,3,"Tìm tập xác định $\mathscr{D}$ của hàm số $y = \log_2(x^2 - 2x - 3)$.
 A. $\mathscr{D} = (-\infty; -1] \cup [3; +\infty)$.
 B. $\mathscr{D} = [-1; 3]$.
 C. $\mathscr{D} = (-\infty; -1) \cup (3; +\infty)$.
-D. $\mathscr{D} = (-1; 3)$.",C
+D. $\mathscr{D} = (-1; 3)$.",C,"Điều kiện $x^2 - 2x - 3 > 0 \Leftrightarrow \begin{bmatrix} x < -1 \\ x > 3\end{bmatrix}$.
+Chọn đáp án C."
 G-ML005,Mũ-Logarit,4,"Cho hàm số $y = f(x) = 2^x \cdot 7^{x^2}$. Khẳng định nào sau đây là khẳng định **sai**?
 A. $f(x) < 1 \Leftrightarrow x + x^2\log_2 7 < 0$.
 B. $f(x) < 1 \Leftrightarrow x\ln 2 + x^2 \ln 7 < 0$.
 C. $f(x) < 1 \Leftrightarrow x\log_7 2 + x^2 < 0$.
-D. $f(x) < 1 \Leftrightarrow 1 + x\log_2 7 < 0$.",D
+D. $f(x) < 1 \Leftrightarrow 1 + x\log_2 7 < 0$.",D,"Ta có $2^x \cdot 7^{x^2} < 1 \Leftrightarrow \log_2(2^x \cdot 7^{x^2}) < \log_2 1 \Leftrightarrow x + x^2\log_2 7 < 0 \Leftrightarrow x(1 + x\log_2 7) < 0$.
+Nên đáp án D sai, đáp án A đúng.
+$2^x \cdot 7^{x^2} < 1 \Leftrightarrow \log_7(2^x \cdot 7^{x^2}) < 0 \Leftrightarrow x\log_7 2 + x^2 < 0$ nên đáp án C đúng.
+$2^x \cdot 7^{x^2} < 1 \Leftrightarrow \ln(2^x \cdot 7^{x^2}) < 0 \Leftrightarrow x\ln 2 + x^2\ln 7 < 0$ nên đáp án B đúng.
+Chọn đáp án D."
 G-ML006,Mũ-Logarit,5,"Cho các số thực dương $a, b$ với $a \neq 1$. Khẳng định nào sau đây là khẳng định đúng?
 A. $\log_{a^2}(ab) = \dfrac{1}{2}\log_a b$.
 B. $\log_{a^2}(ab) = 2 + 2\log_a b$.
 C. $\log_{a^2}(ab) = \dfrac{1}{4}\log_a b$.
-D. $\log_{a^2}(ab) = \dfrac{1}{2} + \dfrac{1}{2}\log_a b$.",D
+D. $\log_{a^2}(ab) = \dfrac{1}{2} + \dfrac{1}{2}\log_a b$.",D,"$\log_{a^2}(ab) = \dfrac{1}{2}\log_a(ab) = \dfrac{1}{2}(1+\log_a b) = \dfrac{1}{2} + \dfrac{1}{2}\log_a b$.
+Chọn đáp án D."
 G-ML007,Mũ-Logarit,6,"Tính đạo hàm của hàm số $y = \dfrac{x+1}{4^x}$.
 A. $y' = \dfrac{1 - 2(x+1)\ln 2}{2^{2x}}$.
 B. $y' = \dfrac{1 + 2(x+1)\ln 2}{2^{2x}}$.
 C. $y' = \dfrac{1 - 2(x+1)\ln 2}{2^{x^2}}$.
-D. $y' = \dfrac{1 + 2(x+1)\ln 2}{2^{x^2}}$.",A
+D. $y' = \dfrac{1 + 2(x+1)\ln 2}{2^{x^2}}$.",A,"Ta có $y' = \left(\dfrac{x+1}{4^x}\right)' = \dfrac{4^x - (x+1)4^x\ln 4}{(4^x)^2} = \dfrac{1-(x+1)\ln 4}{4^x}$.
+Chọn đáp án A."
 G-ML008,Mũ-Logarit,7,"Đặt $a = \log_2 3, b = \log_5 3$. Hãy biểu diễn $\log_6 45$ theo $a$ và $b$.
 A. $\log_6 45 = \dfrac{a+2ab}{ab}$.
 B. $\log_6 45 = \dfrac{2a^2-2ab}{ab}$.
 C. $\log_6 45 = \dfrac{a+2ab}{ab+b}$.
-D. $\log_6 45\dfrac{2a^2-2ab}{ab+b}$.",C
+D. $\log_6 45\dfrac{2a^2-2ab}{ab+b}$.",C,"$\log_6 45 = \dfrac{\log_3 45}{\log_3 6} = \dfrac{\log_3(3^2 \cdot 5)}{\log_3(2\cdot 3)} = \dfrac{2+\log_3 5}{1+\log_3 2} = \dfrac{2+\frac{1}{b}}{1+\frac{1}{a}} = \dfrac{2ab+a}{ab+b}$.
+Chọn đáp án C."
 G-ML009,Mũ-Logarit,8,"Tìm tập hợp tất cả các giá trị của tham số thực $m$ để hàm số $y = \ln(x^2+1) - mx + 1$ đồng biến trên khoảng $(-\infty; +\infty)$.
 A. $(-\infty; -1]$.
 B. $(-\infty; -1)$.
 C. $[-1; 1]$.
-D. $[1; +\infty)$.",A
+D. $[1; +\infty)$.",A,"Ta có $y' = \dfrac{2x}{x^2+1} - m$.
+Hàm số đồng biến trên khoảng $(-\infty;+\infty)$ khi và chỉ khi $y' \geqslant 0, \forall x \in (-\infty;+\infty)$
+$\Leftrightarrow g(x) = \dfrac{2x}{x^2+1} \geqslant m, \forall x \in (-\infty;+\infty)$
+$\Leftrightarrow m \leqslant \min_{(-\infty;+\infty)} g(x)$.
+Ta có $g'(x) = \dfrac{-2x^2+2}{(x^2+1)^2} = 0 \Leftrightarrow x = \pm 1$.
+Bảng biến thiên:
+$x$: $-\infty$ ... $-1$ ... $1$ ... $+\infty$
+$g'$: $-$, $0$, $+$, $0$, $-$
+$g$: từ $0$ giảm xuống $-1$ (tại $x=-1$), tăng lên $1$ (tại $x=1$), rồi giảm về $0$.
+Dựa vào bảng biến thiên ta có $\min_{(-\infty;+\infty)} g(x) = -1$.
+Vậy $m \leqslant -1$.
+Chọn đáp án A."
 G-ML010,Mũ-Logarit,9,"Tìm nghiệm của phương trình $3^{x-1} = 27$.
 A. $x = 9$.
 B. $x = 3$.
 C. $x = 4$.
-D. $x = 10$.",C
+D. $x = 10$.",C,"Ta có $3^{x-1} = 3^3 \Leftrightarrow x-1=3 \Leftrightarrow x=4$.
+Chọn đáp án C."
 G-ML011,Mũ-Logarit,10,"Với các số thực dương $a, b$ bất kì. Mệnh đề nào dưới đây đúng?
 A. $\log_2\left(\dfrac{2a^3}{b}\right) = 1 + 3\log_2 a - \log_2 b$.
 B. $\log_2\left(\dfrac{2a^3}{b}\right) = 1 + \dfrac{1}{3}\log_2 a - \log_2 b$.
 C. $\log_2\left(\dfrac{2a^3}{b}\right) = 1 + 3\log_2 a + \log_2 b$.
-D. $\log_2\left(\dfrac{2a^3}{b}\right) = 1 + \dfrac{1}{3}\log_2 a + \log_2 b$.",A
+D. $\log_2\left(\dfrac{2a^3}{b}\right) = 1 + \dfrac{1}{3}\log_2 a + \log_2 b$.",A,"Ta có: $\log_2\left(\dfrac{2a^3}{b}\right) = \log_2(2a^3) - \log_2 b = \log_2 2 + \log_2 a^3 - \log_2 b = 1 + 3\log_2 a - \log_2 b$.
+Chọn đáp án A."
 G-ML012,Mũ-Logarit,11,"Tìm tập nghiệm $S$ của bất phương trình $\log_{\frac{1}{2}}(x+1) < \log_{\frac{1}{2}}(2x-1)$.
 A. $S = (2; +\infty)$.
 B. $S = (-\infty; 2)$.
 C. $S = \left(\dfrac{1}{2}; 2\right)$.
-D. $S = (-1; 2)$.",C
+D. $S = (-1; 2)$.",C,"Điều kiện: $x > \dfrac{1}{2}$. Bất phương trình $\Leftrightarrow x+1 > 2x-1 \Leftrightarrow x < 2$.
+Kết hợp điều kiện suy ra tập nghiệm của BPT là $S = \left(\dfrac{1}{2};2\right)$.
+Chọn đáp án C."
 G-ML013,Mũ-Logarit,12,"Tính đạo hàm của hàm số $y = \ln(1+\sqrt{x+1})$.
 A. $y' = \dfrac{1}{2\sqrt{x+1}(1+\sqrt{x+1})}$.
 B. $y' = \dfrac{1}{1+\sqrt{x+1}}$.
 C. $y' = \dfrac{1}{\sqrt{x+1}(1+\sqrt{x+1})}$.
-D. $y' = \dfrac{2}{\sqrt{x+1}(1+\sqrt{x+1})}$.",A
+D. $y' = \dfrac{2}{\sqrt{x+1}(1+\sqrt{x+1})}$.",A,"Ta có: $y' = \dfrac{(1+\sqrt{x+1})'}{1+\sqrt{x+1}} = \dfrac{\frac{1}{2\sqrt{x+1}}}{1+\sqrt{x+1}} = \dfrac{1}{2\sqrt{x+1}(1+\sqrt{x+1})}$.
+Chọn đáp án A."
 G-ML014,Mũ-Logarit,13,"Tìm tập hợp tất cả các giá trị của tham số thực $m$để phương trình $6^x + (3-m)2^x - m = 0$ có nghiệm thuộc khoảng $(0;1)$.
 A. $[3;4]$.
 B. $[2;4]$.
 C. $(2;4)$.
-D. $(3;4)$.",C
+D. $(3;4)$.",C,"Ta có $6^x + (3-m)2^x - m = 0$ (1) $\Leftrightarrow m = \dfrac{6^x+3\cdot 2^x}{2^x+1}$.
+Xét hàm số $f(x) = \dfrac{6^x+3\cdot 2^x}{2^x+1}$.
+• TXĐ: $\mathscr{D} = \mathbb{R}$.
+• $f'(x) = \dfrac{12^x\cdot \ln 3 + 6^x\cdot \ln 6+3\cdot 2^x\cdot \ln 2}{(2^x+1)^2} > 0, \forall x\in\mathbb{R}$ nên hàm số $f(x)$ đồng biến trên $\mathbb{R}$.
+Suy ra $0<x<1 \Leftrightarrow f(0)<f(x)<f(1) \Leftrightarrow 2<f(x)<4$ vì $f(0)=2; f(1)=4$.
+Vậy, phương trình (1) có một nghiệm thuộc khoảng $(0;1)$ khi $m\in(2;4)$.
+Chọn đáp án C."
 G-ML015,Mũ-Logarit,14,"Xét các số thực $a, b$ thỏa mãn $a>b>1$. Tìm giá trị nhỏ nhất $P_{min}$ của biểu thức $P = \log^2_{\frac{a}{b}}(a^2) + 3\log_b\left(\dfrac{a}{b}\right)$.
 A. $P_{min}=19$.
 B. $P_{min}=13$.
 C. $P_{min}=14$.
-D. $P_{min}=15$.",D
+D. $P_{min}=15$.",D,"Ta có: $P = \left[2\log_{\frac{a}{b}}a\right]^2 + 3\log_b\left(\dfrac{a}{b}\right) = 4\left[\log_{\frac{a}{b}}\left(\dfrac{a}{b}\cdot b\right)\right]^2 + 3\log_b\left(\dfrac{a}{b}\right)$
+$= 4\left(1+\log_{\frac{a}{b}}b\right)^2 + 3\log_b\left(\dfrac{a}{b}\right)$.
+Đặt $t = \log_{\frac{a}{b}}b$, điều kiện $t>0$ (vì $a>b>1$).
+Xét $P = 4(1+t)^2 + \dfrac{3}{t} = 4t^2+8t+\dfrac{3}{t}+4 = f(t)$.
+Ta có: $f'(t) = 8t+8-\dfrac{3}{t^2} = \dfrac{8t^3+8t^2-3}{t^2} = \dfrac{(2t-1)(4t^2+6t+3)}{t^2}$.
+Khi đó: $f'(t)=0 \Leftrightarrow t = \dfrac{1}{2}$.
+Ta có bảng biến thiên: (với $t\in(0;+\infty)$, $f'$ mang dấu $-$ trên $(0;1/2)$ và $+$ trên $(1/2;+\infty)$, $f$ giảm từ $+\infty$ xuống $15$ tại $t=1/2$ rồi tăng lên $+\infty$).
+Ta suy ra $P_{min} = f\left(\dfrac{1}{2}\right) = 15$.
+Chọn đáp án D."
 G-ML016,Mũ-Logarit,15,"Tìm đạo hàm của hàm số $y = \log x$.
 A. $y' = \dfrac{1}{x}$.
 B. $y' = \dfrac{\ln 10}{x}$.
 C. $y' = \dfrac{1}{x\ln 10}$.
-D. $y' = \dfrac{1}{10\ln x}$.",C
+D. $y' = \dfrac{1}{10\ln x}$.",C,"Áp dụng công thức $(\log_a x)' = \dfrac{1}{x\ln a}$.
+Chọn đáp án C."
 G-ML017,Mũ-Logarit,16,"Tìm tập nghiệm của bất phương trình $5^{x+1} - \dfrac{1}{5} > 0$.
 A. $S = (1;+\infty)$.
 B. $S = (-1;+\infty)$.
 C. $S = (-2;+\infty)$.
-D. $S = (-\infty;-2)$.",C
+D. $S = (-\infty;-2)$.",C,"Ta có: $5^{x+1} - \dfrac{1}{5} > 0 \Leftrightarrow 5^{x+1} > 5^{-1} \Leftrightarrow x+1>-1 \Leftrightarrow x>-2$.
+Vậy, tập nghiệm của bất phương trình đã cho là $S=(-2;+\infty)$.
+Chọn đáp án C."
 G-ML018,Mũ-Logarit,17,"Cho $a$ là số thực dương, $a\neq 1$ và $P = \log_{\sqrt[3]{a}} a^3$. Mệnh đề nào dưới đây là đúng?
 A. $P=3$.
 B. $P=1$.
 C. $P=9$.
-D. $P=\dfrac{1}{3}$.",C
+D. $P=\dfrac{1}{3}$.",C,"Ta có: $P = \log_{a^{\frac{1}{3}}} a^3 = \dfrac{3}{\frac{1}{3}}\log_a a = 9$.
+Chọn đáp án C."
 G-ML019,Mũ-Logarit,18,"Tìm tập nghiệm $S$ của phương trình $\log_2(x-1) + \log_2(x+1) = 3$.
 A. $S = \{-3;3\}$.
 B. $S = \{4\}$.
 C. $S = \{3\}$.
-D. $S = \{-\sqrt{10};\sqrt{10}\}$.",C
+D. $S = \{-\sqrt{10};\sqrt{10}\}$.",C,"Điều kiện: $x>1$.
+Ta có: $\log_2(x-1)+\log_2(x+1)=3 \Leftrightarrow \log_2[(x-1)(x+1)]=3$
+$\Leftrightarrow x^2-1=8 \Leftrightarrow \begin{bmatrix}x=3\\x=-3\ (\text{loại})\end{bmatrix}$.
+Vậy, phương trình có tập nghiệm $S=\{3\}$.
+Chọn đáp án C."
 G-ML020,Mũ-Logarit,19,"Cho $a, b$ là các số thực dương thỏa mãn $a\neq 1, a\neq\sqrt{b}$ và $\log_a b = \sqrt{3}$. Tính $P = \log_{\frac{\sqrt{b}}{a}}\sqrt{\dfrac{b}{a}}$.
 A. $P=-5+3\sqrt{3}$.
 B. $P=-1+\sqrt{3}$.
 C. $P=-1-\sqrt{3}$.
-D. $P=-5-3\sqrt{3}$.",C
+D. $P=-5-3\sqrt{3}$.",C,"$P = \dfrac{\log_a\sqrt{\dfrac{b}{a}}}{\log_a\dfrac{\sqrt{b}}{a}} = \dfrac{\frac{1}{2}(\log_a b-1)}{\log_a\sqrt{b}-1} = \dfrac{\frac{1}{2}(\sqrt{3}-1)}{\frac{1}{2}\log_a b-1} = \dfrac{\sqrt{3}-1}{\sqrt{3}-2} = -1-\sqrt{3}$.
+Chọn đáp án C."
 G-ML021,Mũ-Logarit,20,"Hỏi phương trình $3x^2-6x+\ln(x+1)^3+1=0$ có bao nhiêu nghiệm phân biệt?
 A. 2.
 B. 1.
 C. 3.
-D. 4.",C
+D. 4.",C,"Điều kiện: $x>-1$.
+Phương trình đã cho tương đương với $3x^2-6x+3\ln(x+1)+1=0$.
+Xét hàm số $y = 3x^2-6x+3\ln(x+1)+1$ liên tục trên khoảng $(-1;+\infty)$.
+$y' = 6(x-1)+\dfrac{3}{x+1} = \dfrac{6x^2-3}{x+1}$.
+$y'=0 \Leftrightarrow 2x^2-1=0 \Leftrightarrow x=\pm\dfrac{\sqrt{2}}{2}$ (thỏa điều kiện).
+Bảng biến thiên:
+$x$: $-1$, $-\dfrac{\sqrt2}{2}$, $\dfrac{\sqrt2}{2}$, $+\infty$
+$y'$: $+$, $0$, $-$, $0$, $+$
+$y$: $-\infty \nearrow f\left(-\frac{\sqrt2}{2}\right) \searrow f\left(\frac{\sqrt2}{2}\right) \nearrow +\infty$
+Vì $f\left(-\dfrac{\sqrt2}{2}\right)>0, f\left(\dfrac{\sqrt2}{2}\right)<0$ và $\lim_{x\to+\infty}y=+\infty$ nên đồ thị hàm số cắt trục hoành tại 3 điểm phân biệt.
+Chọn đáp án C."
 G-ML022,Mũ-Logarit,21,"Cho hàm số $y = \dfrac{\ln x}{x}$, mệnh đề nào dưới đây đúng?
 A. $2y'+xy''=-\dfrac{1}{x^2}$.
 B. $y'+xy''=\dfrac{1}{x^2}$.
 C. $y'+xy''=-\dfrac{1}{x^2}$.
-D. $2y'+xy''=\dfrac{1}{x^2}$.",A
+D. $2y'+xy''=\dfrac{1}{x^2}$.",A,"Ta có: $xy = \ln x$. Lấy đạo hàm hai vế theo $x$, ta được $y+xy'=\dfrac{1}{x}$.
+Tiếp tục lấy đạo hàm hai vế theo $x$ ta được $y'+y'+xy''=-\dfrac{1}{x^2} \Leftrightarrow 2y'+xy''=-\dfrac{1}{x^2}$.
+Chọn đáp án A."
 G-ML023,Mũ-Logarit,22,"Hỏi có bao nhiêu giá trị $m$ nguyên trong đoạn $[-2017;2017]$ để phương trình $\log(mx) = 2\log(x+1)$ có nghiệm duy nhất?
 A. 2017.
 B. 4014.
 C. 2018.
-D. 4015.",C
+D. 4015.",C,"Điều kiện $x>-1$ và $x\neq 0$.
+$\log(mx)=2\log(x+1) \Leftrightarrow mx=(x+1)^2 \Leftrightarrow m=\dfrac{(x+1)^2}{x}$.
+Xét hàm số $f(x)=\dfrac{(x+1)^2}{x}$ với $x>-1, x\neq0$.
+$f'(x)=\dfrac{x^2-1}{x^2}=0 \Leftrightarrow \begin{bmatrix}x=1\\x=-1\ (\text{loại})\end{bmatrix}$.
+Lập bảng biến thiên
+$x$: $-1$, $0$, $1$, $+\infty$
+$y'$: $-$ ‖ $-$, $0$, $+$
+$y$: $0\searrow-\infty$ ‖ $+\infty\searrow 4\nearrow+\infty$
+Dựa vào bảng biến thiên, phương trình có nghiệm duy nhất khi và chỉ khi $\begin{bmatrix}m=4\\m<0\end{bmatrix}$.
+Vì $m\in[-2017;2017]$ và $m\in\mathbb{Z}$ nên chỉ có 2018 giá trị nguyên thỏa yêu cầu là $m\in\{-2017;-2016;\cdots;-2;-1;4\}$.
+Chọn đáp án C."
 G-ML024,Mũ-Logarit,30,"Với $a$ là số thực dương bất kì, mệnh đề nào dưới đây đúng?
 A. $\log(3a)=3\log a$.
 B. $\log(a^3)=\dfrac{1}{3}\log a$.
 C. $\log(a^3)=3\log a$.
-D. $\log(3a)=\dfrac{1}{3}\log a$.",C
+D. $\log(3a)=\dfrac{1}{3}\log a$.",C,"Ta có $\log(a^3)=3\log a$.
+Chọn đáp án C."
 G-ML025,Mũ-Logarit,23,"Tập nghiệm của bất phương trình $2^{2x} < 2^{x+6}$ là
 A. $(0;6)$.
 B. $(-\infty;6)$.
 C. $(0;64)$.
-D. $(6;+\infty)$.",B
+D. $(6;+\infty)$.",B,"Ta có $2^{2x}<2^{x+6} \Leftrightarrow 2x<x+6 \Leftrightarrow x<6$.
+Chọn đáp án B."
 G-ML026,Mũ-Logarit,24,"Tính tổng các nghiệm thực của phương trình $\log_3 x.\log_9 x.\log_{27}x.\log_{81}x = \dfrac{2}{3}$ bằng
 A. $\dfrac{82}{9}$.
 B. $\dfrac{80}{9}$.
 C. $9$.
-D. $0$.",A
+D. $0$.",A,"Điều kiện $x>0$. Khi đó:
+$\log_3x.\log_9x.\log_{27}x.\log_{81}x=\dfrac{2}{3} \Leftrightarrow \left(1\times\dfrac{1}{2}\times\dfrac{1}{3}\times\dfrac{1}{4}\right)(\log_3x)^4=\dfrac{2}{3}$
+$\Leftrightarrow (\log_3x)^4=16 \Leftrightarrow \begin{bmatrix}\log_3x=2\\\log_3x=-2\end{bmatrix} \Leftrightarrow \begin{bmatrix}x=9\\x=\dfrac{1}{9}\end{bmatrix}$.
+Vậy tổng các nghiệm là $9+\dfrac{1}{9}=\dfrac{82}{9}$.
+Chọn đáp án A."
 G-ML027,Mũ-Logarit,25,"Có bao nhiêu giá trị nguyên dương của tham số $m$ để phương trình sau có nghiệm dương $16^x - 2\cdot 12^x + (m-2)\cdot 9^x = 0$?
 A. 1.
 B. 2.
 C. 4.
-D. 3.",B
+D. 3.",B,"Phương trình đã cho tương đương $t^2 - 2t - 2 + m = 0$ với $t = \left(\dfrac{4}{3}\right)^x$. Yêu cầu bài toán trở thành, tìm $m$ nguyên dương để phương trình $t^2-2t-2+m=0$ có nghiệm lớn hơn 1. Bằng cách khảo sát sự tương giao của hai đồ thị các hàm số $y=f(t)=t^2-2t-2$ và $g(x)=-m$ ta được $0<m<3$. Vậy có hai giá trị của $m$ thỏa mãn là $m=1$ hoặc $m=2$."
 G-ML028,Mũ-Logarit,26,"Với $a$ và $b$ là hai số thực dương tùy ý, $\log(ab^2)$ bằng
 A. $2\log a+\log b$.
 B. $\log a+2\log b$.
 C. $2(\log a+\log b)$.
-D. $\log a+\dfrac{1}{2}\log b$.",B
+D. $\log a+\dfrac{1}{2}\log b$.",B,$\log(ab^2)=\log a+\log b^2=\log a+2\log b$
 G-ML029,Mũ-Logarit,27,"Tập nghiệm của bất phương trình $3^{x^2-2x}<27$ là
 A. $(-\infty;-1)$.
 B. $(3;+\infty)$.
 C. $(-1;3)$.
-D. $(-\infty;-1)\cup(3;+\infty)$.",C
+D. $(-\infty;-1)\cup(3;+\infty)$.",C,$3^{x^2-2x}<27 \Leftrightarrow 3^{x^2-2x}<3^3 \Leftrightarrow x^2-2x<3 \Leftrightarrow x^2-2x-3<0 \Leftrightarrow -1<x<3$
 G-ML030,Mũ-Logarit,28,"Hàm số $f(x)=\log_2(x^2-2x)$ có đạo hàm
 A. $f'(x)=\dfrac{\ln 2}{x^2-2x}$.
 B. $f'(x)=\dfrac{1}{(x^2-2x)\ln 2}$.
 C. $f'(x)=\dfrac{(2x-2)\ln 2}{x^2-2x}$.
-D. $f'(x)=\dfrac{2x-2}{(x^2-2x)\ln 2}$.",D
+D. $f'(x)=\dfrac{2x-2}{(x^2-2x)\ln 2}$.",D,$f'(x)=(\log_2(x^2-2x))'=\dfrac{(x^2-2x)'}{(x^2-2x)\ln 2}=\dfrac{2x-2}{(x^2-2x)\ln 2}$
 G-ML031,Mũ-Logarit,29,"Tổng tất cả các nghiệm của phương trình $\log_3(7-3^x)=2-x$
 A. 2.
 B. 1.
 C. 7.
-D. 3.",A
+D. 3.",A,"$\log_3(7-3^x)=2-x \Leftrightarrow 7-3^x=3^{2-x} \Leftrightarrow 7-3^x=\dfrac{9}{3^x} \Leftrightarrow (3^x)^2-7\cdot 3^x+9=0 \quad (*)$
+Phương trình $(*)$ có 2 nghiệm phân biệt thỏa $3^{x_1}+3^{x_2}=7; 3^{x_1}\cdot 3^{x_2}=9$ suy ra $3^{x_1+x_2}=3^2 \Leftrightarrow x_1+x_2=2$"
 G-ML032,Mũ-Logarit,1,"Nghiệm của phương trình $\log_3(2x-1)=2$ là
 A. $x=3$.
 B. $x=5$.
 C. $x=\dfrac{9}{2}$.
-D. $x=\dfrac{7}{2}$.",B
+D. $x=\dfrac{7}{2}$.",B,"Điều kiện: $2x-1>0 \Leftrightarrow x>\dfrac{1}{2}$.
+Khi đó: $\log_3(2x-1)=2 \Leftrightarrow 2x-1=3^2 \Leftrightarrow x=5$."
 G-ML033,Mũ-Logarit,31,"Với $a$ là số thực dương tùy ý, $\log_2(a^2)$ bằng
 A. $2+\log_2 a$.
 B. $\dfrac{1}{2}+\log_2 a$.
 C. $2\log_2 a$.
-D. $\dfrac{1}{2}\log_2 a$.",C
+D. $\dfrac{1}{2}\log_2 a$.",C,Ta có: $\log_2(a^2)=2\log_2 a$.
 G-ML034,Mũ-Logarit,32,"Xét tất cả các số thực dương $a$ và $b$ thỏa mãn $\log_2 a=\log_8(ab)$.
 Mệnh đề nào dưới đây đúng?
 A. $a=b^2$.
 B. $a^3=b$.
 C. $a=b$.
-D. $a^2=b$.",D
+D. $a^2=b$.",D,"Ta có: $\log_2 a=\log_8(ab) \Leftrightarrow \log_2 a=\log_{2^3}(ab) \Leftrightarrow \log_2 a=\dfrac{1}{3}\log_2(ab)$
+$\Leftrightarrow 3\log_2 a=\log_2(ab) \Leftrightarrow \log_2 a^3=\log_2(ab) \Leftrightarrow a^3=ab \Leftrightarrow a^2=b$."
 G-ML035,Mũ-Logarit,33,"Tập nghiệm của bất phương trình $5^{x-1}\ge 5^{x^2-x-9}$
 A. $[-2;4]$.
 B. $[-4;2]$.
 C. $(-\infty;-2]\cup[4;+\infty)$.
-D. $(-\infty;-4]\cup[2;+\infty)$.",A
+D. $(-\infty;-4]\cup[2;+\infty)$.",A,Ta có: $5^{x-1}\ge 5^{x^2-x-9} \Leftrightarrow x-1\ge x^2-x-9 \Leftrightarrow x^2-2x-8\le 0 \Leftrightarrow -2\le x\le 4$.
 G-ML036,Mũ-Logarit,34,"Cho $x,y$ là các số thực dương thỏa mãn $\log_9 x=\log_6 y=\log_4(2x+y)$. Giá trị của $\dfrac{x}{y}$ bằng
 A. 2.
 B. $\dfrac{1}{2}$.
 C. $\log_2\left(\dfrac{3}{2}\right)$.
-D. $\log_{\frac{3}{2}}2$.",B
+D. $\log_{\frac{3}{2}}2$.",B,"Giả sử $\log_9 x=\log_6 y=\log_4(2x+y)=t \Rightarrow \begin{cases} x=9^t \\ y=6^t \\ 2x+y=4^t \end{cases} \Rightarrow 2\cdot 9^t+6^t=4^t$
+$\Leftrightarrow 2\cdot\left(\dfrac{9}{4}\right)^t+\left(\dfrac{3}{2}\right)^t-1=0 \Leftrightarrow \left[\begin{array}{l}\left(\dfrac{3}{2}\right)^t=-1 \ \text{(loại)}\\ \left(\dfrac{3}{2}\right)^t=\dfrac{1}{2}\end{array}\right.$
+Ta có: $\dfrac{x}{y}=\dfrac{9^t}{6^t}=\left(\dfrac{3}{2}\right)^t=\dfrac{1}{2}$."
 G-ML037,Mũ-Logarit,35,"Cho phương trình $\log_2^2(2x)-(m+2)\log_2 x+m-2=0$ ($m$ là tham số thực). Tập hợp tất cả các giá trị của $m$ để phương trình đã cho có hai nghiệm phân biệt thuộc đoạn $[1;2]$ là
 A. $(1;2)$.
 B. $[1;2]$.
 C. $[1;2)$.
-D. $[2;+\infty)$.",C
+D. $[2;+\infty)$.",C,"Điều kiện: $x>0$.
+PT $\Leftrightarrow (1+\log_2 x)^2-(m+2)\log_2 x+m-2=0 \Leftrightarrow \log_2^2 x-m\log_2 x+m-1=0$
+$\Leftrightarrow \left[\begin{array}{l}\log_2 x=1\\ \log_2 x=m-1\end{array}\right.$.
+Ta có: $x\in[1;2] \Leftrightarrow \log_2 x\in[0;1]$.
+Vậy, để phương trình đã cho có 2 nghiệm phân biệt thuộc đoạn $[1;2]$ khi và chỉ khi $0\le m-1<1 \Leftrightarrow 1\le m<2$."
 G-ML038,Mũ-Logarit,36,"Có bao nhiêu cặp số nguyên $(x;y)$ thỏa mãn $0\le x\le 2020$ và $\log_3(3x+3)+x=2y+9^y$?
 A. 2019.
 B. 6.
 C. 2020.
-D. 4.",D
+D. 4.",D,"Ta có: $\log_3(3x+3)+x=2y+9^y \Leftrightarrow 1+\log_3(x+1)+x=2y+9^y$ (1)
+Đặt $t=\log_3(x+1)$. Suy ra $x+1=3^t \Leftrightarrow x=3^t-1$.
+Khi đó: $(1)\Leftrightarrow t+3^t=2y+3^{2y}$ (2)
+Xét hàm số $f(h)=h+3^h$, ta có $f'(h)=1+3^h\cdot\ln 3>0, \forall h\in\mathbb{R}$ nên hàm số $f(h)$ đồng biến trên $\mathbb{R}$.
+Do đó: $(2)\Leftrightarrow f(t)=f(2y)\Leftrightarrow t=2y\Leftrightarrow \log_3(x+1)=2y\Leftrightarrow x+1=3^{2y}\Leftrightarrow x+1=9^y$.
+• Do $0\le x\le 2020$ nên $1\le x+1\le 2021 \Leftrightarrow 1\le 9^y\le 2020 \Leftrightarrow 0\le y\le \log_9 2021\approx 3,46$.
+Do $y\in\mathbb{Z}$ nên $y\in\{0;1;2;3\}$, với mỗi giá trị $y$ cho ta 1 giá trị $x$ thỏa đề.
+Vậy, có 4 cặp số nguyên $(x;y)$ thỏa đề."
 G-ML039,Mũ-Logarit,9,"Nghiệm của phương trình $3^{x-1}=27$ là
 A. $x=4$.
 B. $x=3$.
 C. $x=2$.
-D. $x=1$.",A
+D. $x=1$.",A,"Ta có $3^{x-1}=27 \Leftrightarrow 3^{x-1}=3^3 \Leftrightarrow x-1=3 \Leftrightarrow x=4$.
+Vậy nghiệm của phương trình là $x=4$.
+MTBT: Bấm $3^{X-1}-27$ CALC $X$ với các giá trị ở các đáp án. Được kết quả 0 là đáp án đúng."
 G-ML040,Mũ-Logarit,37,"Tập xác định của hàm số $y=\log_2 x$ là
 A. $[0;+\infty)$.
 B. $(-\infty;+\infty)$.
 C. $(0;+\infty)$.
-D. $[2;+\infty)$.",C
+D. $[2;+\infty)$.",C,"Điều kiện xác định của hàm số $y=\log_2 x$ là $x>0$.
+Vậy tập xác định của hàm số $y=\log_2 x$ là $D=(0;+\infty)$."
 G-ML041,Mũ-Logarit,31,"Với $a$ là hai số thực dương tùy ý, $\log_2(a^3)$ bằng
 A. $\dfrac{3}{2}\log_2 a$.
 B. $\dfrac{1}{3}\log_2 a$.
 C. $3+\log_2 a$.
-D. $3\log_2 a$.",D
+D. $3\log_2 a$.",D,Ta có: $\log_2(a^3)=3\log_2 a$.
 G-ML042,Mũ-Logarit,38,"Tập nghiệm của bất phương trình $\log x\ge 1$ là
 A. $(10;+\infty)$.
 B. $(0;+\infty)$.
 C. $[10;+\infty)$.
-D. $(-\infty;10)$.",C
+D. $(-\infty;10)$.",C,"$\log x\ge 1 \Leftrightarrow \begin{cases} x>0 \\ x\ge 10 \end{cases} \Leftrightarrow x\ge 10$.
+Vậy bất phương trình đã cho có tập nghiệm là $[10;+\infty)$."
 G-ML043,Mũ-Logarit,39,"Xét số thực $a$ và $b$ thỏa mãn $\log_3(3^a\cdot 9^b)=\log_9 3$. Mệnh đề nào dưới đây đúng
 A. $a+2b=2$.
 B. $4a+2b=1$.
 C. $4ab=1$.
-D. $2a+4b=1$.",D
+D. $2a+4b=1$.",D,"Ta có: $\log_3(3^a\cdot 9^b)=\log_9 3 \Leftrightarrow \log_3(3^a\cdot 3^{2b})=\log_{3^2}3 \Leftrightarrow \log_3 3^{a+2b}=\log_3 3^{\frac{1}{2}} \Leftrightarrow a+2b=\dfrac{1}{2}$
+$\Leftrightarrow 2a+4b=1$"
 G-ML044,Mũ-Logarit,40,"Tập nghiệm của bất phương trình $9^x+2\cdot 3^x-3>0$ là
 A. $[0;+\infty)$.
 B. $(0;+\infty)$.
 C. $(1;+\infty)$.
-D. $[1;+\infty)$.",B
+D. $[1;+\infty)$.",B,"$9^x+2\cdot 3^x-3>0 \Leftrightarrow (3^x-1)(3^x+3)>0 \Leftrightarrow 3^x>1$ (vì $3^x>0, \forall x\in\mathbb{R}$) $\Leftrightarrow x>0$.
+Vậy tập nghiệm của bất phương trình đã cho là $(0;+\infty)$."
 G-ML045,Mũ-Logarit,41,"Xét các số thực dương $a,b,x,y$ thỏa mãn $a>1,b>1$ và $a^x=b^y=\sqrt{ab}$. Giá trị nhỏ nhất của biểu thức $P=x+2y$ thuộc tập nào dưới đây?
 A. $(1;2)$.
 B. $\left[2;\dfrac{5}{2}\right)$.
 C. $[3;4)$.
-D. $\left[\dfrac{5}{2};3\right)$.",D
+D. $\left[\dfrac{5}{2};3\right)$.",D,"Đặt $t=\log_a b$. Vì $a,b>1$ nên $t>0$.
+Ta có $a^x=\sqrt{ab} \Rightarrow x=\log_a\sqrt{ab}=\dfrac{1}{2}(1+\log_a b)=\dfrac{1}{2}(1+t)$.
+$b^y=\sqrt{ab} \Rightarrow y=\log_b\sqrt{ab}=\dfrac{1}{2}(1+\log_b a)=\dfrac{1}{2}\left(1+\dfrac{1}{t}\right)$.
+Vậy $P=x+2y=\dfrac{1}{2}(1+t)+1+\dfrac{1}{t}=\dfrac{3}{2}+\dfrac{t}{2}+\dfrac{1}{t}\ge \dfrac{3}{2}+\sqrt{2}$.
+Dấu đẳng thức xảy ra khi và chỉ khi $\dfrac{t}{2}=\dfrac{1}{t} \Leftrightarrow b=a^{\sqrt{2}}$.
+Giá trị nhỏ nhất của biểu thức $P=x+2y$ bằng $\dfrac{3}{2}+\sqrt{2}$ thuộc nửa khoảng $\left[\dfrac{5}{2};3\right)$."
 G-ML046,Mũ-Logarit,42,"Có bao nhiêu số nguyên $x$ sao cho tồn tại số thực $y$ thỏa mãn $\log_3(x+y)=\log_4(x^2+y^2)$?
 A. 3.
 B. 2.
 C. 1.
-D. Vô số.",B
+D. Vô số.",B,"Cách 1:
+Đặt $t=\log_3(x+y)=\log_4(x^2+y^2) \Rightarrow \begin{cases} x+y=3^t \\ x^2+y^2=4^t \end{cases}$ (1).
+Áp dụng bất đẳng thức Cauchy, ta có $9^t=(x+y)^2\le 2(x^2+y^2)=2\cdot 4^t \Rightarrow \dfrac{9^t}{4^t}\le 2 \Rightarrow t\le \log_{\frac{9}{4}}2$.
+Như vậy, $x^2+y^2=4^t \Rightarrow x^2\le 4^t\le 4^{\log_{\frac{9}{4}}2}\approx 1,89 \Rightarrow x\in\{-1;0;1\}$.
+• Trường hợp 1: $x=0 \Rightarrow \begin{cases} y=3^t \\ y^2=4^t \end{cases} \Rightarrow \begin{cases} t=0 \\ y=1 \end{cases}$.
+• Trường hợp 2: $x=1 \Rightarrow \begin{cases} y=3^t-1 \\ y^2=4^t-1 \end{cases} \Rightarrow \begin{cases} t=0 \\ y=0 \end{cases}$.
+• Trường hợp 3: $x=-1 \Rightarrow \begin{cases} y=3^t+1 \\ y^2+1=4^t\ge 1 \end{cases} \Rightarrow \begin{cases} t\ge 0 \\ y=3^t+1\ge 2 \end{cases} \Rightarrow x^2+y^2\ge 5$ mâu thuẫn với $x^2+y^2\le 4^{\log_{\frac{3}{2}}\sqrt{2}}$. Suy ra loại $x=-1$.
+Vậy có hai giá trị $x\in\{0;1\}$.
+Cách 2:
+Đặt $t=\log_3(x+y)=\log_4(x^2+y^2) \Rightarrow \begin{cases} x+y=3^t \\ x^2+y^2=4^t \end{cases}$ (1).
+Suy ra $x,y$ là tọa độ của điểm $M$ với $M$ thuộc đường thẳng $d: x+y=3^t$ và đường tròn $(C): x^2+y^2=4^t$.
+Để tồn tại $y$ tức tồn tại $M$ nên $d,(C)$ có điểm chung, suy ra $d(O,d)\le R$, trong đó $O(0;0)$, $R=2^t$ nên $\dfrac{|-3^t|}{\sqrt2}\le 2^t \Leftrightarrow t\le \log_{\frac{3}{2}}\sqrt2$.
+Khi đó (1) $\Rightarrow \begin{cases} 0<x+y<3^{\log_{\frac{3}{2}}\sqrt2} \\ x^2+y^2\le 4^{\log_{\frac{3}{2}}\sqrt2} \end{cases}$.
+Minh họa quỹ tích điểm $M$ như hình vẽ sau
+Ta thấy có 3 giá trị $x\in\mathbb{Z}$ có thể thỏa mãn là $x=-1, x=0, x=1$.
+Thử lại:
+• Trường hợp 1: $x=0 \Rightarrow \begin{cases} y=3^t \\ y^2=4^t \end{cases} \Rightarrow \begin{cases} t=0 \\ y=1 \end{cases}$.
+• Trường hợp 2: $x=1 \Rightarrow \begin{cases} y=3^t-1 \\ y^2=4^t-1 \end{cases} \Rightarrow \begin{cases} t=0 \\ y=0 \end{cases}$.
+• Trường hợp 3: $x=-1 \Rightarrow \begin{cases} y=3^t+1 \\ y^2+1=4^t\ge 1 \end{cases} \Rightarrow \begin{cases} t\ge 0 \\ y=3^t+1\ge 2 \end{cases} \Rightarrow x^2+y^2\ge 5$ mâu thuẫn với $x^2+y^2\le 4^{\log_{\frac{3}{2}}\sqrt2}$ suy ra loại $x=-1$."
 G-ML047,Mũ-Logarit,43,"Tập nghiệm của bất phương trình $2^x > 6$ là
 A. $(\log_2 6; +\infty)$.
 B. $(-\infty; 3)$.
 C. $(3; +\infty)$.
-D. $(-\infty; \log_2 6)$.",A
+D. $(-\infty; \log_2 6)$.",A,"Ta có $2^x > 6 \Leftrightarrow x > \log_2 6$.
+Vậy tập nghiệm của bất phương trình là $S = (\log_2 6; +\infty)$.
+Chọn đáp án A."
 G-ML048,Mũ-Logarit,1,"Nghiệm của phương trình $\log_2(x+4)=3$ là
 A. $x=5$.
 B. $x=4$.
 C. $x=2$.
-D. $x=12$.",B
+D. $x=12$.",B,"Ta có $\log_2(x+4)=3 \Leftrightarrow \begin{cases} x+4>0 \\ x+4=2^3 \end{cases} \Leftrightarrow \begin{cases} x>-4 \\ x=4 \end{cases} \Leftrightarrow x=4$.
+Vậy $x=4$ là nghiệm của phương trình."
 G-ML049,Mũ-Logarit,44,"Với mọi số thực $a$ dương, $\log_2\dfrac{a}{2}$ bằng
 A. $\dfrac{1}{2}\log_2 a$.
 B. $\log_2 a+1$.
 C. $\log_2 a-1$.
-D. $\log_2 a-2$.",C
+D. $\log_2 a-2$.",C,Ta có $\log_2\dfrac{a}{2}=\log_2 a-\log_2 2=\log_2 a-1$.
 G-ML050,Mũ-Logarit,15,"Trên khoảng $(0;+\infty)$, đạo hàm của hàm số $y=\log_2 x$ là
 A. $y'=\dfrac{1}{x\ln 2}$.
 B. $y'=\dfrac{\ln 2}{x}$.
 C. $y'=\dfrac{1}{x}$.
-D. $y'=\dfrac{1}{2x}$.",A
+D. $y'=\dfrac{1}{2x}$.",A,Đạo hàm của hàm số $y=\log_2 x$ trên khoảng $(0;+\infty)$ là $y'=\dfrac{1}{x\ln 2}$.
 G-ML051,Mũ-Logarit,45,"Với mọi $a,b$ thỏa mãn $\log_2 a-3\log_2 b=2$, khẳng định nào dưới đây đúng?
 A. $a=4b^3$.
 B. $a=3b+4$.
 C. $a=3b+2$.
-D. $a=\dfrac{4}{b^3}$.",A
+D. $a=\dfrac{4}{b^3}$.",A,Ta có $\log_2 a-3\log_2 b=2 \Leftrightarrow \log_2\dfrac{a}{b^3}=2 \Leftrightarrow \dfrac{a}{b^3}=2^2 \Leftrightarrow a=4b^3$.
 G-ML052,Mũ-Logarit,47,"Có bao nhiêu số nguyên $x$ thỏa mãn $(4^x-5.2^{x+2}+64)\sqrt{2-\log(4x)}\ge 0$?
 A. 22.
 B. 25.
 C. 23.
-D. 24.",D
+D. 24.",D,"Điều kiện xác định: $\begin{cases} 4x>0 \\ 2-\log(4x)\ge 0 \end{cases} \Leftrightarrow \begin{cases} x>0 \\ \log_{10}(4x)\le 2 \end{cases} \Leftrightarrow \begin{cases} x>0 \\ 4x\le 100 \end{cases} \Leftrightarrow \begin{cases} x>0 \\ x\le 25 \end{cases} \Leftrightarrow 0<x\le 25$.
+Vì $\sqrt{2-\log(4x)}\ge 0$ nên bất phương trình đề bài đã cho tương đương với
+$4^x-5\cdot 2^{x+2}+64\ge 0 \Leftrightarrow 4^x-20\cdot 2^x+64\ge 0 \Leftrightarrow \left[\begin{array}{l}2^x\le 4\\ 2^x\ge 16\end{array}\right. \Leftrightarrow \left[\begin{array}{l}x\le 2\\ x\ge 4\end{array}\right.$
+So lại với điều kiện xác định, ta có tập nghiệm của bất phương trình đã cho là $S=(0;2]\cup[4;25]$.
+Vậy có 24 số nguyên $x$ thỏa mãn yêu cầu bài toán."
 G-ML053,Mũ-Logarit,48,"Có bao nhiêu số nguyên $a$ sao cho ứng với mỗi $a$, tồn tại ít nhất bốn số nguyên $b \in (-12;12)$ thỏa mãn $4^{a^2+b} \le 3^{b-a} + 65$?
 A. 4.
 B. 6.
 C. 5.
-D. 7.",D
+D. 7.",D,"Bất phương trình đã cho tương đương $\dfrac{3^b}{3^a}+65 \ge 4^{a^2}\cdot 4^b \Leftrightarrow \left(\dfrac{3}{4}\right)^b + 65\cdot 3^a\cdot\left(\dfrac{1}{4}\right)^b - 4^{a^2}\cdot 3^a \ge 0$.
+
+Hàm số $f(b) = \left(\dfrac{3}{4}\right)^b + 65\cdot 3^a\cdot\left(\dfrac{1}{4}\right)^b - 4^{a^2}\cdot 3^a$ có đạo hàm $f'(b) = \left(\dfrac{3}{4}\right)^b \ln\dfrac{3}{4} + 65\cdot 3^a\left(\dfrac{1}{4}\right)^b \ln\dfrac{1}{4} < 0$ với mọi $b$. Suy ra hàm số $y=f(b)$ nghịch biến trên $\mathbb{R}$.
+
+Lập bảng biến thiên của hàm $f(b)$, ta có $S$ chứa ít nhất 4 số nguyên $b\in(-12;12)$ khi và chỉ khi
+
+$-11;-10;-9;-8 \subset (-12;\alpha)$ $(f(\alpha)=0)$
+
+$\Leftrightarrow f(-8)\ge 0 \Leftrightarrow \left(\dfrac{4}{3}\right)^8 + 65\cdot 3^a\cdot 4^8 - 4^{a^2}\cdot 3^a \ge 0$
+
+$\Leftrightarrow a\in\{-3;-2;\ldots;3\}$ (dùng table, $-5\to5$)
+
+Chọn đáp án D."
 G-ML054,Mũ-Logarit,15,"Trên khoảng $(0;+\infty)$, đạo hàm của hàm số $y=\log_3 x$ là
 A. $y'=\dfrac{1}{x}$.
 B. $y'=\dfrac{1}{x\ln3}$.
 C. $y'=\dfrac{\ln3}{x}$.
-D. $y'=-\dfrac{1}{x\ln3}$.",B
+D. $y'=-\dfrac{1}{x\ln3}$.",B,"Đạo hàm của hàm số $y=\log_3 x$ là
+$$y'=\dfrac{1}{x\ln3}.$$
+Chọn đáp án B."
 G-ML055,Mũ-Logarit,23,"Tập nghiệm của bất phương trình $2^{x+1}<4$ là
 A. $(-\infty;1]$.
 B. $(1;+\infty)$.
 C. $[1;+\infty)$.
-D. $(-\infty;1)$.",D
+D. $(-\infty;1)$.",D,"$2^{x+1}<4 \Leftrightarrow 2^{x+1}<2^2 \Leftrightarrow x+1<2 \Leftrightarrow x<1.$
+
+Vậy tập nghiệm của bất phương trình là $(-\infty;1)$.
+Chọn đáp án D."
 G-ML056,Mũ-Logarit,49,"Tập nghiệm của bất phương trình $\log(x-2)>0$ là
 A. $(2;3)$.
 B. $(-\infty;3)$.
 C. $(3;+\infty)$.
-D. $(12;+\infty)$.",C
+D. $(12;+\infty)$.",C,"Điều kiện $x-2>0 \Leftrightarrow x>2$.
+Ta có $\log(x-2)>0 \Leftrightarrow x-2>1 \Leftrightarrow x>3$.
+Kết hợp điều kiện ta có tập nghiệm $(3;+\infty)$.
+Chọn đáp án C."
 G-ML057,Mũ-Logarit,50,"Với $a$ là số thực dương tùy ý, $\ln(3a)-\ln(2a)$ bằng
 A. $\ln a$.
 B. $\ln\dfrac{2}{3}$.
 C. $\ln(6a^2)$.
-D. $\ln\dfrac{3}{2}$.",D
+D. $\ln\dfrac{3}{2}$.",D,"Ta có $\ln(3a)-\ln(2a)=\ln\left(\dfrac{3a}{2a}\right)=\ln\dfrac{3}{2}$.
+Chọn đáp án D."
 G-ML058,Mũ-Logarit,51,"Tích tất cả các nghiệm của phương trình $\ln^2 x + 2\ln x - 3 = 0$ bằng
 A. $\dfrac{1}{e^3}$.
 B. $-2$.
 C. $-3$.
-D. $\dfrac{1}{e^2}$.",D
+D. $\dfrac{1}{e^2}$.",D,"Điều kiện $x>0$.
+Ta có $\ln^2 x + 2\ln x - 3 = 0 \Leftrightarrow \begin{bmatrix}\ln x=1\\ \ln x=-3\end{bmatrix} \Leftrightarrow \begin{bmatrix}x=e\\ x=e^{-3}.\end{bmatrix}$
+
+Vậy tích các nghiệm là $e\cdot e^{-3}=\dfrac{1}{e^2}$.
+Chọn đáp án D."
 G-ML059,Mũ-Logarit,52,"Có bao nhiêu số nguyên $x$ thỏa mãn $\log_3\dfrac{x^2-16}{343} < \log_7\dfrac{x^2-16}{27}$?
 A. 193.
 B. 92.
 C. 186.
-D. 184.",D
+D. 184.",D,"Ta có
+$$\log_3\dfrac{x^2-16}{343} < \log_7\dfrac{x^2-16}{27}$$
+$$\Leftrightarrow \log_3(x^2-16)-\log_3 343 < \log_7(x^2-16)-\log_7 27$$
+$$\Leftrightarrow \log_3(x^2-16)-\log_7(x^2-16) < \log_3 343 - \log_7 27$$
+$$\Leftrightarrow \log_3(x^2-16)-\log_7 3\cdot\log_3(x^2-16) < \log_3 343 - \log_7 3\cdot\log_3 27$$
+$$\Leftrightarrow \log_3(x^2-16)\left[1-\log_7 3\right] < 3\dfrac{1}{\log_7 3}-3\log_7 3$$
+$$\Leftrightarrow \log_3(x^2-16) < 3\dfrac{1+\log_7 3}{\log_7 3}$$
+$$\Leftrightarrow \log_3(x^2-16) < 3\log_3 21$$
+$$\Leftrightarrow 0<x^2-16<21^3$$
+$$\Leftrightarrow \begin{bmatrix}-\sqrt{9277}<x<-4\\ 4<x<\sqrt{9277}.\end{bmatrix}$$
+
+Vậy có 184 giá trị nguyên của $x$ thỏa mãn.
+Chọn đáp án D."
 G-ML060,Mũ-Logarit,53,"Có bao nhiêu cặp số nguyên $(x;y)$ thỏa mãn
 $$\log_3\left(x^2+y^2+x\right)+\log_2\left(x^2+y^2\right) \le \log_3 x + \log_2\left(x^2+y^2+24x\right)?$$
 A. 89.
 B. 48.
 C. 90.
-D. 49.",B
+D. 49.",B,"Điều kiện $\begin{cases}x>0\\ x,y\in\mathbb{Z}.\end{cases}$
+
+Ta có
+$$\log_3\left(x^2+y^2+x\right)+\log_2\left(x^2+y^2\right) \le \log_3 x+\log_2\left(x^2+y^2+24x\right) \quad (1)$$
+$$\Leftrightarrow \log_3\left(\dfrac{x^2+y^2+x}{x}\right)\le\log_2\left(\dfrac{x^2+y^2+24x}{x^2+y^2}\right) \quad (2)$$
+$$\Leftrightarrow \log_3\left(\dfrac{x^2+y^2}{x}+1\right)\le\log_2\left(1+\dfrac{24x}{x^2+y^2}\right) \quad (3)$$
+
+Đặt $t=\dfrac{x^2+y^2}{x}$, bất phương trình trở thành
+$$\log_3(t+1)\le\log_2\left(1+\dfrac{24}{t}\right) \quad (5)$$
+
+Đặt $a=\log_3(t+1)\Rightarrow 3^a=t+1\Rightarrow t=3^a-1$, với $a>0$. Khi đó, bất phương trình trở thành
+$$a\le\log_2\left(1+\dfrac{24}{t}\right)\Leftrightarrow 2^a\le1+\dfrac{24}{3^a-1}\Leftrightarrow 3^a+2^a+23\ge23\Leftrightarrow\left(\dfrac{1}{3}\right)^a+\left(\dfrac{1}{2}\right)^a+23\left(\dfrac{1}{6}\right)^a\ge1.$$
+
+Xét hàm số $f(a)=\left(\dfrac{1}{3}\right)^a+\left(\dfrac{1}{2}\right)^a+23\left(\dfrac{1}{6}\right)^a$, với $a>0$.
+Vì $f'(a)=\left(\dfrac{1}{3}\right)^a\ln\left(\dfrac{1}{3}\right)+\left(\dfrac{1}{2}\right)^a\ln\left(\dfrac{1}{2}\right)+23\left(\dfrac{1}{6}\right)^a\ln\left(\dfrac{1}{6}\right)<0$ nên $f(a)$ nghịch biến trên $(0;+\infty)$.
+Ta có
+$$\left(\dfrac{1}{3}\right)^a+\left(\dfrac{1}{2}\right)^a+23\left(\dfrac{1}{6}\right)^a\ge1\Leftrightarrow f(a)\ge f(2)\Leftrightarrow a\le2.$$
+
+Khi đó
+$$\log_3(t+1)\le2\Leftrightarrow\dfrac{x^2+y^2}{x}+1\le9\Leftrightarrow(x-4)^2+y^2\le16.$$
+
+Suy ra $(x-4)^2\le16\Leftrightarrow0\le x\le8$. Vì $x>0,x\in\mathbb{Z}$ nên $x\in\{1;2;3;4;5;6;7;8\}$.
+
+- Với $x=1$, ta có $y\in\{-2;-1;0;1;2\}$.
+- Với $x=2$, ta có $y\in\{-3;-2;-1;0;1;2;3\}$.
+- Với $x=3$, ta có $y\in\{-3;-2;-1;0;1;2;3\}$.
+- Với $x=4$, ta có $y\in\{-4;-3;-2;-1;0;1;2;3;4\}$.
+- Với $x=5$, ta có $y\in\{-3;-2;-1;0;1;2;3\}$.
+- Với $x=6$, ta có $y\in\{-3;-2;-1;0;1;2;3\}$.
+- Với $x=7$, ta có $y\in\{-2;-1;0;1;2\}$.
+- Với $x=8$, ta có $y=0$.
+
+Vậy có 48 cặp số nguyên $(x;y)$ thỏa mãn yêu cầu bài toán.
+Chọn đáp án B."
 G-ML061,Mũ-Logarit,54,"Cho phương trình $4^x+2^{x+1}-3=0$. Khi đặt $t=2^x$, ta được phương trình nào dưới đây?
 A. $2t^2-3=0$.
 B. $t^2+t-3=0$.
 C. $4t-3=0$.
-D. $t^2+2t-3=0$.",D
+D. $t^2+2t-3=0$.",D,"Ta có $4^x+2^{x+1}-3=0 \Leftrightarrow (2^x)^2+2.2^x-3=0$.
+Đặt $t=2^x$ $(t>0)$. Phương trình trở thành $t^2+2t-3=0$.
+Chọn đáp án D."
 G-ML062,Mũ-Logarit,17,"Cho $a$ là số thực dương khác 1. Tính $I=\log_{\sqrt{a}}a$.
 A. $I=\dfrac{1}{2}$.
 B. $I=0$.
 C. $I=-2$.
-D. $I=2$.",D
+D. $I=2$.",D,"$\log_{\sqrt{a}}a=\log_{a^{\frac{1}{2}}}a=2\log_a a=2$.
+Chọn đáp án D."
 G-ML063,Mũ-Logarit,55,"Với $a,b$ là các số thực dương tùy ý và $a$ khác 1, đặt $P=\log_a b^3+\log_{a^2}b^6$. Mệnh đề nào dưới đây đúng?
 A. $P=9\log_a b$.
 B. $P=27\log_a b$.
 C. $P=15\log_a b$.
-D. $P=6\log_a b$.",D
+D. $P=6\log_a b$.",D,"Ta có $\log_a b^3 = 3\log_a b$ và $\log_{a^2}b^6 = \dfrac{6}{2}\log_a b = 3\log_a b$.
+Do đó $P = 3\log_a b + 3\log_a b = 6\log_a b$.
+Chọn đáp án D."
 G-ML064,Mũ-Logarit,56,"Tìm tập xác định $D$ của hàm số $y=\log_5\dfrac{x-3}{x+2}$.
 A. $D=\mathbb{R}\setminus\{-2\}$.
 B. $D=(-\infty;-2)\cup[3;+\infty)$.
 C. $D=(-2;3)$.
-D. $D=(-\infty;-2)\cup(3;+\infty)$.",D
+D. $D=(-\infty;-2)\cup(3;+\infty)$.",D,"ĐK: $\dfrac{x-3}{x+2}>0 \Leftrightarrow \begin{bmatrix}x<-2\\x>3.\end{bmatrix}$
+Chọn đáp án D."
 G-ML065,Mũ-Logarit,57,"Tìm tập nghiệm $S$ của bất phương trình $\log_2^2 x - 5\log_2 x + 4 \ge 0$.
 A. $S = (-\infty; 2] \cup [16; +\infty)$.
 B. $S = [2; 16]$.
 C. $S = (0; 2] \cup [16; +\infty)$.
-D. $S = (-\infty; 1] \cup [4; +\infty)$.",C
+D. $S = (-\infty; 1] \cup [4; +\infty)$.",C,"Điều kiện $x > 0$.
+$\log_2^2 x - 5\log_2 x + 4 \ge 0 \Leftrightarrow \begin{bmatrix}\log_2 x \le 1\\ \log_2 x \ge 4\end{bmatrix} \Leftrightarrow \begin{bmatrix}x \le 2\\ x \ge 16\end{bmatrix}$.
+Kết hợp với điều kiện $x > 0$, ta được $\begin{bmatrix}0 < x \le 2\\ x \ge 16\end{bmatrix}$.
+Chọn đáp án C."
 G-ML066,Mũ-Logarit,58,"Tìm giá trị thực của tham số $m$ để phương trình $\log_3^2 x-m\log_3 x+2m-7=0$ có hai nghiệm thực $x_1,x_2$ thỏa mãn $x_1x_2=81$.
 A. $m=-4$.
 B. $m=4$.
 C. $m=81$.
-D. $m=44$.",B
+D. $m=44$.",B,"ĐK: $x>0$.
+$$x_1x_2=81\Leftrightarrow\log_3(x_1x_2)=\log_3 81\Leftrightarrow\log_3x_1+\log_3x_2=4\Leftrightarrow t_1+t_2=4.$$
+Đặt $t=\log_3x$. Phương trình trở thành: $t^2-mt+2m-7=0$ (*)
+YCBT $\Leftrightarrow$ PT (*) có 2 nghiệm thực $t_1,t_2$ thỏa $t_1+t_2=4$
+$$\Leftrightarrow\begin{cases}\Delta=(-m)^2-4(2m-7)>0\\ m=4\end{cases}\Leftrightarrow m=4.$$
+Chọn đáp án B."
 G-ML067,Mũ-Logarit,59,"Cho $\log_a x=3$, $\log_b x=4$ với $a,b$ là các số thực lớn hơn 1. Tính $P=\log_{ab}x$.
 A. $P=\dfrac{7}{2}$.
 B. $P=\dfrac{1}{12}$.
 C. $P=12$.
-D. $P=\dfrac{12}{7}$.",D
+D. $P=\dfrac{12}{7}$.",D,"$\log_a x=3\Rightarrow\log_x a=\dfrac{1}{3}$; $\log_b x=4\Rightarrow\log_x b=\dfrac{1}{4}$. $P=\log_{ab}x=\dfrac{1}{\log_x (ab)}=\dfrac{1}{\log_x a+\log_x b}=\dfrac{12}{7}$.
+Chọn đáp án D."
 G-ML068,Mũ-Logarit,60,"Xét các số thực dương $x,y$ thỏa mãn $\log_3\dfrac{1-xy}{x+2y}=3xy+x+2y-4$. Tìm giá trị nhỏ nhất $P_{\min}$ của $P=x+y$.
 A. $P_{\min}=\dfrac{9\sqrt{11}-19}{9}$.
 B. $P_{\min}=\dfrac{9\sqrt{11}+19}{9}$.
 C. $P_{\min}=\dfrac{18\sqrt{11}-29}{21}$.
-D. $P_{\min}=\dfrac{2\sqrt{11}-3}{3}$.",D
+D. $P_{\min}=\dfrac{2\sqrt{11}-3}{3}$.",D,"Xét hàm số $f(t)=\log_3 t+t$ $(t>0)$;
+$$f'(t)=\dfrac{1}{t.\ln3}+1>0,\forall t\in(0;+\infty);$$
+Suy ra hàm số $f$ đồng biến trên $(0;+\infty)$.
+$$\log_3\dfrac{1-xy}{x+2y}=3xy+x+2y-4 \Leftrightarrow \log_3(1-xy)-\log_3(x+2y)=3(xy-1)+x+2y-1$$
+$$\Leftrightarrow \log_3 3(1-xy)+3(1-xy)=\log_3(x+2y)+x+2y$$
+$$\Leftrightarrow f(3(1-xy))=f(x+2y)\Leftrightarrow 3(1-xy)=x+2y\Leftrightarrow y=\dfrac{3-x}{3x+2}$$
+Mà $y>0$ nên $\dfrac{3-x}{3x+2}>0\Leftrightarrow0<x<3$.
+$$P=x+y=x+\dfrac{3-x}{3x+2}\ \forall x\in(0;3).$$
+$$P'=1-\dfrac{11}{(3x+2)^2}$$
+$$P'=0\Leftrightarrow\begin{bmatrix}x=\dfrac{\sqrt{11}-2}{3}\in(0;3)\\ x=\dfrac{-\sqrt{11}-2}{3}\notin(0;3).\end{bmatrix}$$
+
+Bảng biến thiên: tại $x=0$, $P=1,5$; tại $x=\dfrac{\sqrt{11}-2}{3}$, $P=\dfrac{2\sqrt{11}-3}{3}$ (giá trị nhỏ nhất); tại $x=3$, $P=3$.
+
+Vậy $P_{\min}=\dfrac{2\sqrt{11}-3}{3}$.
+Chọn đáp án D."
 G-ML069,Mũ-Logarit,61,"Với $a$ là số thực dương tuỳ ý, $\log_3(3a)$ bằng
 A. $3\log_3 a$.
 B. $3+\log_3 a$.
 C. $1+\log_3 a$.
-D. $1-\log_3 a$.",C
+D. $1-\log_3 a$.",C,"Ta có $\log_3(3a)=\log_3 3+\log_3 a=1+\log_3 a$.
+Chọn đáp án C."
 G-ML070,Mũ-Logarit,62,"Gọi $S$ là tập hợp tất cả các giá trị nguyên của tham số $m$ sao cho phương trình $25^x-m\cdot5^{x+1}+7m^2-7=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?
 A. 7.
 B. 1.
 C. 2.
-D. 3.",C
+D. 3.",C,"Đặt $t=5^x$, điều kiện $t>0$. Phương trình trở thành $t^2-5mt+7m^2-7=0$ (*).
+Yêu cầu bài toán trở thành: tìm $m$ để phương trình (*) có hai nghiệm dương phân biệt
+$$\Leftrightarrow\begin{cases}\Delta=-3m^2+28>0\\ 5m>0\\ 7m^2-7>0\end{cases}\Leftrightarrow\begin{cases}-\sqrt{\dfrac{28}{3}}<m<\sqrt{\dfrac{28}{3}}\\ m>0\\ \begin{bmatrix}m>1\\m<-1\end{bmatrix}\end{cases}\Leftrightarrow1<m<\sqrt{\dfrac{28}{3}}.$$
+Suy ra $S=\{2;3\}$. Vậy có 2 giá trị tham số $m$ thỏa mãn yêu cầu bài toán.
+Chọn đáp án C."
 G-ML071,Mũ-Logarit,63,"Cho $a>0,b>0$ thỏa mãn
 $$\log_{10a+3b+1}(25a^2+b^2+1)+\log_{10ab+1}(10a+3b+1)=2.$$
 Giá trị của $a+2b$ bằng
 A. $\dfrac{5}{2}$.
 B. 6.
 C. 22.
-D. $\dfrac{11}{2}$.",D
+D. $\dfrac{11}{2}$.",D,"Từ giả thuyết bài toán, ta suy ra $25a^2+b^2+1>1$, $10a+3b+1>1$ và $10ab+1>1$.
+Áp dụng bất đẳng thức Cô-si, ta có $25a^2+b^2+1\ge2\sqrt{25a^2b^2}+1=10ab+1$.
+Khi đó,
+$$\log_{10a+3b+1}(25a^2+b^2+1)+\log_{10ab+1}(10a+3b+1)$$
+$$\ge\log_{10a+3b+1}(10ab+1)+\log_{10ab+1}(10a+3b+1)$$
+$$\ge2\sqrt{\log_{10a+3b+1}(10ab+1)\cdot\log_{10ab+1}(10a+3b+1)}=2.$$
+Dấu ""="" xảy ra khi chỉ khi
+$$\begin{cases}5a=b\\ \log_{10a+3b+1}(10ab+1)=\log_{10ab+1}(10a+3b+1)=1\end{cases}\Leftrightarrow\begin{cases}b=5a\\ 10ab+1=10a+3b+1\end{cases}$$
+$$\Leftrightarrow\begin{cases}b=5a\\50a^2-25a=0\end{cases}\Leftrightarrow\begin{cases}b=5a\\\begin{bmatrix}a=0\ (\text{loại})\\a=\dfrac{1}{2}\ (\text{nhận})\end{bmatrix}\end{cases}\Leftrightarrow\begin{cases}b=\dfrac{5}{2}\\a=\dfrac{1}{2}.\end{cases}$$
+$$\Rightarrow a+2b=\dfrac{11}{2}.$$
+Chọn đáp án D."
 G-ML072,Mũ-Logarit,64,"Cho phương trình $3^x+m=\log_3(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\in(-15;15)$ để phương trình đã cho có nghiệm?
 A. 16.
 B. 9.
 C. 14.
-D. 15.",C
+D. 15.",C,"Ta có $3^x+m=\log_3(x-m)\Leftrightarrow3^x+x=\log_3(x-m)+x-m$ (*).
+Xét hàm số $f(t)=3^t+t$ với $t\in\mathbb{R}$, ta có $f'(t)=3^t\ln3+1>0,\forall t\in\mathbb{R}$ nên hàm số $f(t)$ đồng biến trên tập xác định. Mặt khác, phương trình (*) có dạng $f(x)=f(\log_3(x-m))$. Do đó,
+$$f(x)=f(\log_3(x-m))\Leftrightarrow x=\log_3(x-m)\Leftrightarrow3^x=x-m\Leftrightarrow3^x-x=-m\ (**)$$
+Xét hàm số $g(x)=3^x-x$ với $x\in\mathbb{R}$, ta có $g'(x)=3^x\ln3-1$, $g'(x)=0\Leftrightarrow x=\log_3\left(\dfrac{1}{\ln3}\right)=a$.
+Bảng biến thiên (hàm $g(x)$ có cực tiểu $g(a)$ tại $x=a$, $g(x)\to+\infty$ khi $x\to\pm\infty$).
+
+Từ bảng biến thiên, ta suy ra phương trình (**) có nghiệm khi chỉ khi $m\in(-\infty;-g(a))$.
+Mặt khác, $m\in\mathbb{Z}\cap(-15;15)$ nên $m\in\{-14;-13;-12;\ldots;-1\}$ (vì $-g(a)\approx-0,9958452485$).
+Do đó, có 14 giá trị nguyên của $m$ thỏa mãn yêu cầu bài toán.
+Chọn đáp án C."
 G-ML073,Mũ-Logarit,31,"Với $a$ là số thực dương tùy ý, $\log_5 a^3$ bằng
 A. $\dfrac{1}{3}\log_5 a$.
 B. $\dfrac{1}{3}+\log_5 a$.
 C. $3+\log_5 a$.
-D. $3\log_5 a$.",D
+D. $3\log_5 a$.",D,"$\log_5 a^3=3\log_5 a$.
+Chọn đáp án D."
 G-ML074,Mũ-Logarit,9,"Nghiệm của phương trình $3^{2x+1}=27$ là
 A. 2.
 B. 1.
 C. 5.
-D. 4.",B
+D. 4.",B,"Ta có $3^{2x+1}=27\Leftrightarrow3^{2x+1}=3^3\Leftrightarrow2x+1=3\Leftrightarrow x=1$.
+Chọn đáp án B."
 G-ML075,Mũ-Logarit,65,"Nghiệm của phương trình $\log_2(x+1)=1+\log_2(x-1)$ là
 A. $x=1$.
 B. $x=-2$.
 C. $x=3$.
-D. $x=2$.",C
+D. $x=2$.",C,"Điều kiện: $\begin{cases}x>-1\\x>1\end{cases}\Leftrightarrow x>1$.
+Phương trình đã cho tương đương với
+$$\log_2(x+1)=1+\log_2(x-1)\Leftrightarrow\log_2(x+1)=\log_2\left[2\cdot(x-1)\right]\Leftrightarrow x+1=2x-2\Leftrightarrow x=3.$$
+Chọn đáp án C."
 G-ML076,Mũ-Logarit,66,"Cho $a$ và $b$ là hai số thực dương thỏa mãn $a^3b^2=32$. Giá trị của $3\log_2a+2\log_2b$ bằng
 A. 5.
 B. 2.
 C. 32.
-D. 4.",A
+D. 4.",A,"Ta có: $\log_2a^3b^2=\log_232\Leftrightarrow3\log_2a+2\log_2b=5$.
+Chọn đáp án A."
 G-ML077,Mũ-Logarit,67,"Hàm số $y=3^{x^2-3x}$ có đạo hàm là
 A. $(2x-3)\cdot3^{x^2-3x}$.
 B. $3^{x^2-3x}\cdot\ln3$.
 C. $(x^2-3x)\cdot3^{x^2-3x-1}$.
-D. $(2x-3)\cdot3^{x^2-3x}\cdot\ln3$.",D
+D. $(2x-3)\cdot3^{x^2-3x}\cdot\ln3$.",D,"Ta có: $y'=\left(3^{x^2-3x}\right)'=(2x-3)\cdot3^{x^2-3x}\cdot\ln3$.
+Chọn đáp án D."
 G-ML078,Mũ-Logarit,68,"Cho phương trình $\log_9x^2-\log_3(6x-1)=-\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?
 A. 6.
 B. 5.
 C. Vô số.
-D. 7.",B
+D. 7.",B,"Xét phương trình $\log_9x^2-\log_3(6x-1)=-\log_3m$.
+Điều kiện: $\begin{cases}x>\dfrac{1}{6}\\ m>0.\end{cases}$
+
+$$\log_9x^2-\log_3(6x-1)=-\log_3m$$
+$$\Leftrightarrow\log_3x+\log_3m=\log_3(6x-1)$$
+$$\Leftrightarrow mx=6x-1\Leftrightarrow x(6-m)=1\quad (1)$$
+
+- Với $m=6$, phương trình (1) trở thành $0=1$ (vô lý).
+- Với $m\ne6$, phương trình (1) có nghiệm $x=\dfrac{1}{6-m}$ nên
+$$\dfrac{1}{6-m}>\dfrac{1}{6}\Leftrightarrow\dfrac{1}{6-m}-\dfrac{1}{6}>0\Leftrightarrow\dfrac{m}{6-m}>0\Leftrightarrow0<m<6\ (\text{thỏa mãn}).$$
+
+Mà $m\in\mathbb{Z}\Rightarrow m\in\{1;2;3;4;5\}$.
+
+Vậy có 5 giá trị nguyên của $m$ thỏa mãn.
+Chọn đáp án B."
 G-ML079,Mũ-Logarit,69,"Cho phương trình $\left(2\log_2^2x-3\log_2x-2\right)\sqrt{3^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?
 A. 79.
 B. 80.
 C. Vô số.
-D. 81.",A
+D. 81.",A,"Điều kiện $\begin{cases}x>0\\3^x-m\ge0\end{cases}\Leftrightarrow\begin{cases}x>0\\3^x\ge m\end{cases}\Leftrightarrow\begin{cases}x>0\\x\ge\log_3m.\end{cases}$
+
+- TH1: Với $m=1$, phương trình trở thành
+$$\left(2\log_2^2x-3\log_2x-2\right)\sqrt{3^x-1}=0\Leftrightarrow\begin{bmatrix}2\log_2^2x-3\log_2x-2=0\\3^x-1=0\end{bmatrix}$$
+$$\Leftrightarrow\begin{bmatrix}\log_2x=2\\\log_2x=-\dfrac{1}{2}\\3^x=1\end{bmatrix}\Leftrightarrow\begin{bmatrix}x=4\\x=\dfrac{1}{\sqrt2}\\x=0\end{bmatrix}\Leftrightarrow\begin{bmatrix}x=4\\x=\dfrac{1}{\sqrt2}.\end{bmatrix}$$
+Vậy nhận giá trị $m=1$.
+
+- TH2: Với $m>1$, phương trình trở thành
+$$\left(2\log_2^2x-3\log_2x-2\right)\sqrt{3^x-m}=0\Leftrightarrow\begin{bmatrix}2\log_2^2x-3\log_2x-2=0\\3^x-m=0\end{bmatrix}$$
+$$\Leftrightarrow\begin{bmatrix}\log_2x=2\\\log_2x=-\dfrac{1}{2}\\3^x=m\end{bmatrix}\Leftrightarrow\begin{bmatrix}x=4\\x=\dfrac{1}{\sqrt2}\\x=\log_3m.\end{bmatrix}$$
+
+Phương trình có hai nghiệm phân biệt khi $\dfrac{1}{\sqrt2}\le\log_3m<4\Leftrightarrow3^{\frac{1}{\sqrt2}}\le m<3^4$.
+Mà $m>1$ nên ta có $m\in\{3,4,\ldots,80\}$, có 78 giá trị của $m$.
+
+Vậy có 79 giá trị nguyên dương của $m$ để phương trình có đúng hai nghiệm phân biệt.
+Chọn đáp án A."
 G-ML080,Mũ-Logarit,1,"Nghiệm của phương trình $\log_2(x-1)=3$ là
 A. $x=10$.
 B. $x=8$.
 C. $x=9$.
-D. $x=7$.",C
+D. $x=7$.",C,"Điều kiện: $x>1$. Ta có: $\log_2(x-1)=3\Leftrightarrow x-1=2^3\Leftrightarrow x=9$.
+Chọn đáp án C."
 G-ML081,Mũ-Logarit,70,"Với $a, b$ là các số thực dương tuỳ ý và $a \neq 1$, $\log_{a^2} b$ bằng
 A. $\dfrac{1}{2} + \log_a b$.
 B. $\dfrac{1}{2}\log_a b$.
 C. $2 + \log_a b$.
-D. $2\log_a b$.",B
+D. $2\log_a b$.",B,"Ta có $\log_{a^2} b = \dfrac{1}{2}\log_a b$.
+Chọn đáp án B."
 G-ML082,Mũ-Logarit,9,"Nghiệm của phương trình $3^{x-2}=9$ là
 A. $x=-3$.
 B. $x=3$.
 C. $x=4$.
-D. $x=-4$.",C
+D. $x=-4$.",C,"Ta có $3^{x-2}=9 \Leftrightarrow 3^{x-2}=3^2 \Leftrightarrow x-2=2 \Leftrightarrow x=4$.
+Chọn đáp án C."
 G-ML083,Mũ-Logarit,37,"Tập xác định của hàm số $y=\log_6 x$ là
 A. $[0;+\infty)$.
 B. $(0;+\infty)$.
 C. $(-\infty;0)$.
-D. $(-\infty;+\infty)$.",B
+D. $(-\infty;+\infty)$.",B,"Điều kiện $x>0$.
+Vậy tập xác định của hàm số đã cho là $\mathscr{D}=(0;+\infty)$.
+Chọn đáp án B."
 G-ML084,Mũ-Logarit,71,"Cho $a, b$ là hai số thực dương thỏa mãn $4^{\log_2(ab)}=3a$. Giá trị của $ab^2$ bằng
 A. 3.
 B. 6.
 C. 2.
-D. 12.",A
+D. 12.",A,"Ta có
+$4^{\log_2(ab)}=3a \Leftrightarrow \log_2(ab)=\log_4(3a)$
+$\Leftrightarrow \log_2(ab)=\log_2(3a)^{\frac12}$
+$\Leftrightarrow ab=(3a)^{\frac12}$
+$\Leftrightarrow (ab)^2=3a$
+$\Leftrightarrow ab^2=3$.
+Vậy $ab^2=3$.
+Chọn đáp án A."
 G-ML085,Mũ-Logarit,27,"Tập nghiệm của bất phương trình $3^{x^2-23}<9$ là
 A. $(-5;5)$.
 B. $(-\infty;5)$.
 C. $(5;+\infty)$.
-D. $(0;5)$.",A
+D. $(0;5)$.",A,"Ta có $3^{x^2-23}<9 \Leftrightarrow x^2-23<2 \Leftrightarrow x^2-25<0 \Leftrightarrow -5<x<5$.
+Chọn đáp án A."
 G-ML086,Mũ-Logarit,72,"Xét các số thực không âm $x$ và $y$ thỏa mãn $2x+y\cdot 4^{x+y-1}\ge 3$. Giá trị nhỏ nhất của biểu thức $P=x^2+y^2+6x+4y$ bằng
 A. $\dfrac{65}{8}$.
 B. $\dfrac{33}{4}$.
 C. $\dfrac{49}{8}$.
-D. $\dfrac{57}{8}$.",A
+D. $\dfrac{57}{8}$.",A,"Ta có $2x+y\cdot 4^{x+y-1}\ge 3 \Leftrightarrow y\cdot 4^{x+y-1}\ge 3-2x$. (1)
+Trường hợp 1: Nếu $3-2x\le 0 \Leftrightarrow x\ge \dfrac32$ thì $P=x^2+y^2+6x+4y\ge x^2+6x$ (vì $y^2+4y\ge 0,\forall y\ge 0$).
+Xét hàm số $P(x)=x^2+6x$, với $x\ge \dfrac32$.
+$P'(x)=2x+6>0,\forall x\ge \dfrac32$.
+Suy ra $\min_{[\frac32;+\infty)}P(x)=P(\dfrac32)=\dfrac{45}{4}$.
+Trường hợp 2: Nếu $3-2x>0 \Leftrightarrow x<\dfrac32$. Mà $y\cdot4^{x+y-1}\ge 3-2x>0$ nên $y>0$.
+Khi đó
+(1) $\Leftrightarrow 4^{x+y-1}\ge \dfrac{3-2x}{y}$
+$\Leftrightarrow x+y-1\ge \log_4\dfrac{3-2x}{y}$
+$\Leftrightarrow x+y-1\ge \dfrac12\log_2\dfrac{3-2x}{y}$
+$\Leftrightarrow 2x+2y-2\ge \log_2(3-2x)-\log_2 y$
+$\Leftrightarrow 2y+\log_2(2y)\ge 3-2x+\log_2(3-2x)$. (2)
+Xét hàm số $f(t)=t+\log_2 t$, với $t>0$.
+$f'(t)=1+\dfrac{1}{t\ln2}>0,\forall t>0$.
+Do đó $f(t)$ là hàm số đồng biến trên khoảng $(0;+\infty)$.
+Suy ra (2) $\Leftrightarrow f(2y)\ge f(3-2x) \Leftrightarrow 2y\ge 3-2x$.
+Suy ra $4y\ge6-4x$ và $y^2\ge \dfrac{9-12x+4x^2}{4}$.
+Ta có $P=x^2+y^2+6x+4y\ge x^2+\dfrac{9-12x+4x^2}{4}+6x+6-4x=2x^2-x+\dfrac{33}{4}=2\left(x-\dfrac14\right)^2+\dfrac{65}{8}\ge \dfrac{65}{8}$. Dấu ""="" xảy ra khi và chỉ khi $x=\dfrac14$.
+Kết hợp hai trường hợp ta được giá trị nhỏ nhất của biểu thức $P=x^2+y^2+6x+4y$ bằng $\dfrac{65}{8}$.
+Chọn đáp án A."
 G-ML087,Mũ-Logarit,73,"Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 242 số nguyên $y$ thỏa mãn $\log_4(x^2+y)\ge \log_3(x+y)$?
 A. 55.
 B. 28.
 C. 29.
-D. 56.",D
+D. 56.",D,"Cách 1.
+Điều kiện $x+y>0$ và $x^2+y>0$. Khi đó
+$\log_4(x^2+y)\ge \log_3(x+y) \Leftrightarrow x^2+y\ge 4^{\log_3(x+y)}$
+$\Leftrightarrow x^2+y\ge (x+y)^{\log_3 4} \Leftrightarrow x^2-x\ge (x+y)^{\log_3 4}-(x+y)$. (7)
+Đặt $t=x+y$, do $x,y$ nguyên và $x+y>0$ nên ta có $t\ge1$.
+Bất phương trình (1) được viết lại thành $x^2-x\ge t^{\log_3 4}-t$. (2)
+Với mỗi $x$ nguyên cho trước có không quá 242 số nguyên $y$ thỏa mãn bất phương trình (1) tương đương với bất phương trình (2) có không quá 242 nghiệm $t\ge1$.
+Xét $f(t)=t^{\log_3 4}-t$ với $t\in[1;+\infty)$, ta có $f'(t)=t^{\log_3 4-1}\cdot\log_3 4-1\ge0$ với mọi $t\in[1;+\infty)$ nên hàm số $f(t)$ đồng biến trên $[1;+\infty)$.
+Do đó nếu $x^2-x\ge 243^{\log_3 4}-243=781$ thì (2) sẽ có ít nhất 243 nghiệm nguyên $t\ge1$.
+Bởi vậy yêu cầu bài toán xảy ra khi $x^2-x<781 \Leftrightarrow -27\le x\le 28$ (do $x$ nguyên).
+Vậy có tất cả $28+28=56$ số nguyên $x$ thỏa mãn yêu cầu bài toán.
+Cách 2.
+Điều kiện $\begin{cases}x^2+y>0\\x+y>0\end{cases}$.
+Đặt $k=x+y$, suy ra $k\in\mathbb{Z}^+$. Ta có $x^2\ge x,\forall x\in\mathbb{Z}$.
+Suy ra hàm số $f(y)=\log_4(x^2+y)-\log_3(x+y)$ xác định trên $\mathscr{D}=(-x;+\infty)$.
+Ta xét bất phương trình $f(y)\ge0$.
+Ta có $f'(y)=\dfrac{1}{(x^2+y)\ln4}-\dfrac{1}{(x+y)\ln3}\le0$,
+(vì $x^2\ge x\Rightarrow x^2+y\ge x+y$ hay $\dfrac{1}{x^2+y}-\dfrac{1}{x+y}\le0$ và $\ln4>\ln3>0$).
+Suy ra $f(y)$ nghịch biến trên $\mathscr{D}$.
+Xét $g(k)=f(k-x)=\log_4(x^2+k-x)-\log_3 k$ xác định trên $(0;+\infty)$.
+Do $f$ nghịch biến trên $\mathscr{D}$ nên $g$ cũng nghịch biến trên $(0;+\infty)$.
+Do đó phương trình $g(k)=0$ luôn có nghiệm duy nhất $k_0$ trên $[1;+\infty)$.
+Mặt khác số nghiệm $y$ bằng số nghiệm $k$ nên để có không quá 242 số nguyên thỏa yêu cầu thì ta phải có $k_0<243$.
+Suy ra yêu cầu bài toán tương đương với
+$g(243)\le0 \Leftrightarrow \log_4(x^2-x+728)\le\log_3 243$
+$\Leftrightarrow x^2-x+243\le4^{\log_3 243}\Leftrightarrow -27\le x\le28$ (vì $x$ nguyên).
+Vậy $x\in\{-27;-26;\ldots;28\}$.
+Khi đó có 56 giá trị $x$ thỏa mãn yêu cầu bài toán.
+Chọn đáp án D."
 G-ML088,Mũ-Logarit,74,"Tập xác định của hàm số $y=7^x$ là
 A. $\mathbb{R}\setminus\{0\}$.
 B. $[0;+\infty)$.
 C. $(0;+\infty)$.
-D. $\mathbb{R}$.",D
+D. $\mathbb{R}$.",D,"Tập xác định của hàm số $y=7^x$ là $\mathscr{D}=\mathbb{R}$.
+Chọn đáp án D."
 G-ML089,Mũ-Logarit,75,"Cho $a>0$ và $a\neq 1$, khi đó $\log_a \sqrt[3]{a}$ bằng
 A. $-3$.
 B. $\dfrac13$.
 C. $-\dfrac13$.
-D. 3.",B
+D. 3.",B,"Ta có $\log_a\sqrt[3]{a}=\log_a a^{\frac13}=\dfrac13$.
+Chọn đáp án B."
 G-ML090,Mũ-Logarit,76,"Tập nghiệm của bất phương trình $2^x<5$ là
 A. $(-\infty;\log_2 5)$.
 B. $(\log_2 5;+\infty)$.
 C. $(-\infty;\log_5 2)$.
-D. $(\log_5 2;+\infty)$.",A
+D. $(\log_5 2;+\infty)$.",A,"Ta có $2^x<5 \Leftrightarrow x<\log_2 5 \Rightarrow S=(-\infty;\log_2 5)$.
+Chọn đáp án A."
 G-ML091,Mũ-Logarit,1,"Nghiệm của phương trình $\log_5(3x)=2$ là
 A. 25.
 B. $\dfrac{32}{3}$.
 C. 32.
-D. $\dfrac{25}{3}$.",D
+D. $\dfrac{25}{3}$.",D,"Ta có $\log_5(3x)=2 \Leftrightarrow \begin{cases}3x>0\\3x=5^2\end{cases}\Leftrightarrow 3x=5^2 \Leftrightarrow x=\dfrac{25}{3}$.
+Chọn đáp án D."
 G-ML092,Mũ-Logarit,46,"Với mọi $a, b$ thỏa mãn $\log_2 a^3+\log_2 b=8$, khẳng định nào sau đây là đúng?
 A. $a^3+b=64$.
 B. $a^3 b=256$.
 C. $a^3 b=64$.
-D. $a^3+b=256$.",B
+D. $a^3+b=256$.",B,"Ta có $\log_2 a^3+\log_2 b=8 \Leftrightarrow \log_2 a^3 b=8 \Leftrightarrow a^3 b=256$.
+Chọn đáp án B."
 G-ML093,Mũ-Logarit,77,"Có bao nhiêu số nguyên $x$ thỏa mãn $\left(3^{x^2}-9^x\right)\left[\log_2(x+30)-5\right]\le 0$?
 A. 30.
 B. Vô số.
 C. 31.
-D. 29.",C
+D. 29.",C,"Điều kiện xác định $x>-30$.
+Đặt $f(x)=(3^{x^2}-9^x)[\log_2(x+30)-5]$.
+Xét phương trình $f(x)=0 \Leftrightarrow \begin{bmatrix}3^{x^2}=9^x\\ \log_2(x+30)=5\end{bmatrix} \Leftrightarrow \begin{bmatrix}x^2=2x\\x+30=2^5\end{bmatrix} \Leftrightarrow \begin{bmatrix}x=0\\x=2\ (\text{nghiệm kép})\end{bmatrix}$.
+Từ đó ta có bảng xét dấu:
+$x$: $-30$ | $0$ | $2$ | $+\infty$
+$f(x)$: (không xác định) $-$ $0$ $+$ $0$ $+$
+Suy ra bất phương trình $f(x)\le0$ có tập nghiệm $S=(-30;0]\cup\{2\}$.
+Với $x\in\mathbb{Z}\Rightarrow x\in\{-29;-28;\cdots;-1;0;2\}$.
+Vậy có 31 số nguyên $x$ thỏa mãn $(3^{x^2}-9^x)[\log_2(x+30)-5]\le0$.
+Chọn đáp án C."
 G-ML094,Mũ-Logarit,78,"Có bao nhiêu số nguyên $y$ tồn tại sao cho $x\in\left(\dfrac13;4\right)$ thỏa mãn $27^{3x^2+xy}=(1+xy)27^{12x}$?
 A. 14.
 B. 27.
 C. 12.
-D. 5.",A
+D. 5.",A,"★ Trường hợp 1: $y\le0$, vì $xy>-1$ và $x>\dfrac13$ nên ta có $y>-3$.
+Ta có thể kiểm tra trực tiếp để xem xét có nhận $y=-2,y=-1,y=0$ hay không.
+• Nếu $y=0$ phương trình trở thành $27^{3x^2-12x}=1 \Leftrightarrow 3x^2-12x=0 \Leftrightarrow \begin{bmatrix}x=0\notin\left(\dfrac13;4\right)\\x=4\notin\left(\dfrac13;4\right)\end{bmatrix}$ (loại).
+• Nếu $y=-1$ thỏa mãn.
+• Nếu $y=-2$ thỏa mãn.
+★ Trường hợp 2: Khi $y\ge1$, ta có
+$27^{3x^2+xy}=(1+xy)27^{12x} \Leftrightarrow 3x^2-12x=\log_{27}(1+xy)-xy \Leftrightarrow 3x-12-\dfrac{\log_{27}(1+xy)}{x}+y=0$
+Xét hàm số $g(x)=3x-12-\dfrac{\log_{27}(1+xy)}{x}+y$ trên $\left[\dfrac13;4\right]$.
+Ta có $g'(x)=3+\dfrac{\ln(1+xy)}{x^2\ln27}-\dfrac{y}{x(1+xy)\ln27}>3-\dfrac{1}{3x^2\ln3}\ge3-\dfrac{3}{\ln3}>0$ với mọi $x\in\left[\dfrac13;4\right]$.
+Do đó, hàm $g(x)$ đồng biến trên $\left[\dfrac13;4\right]$. Vì thế $g(x)=0$ có nghiệm trên $\left(\dfrac13;4\right) \Leftrightarrow g\left(\dfrac13\right)\cdot g(4)<0$.
+Áp dụng bất đẳng thức $\ln(1+u)<u$ với mọi $u>0$, ta có
+$g(4)=\dfrac{-\ln(1+4y)}{18\ln3}+y>\dfrac{-y}{3\ln3}+y>0$.
+Do đó $g\left(\dfrac13\right)<0 \Leftrightarrow -\log_3\left(1+\dfrac{y}{3}\right)+y-11<0 \Leftrightarrow 1\le y\le12$ (do $y$ là số nguyên dương).
+Vậy có 14 giá trị nguyên của $y$ sao cho tồn tại $x\in\left(\dfrac13;4\right)$ thỏa mãn $27^{3x^2+xy}=(1+xy)27^{12x}$.
+Chọn đáp án A."
 G-ML095,Mũ-Logarit,79,"Tập xác định của hàm số $y=\log_3(x-4)$ là
 A. $(-\infty;4]$.
 B. $[4;+\infty)$.
 C. $(4;+\infty)$.
-D. $(-\infty;4)$.",C
+D. $(-\infty;4)$.",C,"Hàm số $y=\log_3(x-4)$ xác định khi và chỉ khi $x-4>0\Leftrightarrow x>4$.
+Vậy tập xác định $\mathscr{D}=(4;+\infty)$.
+Chọn đáp án C."
 G-ML096,Mũ-Logarit,49,"Tập nghiệm của bất phương trình $\log_3(2x)>2$ là
 A. $(0;4)$.
 B. $\left(\dfrac92;+\infty\right)$.
 C. $\left(0;\dfrac92\right)$.
-D. $(4;+\infty)$.",B
+D. $(4;+\infty)$.",B,"Ta có $\log_3(2x)>2\Leftrightarrow 2x>3^2\Leftrightarrow x>\dfrac92$.
+Vậy tập nghiệm của bất phương trình đã cho là $\left(\dfrac92;+\infty\right)$.
+Chọn đáp án B."
 G-ML097,Mũ-Logarit,2,"Đạo hàm của hàm số $y=4^x$ là
 A. $y'=x\cdot4^{x-1}$.
 B. $y'=4^x\ln4$.
 C. $y'=\dfrac{4^x}{\ln4}$.
-D. $y'=4^x$.",B
+D. $y'=4^x$.",B,"Đạo hàm của hàm số $y=4^x$ là $y'=4^x\ln4$.
+Chọn đáp án B."
 G-ML098,Mũ-Logarit,80,"Nghiệm của phương trình $5^x=2$ là
 A. $x=\log_2 5$.
 B. $x=\log_5 2$.
 C. $x=\dfrac25$.
-D. $x=\sqrt5$.",B
+D. $x=\sqrt5$.",B,"Ta có $5^x=2\Leftrightarrow x=\log_5 2$.
+Chọn đáp án B."
 G-ML099,Mũ-Logarit,81,"Với $a>0$, đặt $\log_2(2a)=b$, khi đó $\log_2(4a^3)$ bằng
 A. $3b+5$.
 B. $3b$.
 C. $3b+2$.
-D. $3b-1$.",D
+D. $3b-1$.",D,"Ta có $\log_2(2a)=b\Leftrightarrow 1+\log_2(a)=b\Leftrightarrow \log_2(a)=b-1$.
+Suy ra $\log_2(4a^3)=\log_2 4+3\log_2 a=2+3(b-1)=3b-1$.
+Vậy $\log_2(4a^3)=3b-1$.
+Chọn đáp án D."
 G-ML100,Mũ-Logarit,82,"Có bao nhiêu số nguyên $x$ thỏa mãn $\left[\log_3(x^2+1)-\log_3(x+21)\right](16-2^{x-1})\ge 0$?
 A. 17.
 B. 18.
 C. 16.
-D. Vô số.",B
+D. Vô số.",B,"Điều kiện $x>-21$.
+Ta có $[\log_3(x^2+1)-\log_3(x+21)](16-2^{x-1})\ge0 \Leftrightarrow$
+$\begin{cases}x>-21\\ \begin{bmatrix}\begin{cases}\log_3(x^2+1)-\log_3(x+21)\ge0\\16-2^{x-1}\ge0\end{cases}\\ \begin{cases}\log_3(x^2+1)-\log_3(x+21)\le0\\16-2^{x-1}\le0\end{cases}\end{bmatrix}\end{cases}$
+$\Leftrightarrow \begin{cases}x>-21\\ \begin{bmatrix}\begin{cases}\log_3(x^2+1)\ge\log_3(x+21)\\16\ge2^{x-1}\end{cases}\\ \begin{cases}\log_3(x^2+1)\le\log_3(x+21)\\16\le2^{x-1}\end{cases}\end{bmatrix}\end{cases}$
+$\Leftrightarrow \begin{cases}x>-21\\ \begin{bmatrix}\begin{cases}x^2+1\ge x+21\\x\le5\end{cases}\\ \begin{cases}x^2+1\le x+21\\x\ge5\end{cases}\end{bmatrix}\end{cases} \Leftrightarrow \begin{cases}x>-21\\ \begin{bmatrix}\begin{cases}\begin{bmatrix}x\ge5\\x\le-4\end{bmatrix}\\x\le5\end{cases}\\ \begin{cases}-4\le x\le5\\x\ge5\end{cases}\end{bmatrix}\end{cases}$
+$\Leftrightarrow \begin{bmatrix}x=5\\-21<x\le-4\end{bmatrix}$.
+Do $x$ nguyên nên $x\in\{-20,-19,\ldots,-4,5\}$.
+Vậy có 18 giá trị nguyên thỏa mãn.
+Chọn đáp án B."
 G-ML101,Mũ-Logarit,83,"Có bao nhiêu số nguyên dương $y$ sao cho tồn tại số thực $x\in(1;5)$ thỏa mãn $4(x-1)e^x=y(e^x+xy-2x^2-3)$?
 A. 14.
 B. 12.
 C. 10.
-D. 11.",B
+D. 11.",B,"Phương trình đã cho tương đương $4(x-1)e^x-y(e^x+xy-2x^2-3)=0$. (1)
+Xét hàm số $f(x)=4(x-1)e^x-y(e^x+xy-2x^2-3)$, ta có
+$f'(x)=4e^x+4(x-1)e^x-y(e^x+y-4x)=4xe^x-y(e^x+y-4x)=(e^x+y)(4x-y)$.
+$f'(x)=0 \Leftrightarrow 4x-y=0 \Leftrightarrow x=\dfrac{y}{4}$ (vì $e^x+y>0,\forall x\in\mathbb{R},\forall y\in\mathbb{N}^*$).
+Trường hợp 1: $1<\dfrac{y}{4}<5 \Leftrightarrow 4<y<20$. Ta có bảng biến thiên (với $f'(y)$ đổi dấu $-,0,+$ quanh $x=1,\ y/4,\ 5$).
+Ta thấy $f(1)=-y(e+y-5)<0,\forall y\in(4;20)$ nên phương trình (1) có nghiệm khi và chỉ khi
+$f(5)>0 \Leftrightarrow 16e^5-y(e^5+5y-53)>0 \Leftrightarrow -5y^2-(e^5-53)y+16e^5>0$
+$\Leftrightarrow 5y^2+(e^5-53)y-16e^5<0 \Leftrightarrow \dfrac{53-e^5-\sqrt{(e^5-53)^2+320e^5}}{10}<y<\dfrac{53-e^5+\sqrt{(e^5-53)^2+320e^5}}{10}$
+$\left(\dfrac{53-e^5-\sqrt{(e^5-53)^2+320e^5}}{10}\approx-33,33,\ \dfrac{53-e^5+\sqrt{(e^5-53)^2+320e^5}}{10}\approx14,25\right)$.
+Do $y\in\mathbb{N}^*$ và $4<y<20$ nên nhận $y\in\{5;6;\ldots;14\}$.
+Trường hợp 2. $\dfrac{y}{4}\ge5 \Leftrightarrow y\ge20$. Ta có bảng biến thiên.
+Vì $f(1)=-y(e+y-5)<0,\forall y\in\mathbb{N}^*,y\ge20$ nên từ bảng biến thiên suy ra phương trình (1) vô nghiệm.
+Trường hợp 3. $\dfrac{y}{4}\le1 \Leftrightarrow y\le4$. Ta có bảng biến thiên.
+Vì $f(5)=16e^5-y(e^5+5y-53)=e^5(16-y)+y(53-y)>0,\forall y\le4$ nên phương trình (1) có nghiệm khi và chỉ khi
+$f(1)<0 \Leftrightarrow -y(e+y-5)<0 \Leftrightarrow e+y-5>0 \Leftrightarrow y>5-e\approx2,28$.
+Do $y\in\mathbb{N}^*$ và $y\le4$ nên nhận $y\in\{3;4\}$.
+Kết hợp các trường hợp, ta thu được $y\in\{3;4;5;6;\ldots;14\}$.
+Vậy có 12 giá trị nguyên của $y$ thỏa mãn yêu cầu bài toán.
+Chọn đáp án B."
 G-ML102,Mũ-Logarit,49,"Tập nghiệm của bất phương trình $\log_5(x+1)>2$ là
 A. $(9;+\infty)$.
 B. $(25;+\infty)$.
 C. $(31;+\infty)$.
-D. $(24;+\infty)$.",D
+D. $(24;+\infty)$.",D,"Ta có $\log_5(x+1)>2\Leftrightarrow x+1>5^2\Leftrightarrow x+1>25\Leftrightarrow x>24$.
+Vậy tập nghiệm của bất phương trình là $(24;+\infty)$.
+Chọn đáp án D."
 G-ML103,Mũ-Logarit,84,"Với $a$ là số thực dương tùy ý, $4\log\sqrt{a}$ bằng
 A. $-2\log a$.
 B. $2\log a$.
 C. $-4\log a$.
-D. $8\log a$.",B
+D. $8\log a$.",B,"Ta có $4\log\sqrt a=4\log a^{\frac12}=4\cdot\dfrac12\log a=2\log a$.
+Chọn đáp án B."
 G-ML104,Mũ-Logarit,85,"Nghiệm của phương trình $3^{2x+1}=3^{2-x}$ là
 A. $x=\dfrac13$.
 B. $x=0$.
 C. $x=-1$.
-D. $x=1$.",A
+D. $x=1$.",A,"Xét phương trình $3^{2x+1}=3^{2-x} \Leftrightarrow 2x+1=2-x \Leftrightarrow x=\dfrac13$.
+Chọn đáp án A."
 G-ML105,Mũ-Logarit,86,"Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y=\log[(6-x)(x+2)]$?
 A. 7.
 B. 8.
 C. 9.
-D. Vô số.",A
+D. Vô số.",A,"Điều kiện $(6-x)(x+2)>0\Leftrightarrow -2<x<6\Rightarrow \mathscr{D}=(-2;6)$.
+Vậy có 7 số nguyên $x$ thuộc tập xác định của hàm số đã cho.
+Chọn đáp án A."
 G-ML106,Mũ-Logarit,87,"Có bao nhiêu số nguyên dương $a$ sao cho ứng với mỗi $a$ có đúng ba số nguyên $b$ thỏa mãn $(3^b-3)(a\cdot2^b-18)<0$?
 A. 72.
 B. 73.
 C. 71.
-D. 74.",B
+D. 74.",B,"TH1: $3^b-3>0 \Leftrightarrow b>1$.
+Khi đó: $a\cdot2^b-18<0 \Rightarrow 2^b<\dfrac{18}{a}$.
+Suy ra, 3 giá trị nguyên $b$ có thể là $b\in\{2;3;4\}$.
+Do đó: $2^4<\dfrac{18}{a}\le2^5 \Rightarrow \dfrac{9}{16}\le a<\dfrac98 \Rightarrow a=1$.
+TH2: $3^b-3<0 \Leftrightarrow b<1$.
+Khi đó: $a\cdot2^b-18>0 \Rightarrow 2^b>\dfrac{18}{a}$.
+Suy ra, 3 giá trị nguyên $b$ có thể là $b\in\{-2;-1;0\}$.
+Do đó: $2^{-3}\le\dfrac{18}{a}<2^{-2} \Rightarrow 72<a\le144$.
+Số giá trị nguyên dương của $a$ trong trường hợp này là $144-73+1=72$.
+Vậy có tổng cộng $1+72=73$ giá trị $a$ thỏa mãn.
+Chọn đáp án B."
 G-ML107,Mũ-Logarit,88,"Xét tất cả các số thực $x, y$ sao cho $a^{4x-\log_5 a^2}\le 25^{40-y^2}$ với mọi số thực dương $a$. Giá trị lớn nhất của biểu thức $P=x^2+y^2+x-3y$ bằng
 A. $\dfrac{125}{2}$.
 B. 80.
 C. 60.
-D. 20.",C
+D. 20.",C,"Do $a$ dương nên $a^{4x-\log_5 a^2}\le 25^{40-y^2} \Leftrightarrow a^{4x-2\log_5 a}\le 5^{2(40-y^2)}$. (1)
+Đặt $\log_5 a=t$ thì $a=5^t$.
+Ta có (1) $\Leftrightarrow 5^{t(4x-2t)}\le5^{2(40-y^2)} \Leftrightarrow 2tx-t^2\le40-y^2 \Leftrightarrow t^2-2tx+40-y^2\ge0$. (2)
+(1) đúng với mọi số thực dương $a$ khi và chỉ khi (2) đúng với mọi số thực $t$.
+$\Leftrightarrow \Delta'=x^2+y^2-40\le0 \Leftrightarrow x^2+y^2\le40$.
+Theo bất đẳng thức Bunhia-Coopxki, ta có $(x-3y)^2\le10(x^2+y^2)\le10.40=400$.
+$\Rightarrow x-3y\le20$.
+Khi đó $P=x^2+y^2+x-3y\le40+20=60$.
+Dấu bằng xảy ra khi $\begin{cases}x^2+y^2=40\\x=\dfrac{y}{-3}>0\end{cases}\Leftrightarrow \begin{cases}x=2\\y=-6\end{cases}$.
+Vậy giá trị lớn nhất của $P$ bằng 60.
+Chọn đáp án C."

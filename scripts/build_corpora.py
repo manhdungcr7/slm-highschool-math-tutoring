@@ -21,6 +21,11 @@ for x in sp + ml:
     assert a in 'ABCD' and answer.get(k, a) == a
     answer[k] = a
 
+# Lời giải theo tài liệu nguồn của các câu gốc
+solution = {key(x['Đề bài']): x['Lời giải'] for x in sp if x['Nguồn'] == 'Câu gốc'}
+solution.update({key(x['Đề bài']): x['Lời giải (theo tài liệu, đã chuẩn hóa)']
+                 for x in rd('data/questions/mu_logarit_extraction/Mu_Logarit_107_cau_goc.csv')})
+
 def row(i, topic, number, question, **extra):
     return dict(ma_cau=i, chu_de=topic, so_dang=number, de_bai=question, dap_an=answer.get(key(question)), **extra)
 
@@ -31,6 +36,10 @@ goc += [row(f'G-ML{i:03d}', 'Mũ-Logarit', cat['ML_' + x['Mã dạng']], x['Đ�
 
 c1 = [row(f"NL1-{x['id']:05d}", x['chu_de'], x['so_dang'], x['de_bai'])
       for x in ev if x['nguon'] != 'Câu gốc' and x['so_dang'] != 122]
+for r in goc:
+    r['loi_giai'] = solution[key(r['de_bai'])].strip()
+    assert r['loi_giai'], r['ma_cau']
+
 one = {key(x['de_bai']): x for x in c1}
 
 c2 = []
