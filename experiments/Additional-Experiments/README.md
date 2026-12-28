@@ -10,6 +10,7 @@ Both notebooks download this folder from the repository, so nothing has to be up
 | Folder | What it is |
 |---|---|
 | `prompt/` | The prompts of every setting (`prompts.json`), the 810 questions of 9 Complex Numbers types, the runner and the Calculators |
+| `zero_shot/` | Zero-shot of the compared SLMs (`zero_shot.py`), the 171 + 93 questions (`cau_hoi_264.json`, built by `tao_cau_hoi.py` from `data/`) and `modal_chay.py`, which runs them and the no-prefill run on Modal (A100) |
 | `quy_trinh/` | The published pipeline code with the predicted type read from `router_predictions.csv`. A question is solved once per distinct type given by the four fine-tuned SLMs, the two scoring rules and the true label |
 | `../../data/results/additional_experiments/` | The results |
 | `nhan/` | Label scoring: log-probability of the 141 label strings for each question |

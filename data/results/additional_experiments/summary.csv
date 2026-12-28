@@ -58,3 +58,12 @@ full_pipeline,llama3b_tong,87,93,93.5
 full_pipeline,llama3b_tb,86,93,92.5
 full_pipeline,deepseek15b_tong,87,93,93.5
 full_pipeline,deepseek15b_tb,87,93,93.5
+zero_shot_models,DeepSeek-R1-Distill-Qwen-1.5B | goc_171,116,171,67.8
+zero_shot_models,DeepSeek-R1-Distill-Qwen-1.5B | de_thi_93,53,93,57.0
+zero_shot_models,Llama-3.2-3B-Instruct | goc_171,94,171,55.0
+zero_shot_models,Llama-3.2-3B-Instruct | de_thi_93,39,93,41.9
+zero_shot_models,Phi-4-mini-reasoning | goc_171,141,171,82.5
+zero_shot_models,Qwen3-4B | goc_171,154,171,90.1
+zero_shot_models,Qwen3-8B | goc_171,158,171,92.4
+zero_shot_models,SmolLM3-3B | goc_171,149,171,87.1
+no_prefill,react_calculator | t0.3_p1.2_s42,789,810,97.4

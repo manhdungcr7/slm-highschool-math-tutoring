@@ -1,0 +1,1850 @@
+[
+{
+"tap": "goc_171",
+"id": "G-SP001",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = 3-2i$. Tìm phần thực và phần ảo của số phức $\\overline{z}$.\n\nA. Phần thực bằng $-3$ và phần ảo bằng $-2i$.\nB. Phần thực bằng $-3$ và phần ảo bằng $-2$.\nC. Phần thực bằng $3$ và phần ảo bằng $2i$.\nD. Phần thực bằng $3$ và phần ảo bằng $2$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP002",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1 = 1+i$ và $z_2 = 2-3i$. Tính môđun của số phức $z_1+z_2$.\n\nA. $|z_1+z_2| = \\sqrt{13}$.\nB. $|z_1+z_2| = \\sqrt{5}$.\nC. $|z_1+z_1| = 1$.\nD. $|z_1+z_2| = 5$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP003",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = 2+5i$. Tìm số phức $w = iz+\\overline{z}$.\n\nA. $w = 7-3i$.\nB. $w = -3-3i$.\nC. $w = 3+7i$.\nD. $w = -7-7i$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP004",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn $|z| = 4$. Biết rằng tập hợp các điểm biểu diễn các số phức $w = (3+4i)z+i$ là một đường tròn. Tính bán kính $r$ của đường tròn đó.\n\nA. $r = 4$.\nB. $r = 5$.\nC. $r = 20$.\nD. $r = 22$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP005",
+"chu_de": "SP",
+"de_bai": "Tìm số phức liên hợp của số phức $z = i(3i+1)$.\n\nA. $\\overline{z} = 3-i$.\nB. $\\overline{z} = -3+i$.\nC. $\\overline{z} = 3+i$.\nD. $\\overline{z} = -3-i$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP006",
+"chu_de": "SP",
+"de_bai": "Tính môđun của số phức $z$ thỏa mãn $z(2-i)+13i = 1$.\n\nA. $|z| = \\sqrt{34}$.\nB. $|z| = 34$.\nC. $|z| = \\dfrac{5\\sqrt{34}}{3}$.\nD. $|z| = \\dfrac{\\sqrt{34}}{4}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP007",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = a+bi$ $(a,b \\in \\mathbb{R})$ thỏa mãn $(1+i)z+2\\overline{z} = 3+2i$. Tính $P = a+b$.\n\nA. $P = \\dfrac{1}{2}$.\nB. $P = 1$.\nC. $P = -1$.\nD. $P = -\\dfrac{1}{2}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP008",
+"chu_de": "SP",
+"de_bai": "Xét số phức $z$ thỏa mãn $(1+2i)|z| = \\dfrac{\\sqrt{10}}{z}-2+i$. Mệnh đề nào dưới đây đúng?\n\nA. $\\dfrac{3}{2} < |z| < 2$.\nB. $|z| > 2$.\nC. $|z| < \\dfrac{1}{2}$.\nD. $\\dfrac{1}{2} < |z| < \\dfrac{3}{2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP009",
+"chu_de": "SP",
+"de_bai": "Kí hiệu $a, b$ lần lượt là phần thực và phần ảo của số phức $3-2\\sqrt{2}i$. Tìm $a, b$.\n\nA. $a=3, b=2$.\nB. $a=3, b=2\\sqrt{2}$.\nC. $a=3, b=\\sqrt{2}$.\nD. $a=3, b=-2\\sqrt{2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP010",
+"chu_de": "SP",
+"de_bai": "Tính môđun của số phức $z$ biết $\\overline{z} = (4-3i)(1+i)$.\n\nA. $|z| = 25\\sqrt{2}$.\nB. $|z| = 7\\sqrt{2}$.\nC. $|z| = 5\\sqrt{2}$.\nD. $|z| = \\sqrt{2}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP011",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $|z+2-i|+|z-4-7i| = 6\\sqrt{2}$. Gọi $m, M$ lần lượt là giá trị nhỏ nhất, giá trị lớn nhất của $|z-1+i|$. Tính $P = m+M$.\n\nA. $P = \\sqrt{13}+\\sqrt{73}$.\nB. $P = \\dfrac{5\\sqrt{2}+2\\sqrt{73}}{2}$.\nC. $P = 5\\sqrt{2}+\\sqrt{73}$.\nD. $P = \\dfrac{5\\sqrt{2}+\\sqrt{73}}{2}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP012",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $(z+2i)(\\overline{z}+2)$ là số thuần ảo. Biết rằng tập hợp tất cả các điểm biểu diễn của $z$ là một đường tròn, tâm của đường tròn đó có tọa độ là\n\nA. $(1;-1)$.\nB. $(1;1)$.\nC. $(-1;1)$.\nD. $(-1;-1)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP013",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z|^2 = 2|z+\\overline{z}|+4$ và $|z-1-i| = |z-3+3i|$?\n\nA. 4.\nB. 3.\nC. 1.\nD. 2.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP014",
+"chu_de": "SP",
+"de_bai": "Môđun của số phức $1+2i$ bằng\n\nA. 5.\nB. $\\sqrt{3}$.\nC. $\\sqrt{5}$.\nD. 3.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP015",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1 = -3+i$ và $z_2 = 1-i$. Phần ảo của số phức $z_1+\\overline{z_2}$ bằng\n\nA. $-2$.\nB. $2i$.\nC. $2$.\nD. $-2i$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP016",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z = (1+2i)^2$ là điểm nào dưới đây?\n\nA. $P(-3;4)$.\nB. $Q(5;4)$.\nC. $N(4;-3)$.\nD. $M(4;5)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP017",
+"chu_de": "SP",
+"de_bai": "Số phức liên hợp của số phức $z = 2+i$ là\n\nA. $\\overline{z} = -2+i$.\nB. $\\overline{z} = -2-i$.\nC. $\\overline{z} = 2-i$.\nD. $\\overline{z} = 2+i$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP018",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1 = 2+i$ và $z_2 = 1+3i$. Phần thực của số phức $z_1+z_2$ bằng\n\nA. 1.\nB. 3.\nC. 4.\nD. $-2$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP019",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z = -1+2i$ là điểm nào dưới đây?\n\nA. $Q(1;2)$.\nB. $P(-1;2)$.\nC. $N(1;-2)$.\nD. $M(-1;-2)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP020",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1 = 3-i$ và $z_2 = -1+i$. Phần ảo của số phức $z_1z_2$ bằng\n\nA. 4.\nB. $4i$.\nC. $-1$.\nD. $-i$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP021",
+"chu_de": "SP",
+"de_bai": "Môđun của số phức $z = 3-i$ bằng\n\nA. 8.\nB. $\\sqrt{10}$.\nC. 10.\nD. $2\\sqrt{2}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP022",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = 3-2i$, khi đó $2z$ bằng\n\nA. $6-2i$.\nB. $6-4i$.\nC. $3-4i$.\nD. $-6+4i$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP023",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, cho $M(2;3)$ là điểm biểu diễn của số phức $z$. Phần thực của $z$ bằng\n\nA. $2$.\nB. $3$.\nC. $-3$.\nD. $-2$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP024",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn $i\\bar{z} = 5+2i$. Phần ảo của $z$ bằng\n\nA. $5$.\nB. $2$.\nC. $-5$.\nD. $-2$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP025",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp các số phức, xét phương trình $z^2 - 2mz + 8m - 12 = 0$ ($m$ là tham số thực). Có bao nhiêu giá trị nguyên của $m$ để phương trình đó có hai nghiệm phân biệt $z_1, z_2$ thỏa mãn $|z_1| = |z_2|$?\n\nA. $5$.\nB. $6$.\nC. $3$.\nD. $4$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP026",
+"chu_de": "SP",
+"de_bai": "Gọi $S$ là tập hợp tất cả các số phức $z$ sao cho số phức $w = \\dfrac{1}{|z|-z}$ có phần thực bằng $\\dfrac{1}{8}$. Xét các số phức $z_1, z_2 \\in S$ thỏa mãn $|z_1-z_2|=2$, giá trị lớn nhất của $P = |z_1-5i|^2 - |z_2-5i|^2$ bằng\n\nA. $16$.\nB. $20$.\nC. $10$.\nD. $32$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP027",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z=7-6i$ có tọa độ là\n\nA. $(-6;7)$.\nB. $(6;7)$.\nC. $(7;6)$.\nD. $(7;-6)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP028",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = 2+9i$, phần thực của số phức $z^2$ bằng\n\nA. $-77$.\nB. $4$.\nC. $36$.\nD. $85$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP029",
+"chu_de": "SP",
+"de_bai": "Phần ảo của số phức $z = 2-3i$ là\n\nA. $-3$.\nB. $-2$.\nC. $2$.\nD. $3$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP030",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, biết tập hợp điểm biểu diễn các số phức $z$ thỏa mãn $|z+2i|=1$ là một đường tròn. Tâm của đường tròn đó có tọa độ là\n\nA. $(0;2)$.\nB. $(-2;0)$.\nC. $(0;-2)$.\nD. $(2;0)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP031",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $|z^2-3-4i| = 2|z|$. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của $|z|$. Giá trị của $M^2+m^2$ bằng\n\nA. $28$.\nB. $18+4\\sqrt{6}$.\nC. $14$.\nD. $11+4\\sqrt{6}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP032",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp số phức, xét phương trình $z^2 - 2(m+1)z + m^2 = 0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có hai nghiệm phân biệt $z_1, z_2$ thỏa mãn $|z_1|+|z_2|=2$?\n\nA. $1$.\nB. $4$.\nC. $2$.\nD. $3$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP033",
+"chu_de": "SP",
+"de_bai": "Số phức nào dưới đây là số thuần ảo?\n\nA. $z=-2+3i$.\nB. $z=3i$.\nC. $z=-2$.\nD. $z=\\sqrt{3}+i$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP034",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1 = 5-7i$ và $z_2 = 2+3i$. Tìm số phức $z=z_1+z_2$.\n\nA. $z=7-4i$.\nB. $z=2+5i$.\nC. $z=-2+5i$.\nD. $z=3-10i$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP035",
+"chu_de": "SP",
+"de_bai": "Phương trình nào dưới đây nhận hai số phức $z=1+\\sqrt{2}i$ và $1-\\sqrt{2}i$ là nghiệm?\n\nA. $z^2+2z+3=0$.\nB. $z^2-2z-3=0$.\nC. $z^2-2z+3=0$.\nD. $z^2+2z-3=0$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP036",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z=1-2i$. Điểm nào dưới đây là điểm biểu diễn của số phức $w=iz$ trên mặt phẳng tọa độ?\n\nA. $Q(1;2)$.\nB. $N(2;1)$.\nC. $M(1;-2)$.\nD. $P(-2;1)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP037",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z=a+bi$ ($a,b \\in \\mathbb{R}$) thỏa mãn $z+1+3i-|z|i=0$. Tính $S=a+3b$.\n\nA. $S=\\dfrac{7}{3}$.\nB. $S=-5$.\nC. $S=5$.\nD. $S=-\\dfrac{7}{3}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP038",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z-3i|=5$ và $\\dfrac{z}{z-4}$ là số thuần ảo?\n\nA. $0$.\nB. Vô số.\nC. $1$.\nD. $2$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP039",
+"chu_de": "SP",
+"de_bai": "Số phức có phần thực bằng $3$ và phần ảo bằng $4$ là\n\nA. $3+4i$.\nB. $4-3i$.\nC. $3-4i$.\nD. $4+3i$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP040",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $(\\bar{z}+3i)(z-3)$ là số thuần ảo. Trên mặt phẳng tọa độ, tập hợp tất cả các điểm biểu diễn các số phức $z$ là một đường tròn có bán kính bằng\n\nA. $\\dfrac{9}{2}$.\nB. $3\\sqrt{2}$.\nC. $3$.\nD. $\\dfrac{3\\sqrt{2}}{2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP041",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-3-i)+2i=(4-i)z$?\n\nA. $1$.\nB. $3$.\nC. $2$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP042",
+"chu_de": "SP",
+"de_bai": "Số phức liên hợp của số phức $5-3i$ là\n\nA. $-5+3i$.\nB. $-3+5i$.\nC. $-5-3i$.\nD. $5+3i$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP043",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1=-2+i$ và $z_2=1+i$. Trên mặt phẳng tọa độ $Oxy$, điểm biểu diễn số phức $2z_1+z_2$ có tọa độ là\n\nA. $(3;-3)$.\nB. $(2;-3)$.\nC. $(-3;3)$.\nD. $(-3;2)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP044",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thoả mãn $3(\\bar{z}-i)-(2+3i)z=7-16i$. Mô-đun của $z$ bằng\n\nA. $\\sqrt{5}$.\nB. $5$.\nC. $\\sqrt{3}$.\nD. $3$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP045",
+"chu_de": "SP",
+"de_bai": "Xét số phức $z$ thỏa mãn $|z|=\\sqrt{2}$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\\dfrac{3+iz}{1+z}$ là một đường tròn có bán kính bằng\n\nA. $2\\sqrt{3}$.\nB. $20$.\nC. $12$.\nD. $2\\sqrt{5}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP046",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, biết $M(-1;3)$ là điểm biểu diễn số phức $z$. Phần thực của $z$ bằng\n\nA. $3$.\nB. $-1$.\nC. $-3$.\nD. $1$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP047",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1=3+2i$ và $z_2=2-i$. Số phức $z_1+z_2$ bằng\n\nA. $5-i$.\nB. $5+i$.\nC. $-5-i$.\nD. $-5+i$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP048",
+"chu_de": "SP",
+"de_bai": "Số phức liên hợp của số phức $z=-2+5i$ là\n\nA. $\\bar{z}=2-5i$.\nB. $\\bar{z}=2+5i$.\nC. $\\bar{z}=-2+5i$.\nD. $\\bar{z}=-2-5i$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP049",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z=2+2i$ và $w=2+i$. Mô-đun của số phức $z\\cdot\\overline{w}$ bằng\n\nA. $40$.\nB. $8$.\nC. $2\\sqrt{2}$.\nD. $2\\sqrt{10}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP050",
+"chu_de": "SP",
+"de_bai": "Trong mặt phẳng tọa độ $Oxy$, điểm $M(-3;2)$ là điểm biểu diễn của số phức nào sau đây?\n\nA. $z_3=3-2i$.\nB. $z_4=3+2i$.\nC. $z_1=-3-2i$.\nD. $z_2=-3+2i$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP051",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z=5+2i$ và $w=1-4i$. Số phức $z+w$ bằng\n\nA. $6+2i$.\nB. $4+6i$.\nC. $6-2i$.\nD. $-4-6i$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP052",
+"chu_de": "SP",
+"de_bai": "Phần thực của số phức $z=6-2i$ bằng\n\nA. $-2$.\nB. $2$.\nC. $6$.\nD. $-6$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP053",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn $iz=6+5i$. Số phức liên hợp của $z$ là\n\nA. $\\bar{z}=5-6i$.\nB. $\\bar{z}=-5+6i$.\nC. $\\bar{z}=5+6i$.\nD. $\\bar{z}=-5-6i$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP054",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z, w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\\overline{w}+6+8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng\n\nA. $\\dfrac{\\sqrt{29}}{5}$.\nB. $\\dfrac{\\sqrt{221}}{5}$.\nC. $3$.\nD. $\\sqrt{5}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP055",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp các số phức, xét phương trình $z^2-2(m+1)z+m^2=0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có nghiệm $z_0$ thỏa mãn $|z_0|=5$?\n\nA. $2$.\nB. $3$.\nC. $1$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP056",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z=4+3i$ và $w=1-i$. Số phức $z-w$ bằng\n\nA. $5+2i$.\nB. $7-i$.\nC. $3+4i$.\nD. $-3-4i$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP057",
+"chu_de": "SP",
+"de_bai": "Phần ảo của số phức $z=3-4i$ bằng\n\nA. $4$.\nB. $-3$.\nC. $-4$.\nD. $3$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP058",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z=4-2i$, mô-đun của số phức $(1+i)z$ bằng\n\nA. $2\\sqrt{10}$.\nB. $24$.\nC. $2\\sqrt{26}$.\nD. $40$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-SP059",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp các số phức, xét phương trình $z^2+4az+b^2+2=0$ ($a, b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1, z_2$ thỏa mãn $z_1+2iz_2=3+3i$?\n\nA. $4$.\nB. $1$.\nC. $2$.\nD. $3$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-SP060",
+"chu_de": "SP",
+"de_bai": "Môđun của số phức $z=3+4i$ bằng\n\nA. $25$.\nB. $\\sqrt{7}$.\nC. $5$.\nD. $7$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP061",
+"chu_de": "SP",
+"de_bai": "Trên mặt phẳng tọa độ, điểm biểu diễn số phức $z=2-7i$ có tọa độ là\n\nA. $(2;7)$.\nB. $(-2;7)$.\nC. $(2;-7)$.\nD. $(-7;2)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-SP062",
+"chu_de": "SP",
+"de_bai": "Cho hai số phức $z_1=2+3i, z_2=1-i$. Số phức $z_1+z_2$ bằng\n\nA. $5+i$.\nB. $3+2i$.\nC. $1+4i$.\nD. $3+4i$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP063",
+"chu_de": "SP",
+"de_bai": "Cho các số phức $z_1, z_2, z_3$ thỏa mãn $|z_1|=|z_2|=2|z_3|=2$ và $8(z_1+z_2)z_3=3z_1z_2$. Gọi $A, B, C$ lần lượt là các điểm biểu diễn của $z_1, z_2, z_3$ trên mặt phẳng tọa độ. Diện tích tam giác $ABC$ bằng\n\nA. $\\dfrac{\\sqrt{55}}{32}$.\nB. $\\dfrac{\\sqrt{55}}{16}$.\nC. $\\dfrac{\\sqrt{55}}{24}$.\nD. $\\dfrac{\\sqrt{55}}{8}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-SP064",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z^2|=2|z-\\bar{z}|$ và $|(z-4)(\\bar{z}-4i)|=|z+4i|^2$?\n\nA. $3$.\nB. $1$.\nC. $2$.\nD. $4$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML001",
+"chu_de": "ML",
+"de_bai": "Giải phương trình $\\log_4(x-1) = 3$.\nA. $x = 63$.\nB. $x = 65$.\nC. $x = 80$.\nD. $x = 82$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML002",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = 13^x$.\nA. $y' = x \\cdot 13^{x-1}$.\nB. $y' = 13^x \\cdot \\ln 13$.\nC. $y' = 13^x$.\nD. $y' = \\dfrac{13x^x}{\\ln 13}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML003",
+"chu_de": "ML",
+"de_bai": "Giải bất phương trình $\\log_2(3x-1) > 3$.\nA. $x > 3$.\nB. $\\dfrac{1}{3} < x < 3$.\nC. $x < 3$.\nD. $x > \\dfrac{10}{3}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML004",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định $\\mathscr{D}$ của hàm số $y = \\log_2(x^2 - 2x - 3)$.\nA. $\\mathscr{D} = (-\\infty; -1] \\cup [3; +\\infty)$.\nB. $\\mathscr{D} = [-1; 3]$.\nC. $\\mathscr{D} = (-\\infty; -1) \\cup (3; +\\infty)$.\nD. $\\mathscr{D} = (-1; 3)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML005",
+"chu_de": "ML",
+"de_bai": "Cho hàm số $y = f(x) = 2^x \\cdot 7^{x^2}$. Khẳng định nào sau đây là khẳng định **sai**?\nA. $f(x) < 1 \\Leftrightarrow x + x^2\\log_2 7 < 0$.\nB. $f(x) < 1 \\Leftrightarrow x\\ln 2 + x^2 \\ln 7 < 0$.\nC. $f(x) < 1 \\Leftrightarrow x\\log_7 2 + x^2 < 0$.\nD. $f(x) < 1 \\Leftrightarrow 1 + x\\log_2 7 < 0$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML006",
+"chu_de": "ML",
+"de_bai": "Cho các số thực dương $a, b$ với $a \\neq 1$. Khẳng định nào sau đây là khẳng định đúng?\nA. $\\log_{a^2}(ab) = \\dfrac{1}{2}\\log_a b$.\nB. $\\log_{a^2}(ab) = 2 + 2\\log_a b$.\nC. $\\log_{a^2}(ab) = \\dfrac{1}{4}\\log_a b$.\nD. $\\log_{a^2}(ab) = \\dfrac{1}{2} + \\dfrac{1}{2}\\log_a b$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML007",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = \\dfrac{x+1}{4^x}$.\nA. $y' = \\dfrac{1 - 2(x+1)\\ln 2}{2^{2x}}$.\nB. $y' = \\dfrac{1 + 2(x+1)\\ln 2}{2^{2x}}$.\nC. $y' = \\dfrac{1 - 2(x+1)\\ln 2}{2^{x^2}}$.\nD. $y' = \\dfrac{1 + 2(x+1)\\ln 2}{2^{x^2}}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML008",
+"chu_de": "ML",
+"de_bai": "Đặt $a = \\log_2 3, b = \\log_5 3$. Hãy biểu diễn $\\log_6 45$ theo $a$ và $b$.\nA. $\\log_6 45 = \\dfrac{a+2ab}{ab}$.\nB. $\\log_6 45 = \\dfrac{2a^2-2ab}{ab}$.\nC. $\\log_6 45 = \\dfrac{a+2ab}{ab+b}$.\nD. $\\log_6 45\\dfrac{2a^2-2ab}{ab+b}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML009",
+"chu_de": "ML",
+"de_bai": "Tìm tập hợp tất cả các giá trị của tham số thực $m$ để hàm số $y = \\ln(x^2+1) - mx + 1$ đồng biến trên khoảng $(-\\infty; +\\infty)$.\nA. $(-\\infty; -1]$.\nB. $(-\\infty; -1)$.\nC. $[-1; 1]$.\nD. $[1; +\\infty)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML010",
+"chu_de": "ML",
+"de_bai": "Tìm nghiệm của phương trình $3^{x-1} = 27$.\nA. $x = 9$.\nB. $x = 3$.\nC. $x = 4$.\nD. $x = 10$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML011",
+"chu_de": "ML",
+"de_bai": "Với các số thực dương $a, b$ bất kì. Mệnh đề nào dưới đây đúng?\nA. $\\log_2\\left(\\dfrac{2a^3}{b}\\right) = 1 + 3\\log_2 a - \\log_2 b$.\nB. $\\log_2\\left(\\dfrac{2a^3}{b}\\right) = 1 + \\dfrac{1}{3}\\log_2 a - \\log_2 b$.\nC. $\\log_2\\left(\\dfrac{2a^3}{b}\\right) = 1 + 3\\log_2 a + \\log_2 b$.\nD. $\\log_2\\left(\\dfrac{2a^3}{b}\\right) = 1 + \\dfrac{1}{3}\\log_2 a + \\log_2 b$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML012",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm $S$ của bất phương trình $\\log_{\\frac{1}{2}}(x+1) < \\log_{\\frac{1}{2}}(2x-1)$.\nA. $S = (2; +\\infty)$.\nB. $S = (-\\infty; 2)$.\nC. $S = \\left(\\dfrac{1}{2}; 2\\right)$.\nD. $S = (-1; 2)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML013",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = \\ln(1+\\sqrt{x+1})$.\nA. $y' = \\dfrac{1}{2\\sqrt{x+1}(1+\\sqrt{x+1})}$.\nB. $y' = \\dfrac{1}{1+\\sqrt{x+1}}$.\nC. $y' = \\dfrac{1}{\\sqrt{x+1}(1+\\sqrt{x+1})}$.\nD. $y' = \\dfrac{2}{\\sqrt{x+1}(1+\\sqrt{x+1})}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML014",
+"chu_de": "ML",
+"de_bai": "Tìm tập hợp tất cả các giá trị của tham số thực $m$để phương trình $6^x + (3-m)2^x - m = 0$ có nghiệm thuộc khoảng $(0;1)$.\nA. $[3;4]$.\nB. $[2;4]$.\nC. $(2;4)$.\nD. $(3;4)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML015",
+"chu_de": "ML",
+"de_bai": "Xét các số thực $a, b$ thỏa mãn $a>b>1$. Tìm giá trị nhỏ nhất $P_{min}$ của biểu thức $P = \\log^2_{\\frac{a}{b}}(a^2) + 3\\log_b\\left(\\dfrac{a}{b}\\right)$.\nA. $P_{min}=19$.\nB. $P_{min}=13$.\nC. $P_{min}=14$.\nD. $P_{min}=15$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML016",
+"chu_de": "ML",
+"de_bai": "Tìm đạo hàm của hàm số $y = \\log x$.\nA. $y' = \\dfrac{1}{x}$.\nB. $y' = \\dfrac{\\ln 10}{x}$.\nC. $y' = \\dfrac{1}{x\\ln 10}$.\nD. $y' = \\dfrac{1}{10\\ln x}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML017",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm của bất phương trình $5^{x+1} - \\dfrac{1}{5} > 0$.\nA. $S = (1;+\\infty)$.\nB. $S = (-1;+\\infty)$.\nC. $S = (-2;+\\infty)$.\nD. $S = (-\\infty;-2)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML018",
+"chu_de": "ML",
+"de_bai": "Cho $a$ là số thực dương, $a\\neq 1$ và $P = \\log_{\\sqrt[3]{a}} a^3$. Mệnh đề nào dưới đây là đúng?\nA. $P=3$.\nB. $P=1$.\nC. $P=9$.\nD. $P=\\dfrac{1}{3}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML019",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm $S$ của phương trình $\\log_2(x-1) + \\log_2(x+1) = 3$.\nA. $S = \\{-3;3\\}$.\nB. $S = \\{4\\}$.\nC. $S = \\{3\\}$.\nD. $S = \\{-\\sqrt{10};\\sqrt{10}\\}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML020",
+"chu_de": "ML",
+"de_bai": "Cho $a, b$ là các số thực dương thỏa mãn $a\\neq 1, a\\neq\\sqrt{b}$ và $\\log_a b = \\sqrt{3}$. Tính $P = \\log_{\\frac{\\sqrt{b}}{a}}\\sqrt{\\dfrac{b}{a}}$.\nA. $P=-5+3\\sqrt{3}$.\nB. $P=-1+\\sqrt{3}$.\nC. $P=-1-\\sqrt{3}$.\nD. $P=-5-3\\sqrt{3}$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML021",
+"chu_de": "ML",
+"de_bai": "Hỏi phương trình $3x^2-6x+\\ln(x+1)^3+1=0$ có bao nhiêu nghiệm phân biệt?\nA. 2.\nB. 1.\nC. 3.\nD. 4.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML022",
+"chu_de": "ML",
+"de_bai": "Cho hàm số $y = \\dfrac{\\ln x}{x}$, mệnh đề nào dưới đây đúng?\nA. $2y'+xy''=-\\dfrac{1}{x^2}$.\nB. $y'+xy''=\\dfrac{1}{x^2}$.\nC. $y'+xy''=-\\dfrac{1}{x^2}$.\nD. $2y'+xy''=\\dfrac{1}{x^2}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML023",
+"chu_de": "ML",
+"de_bai": "Hỏi có bao nhiêu giá trị $m$ nguyên trong đoạn $[-2017;2017]$ để phương trình $\\log(mx) = 2\\log(x+1)$ có nghiệm duy nhất?\nA. 2017.\nB. 4014.\nC. 2018.\nD. 4015.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML024",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương bất kì, mệnh đề nào dưới đây đúng?\nA. $\\log(3a)=3\\log a$.\nB. $\\log(a^3)=\\dfrac{1}{3}\\log a$.\nC. $\\log(a^3)=3\\log a$.\nD. $\\log(3a)=\\dfrac{1}{3}\\log a$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML025",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $2^{2x} < 2^{x+6}$ là\nA. $(0;6)$.\nB. $(-\\infty;6)$.\nC. $(0;64)$.\nD. $(6;+\\infty)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML026",
+"chu_de": "ML",
+"de_bai": "Tính tổng các nghiệm thực của phương trình $\\log_3 x.\\log_9 x.\\log_{27}x.\\log_{81}x = \\dfrac{2}{3}$ bằng\nA. $\\dfrac{82}{9}$.\nB. $\\dfrac{80}{9}$.\nC. $9$.\nD. $0$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML027",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu giá trị nguyên dương của tham số $m$ để phương trình sau có nghiệm dương $16^x - 2\\cdot 12^x + (m-2)\\cdot 9^x = 0$?\nA. 1.\nB. 2.\nC. 4.\nD. 3.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML028",
+"chu_de": "ML",
+"de_bai": "Với $a$ và $b$ là hai số thực dương tùy ý, $\\log(ab^2)$ bằng\nA. $2\\log a+\\log b$.\nB. $\\log a+2\\log b$.\nC. $2(\\log a+\\log b)$.\nD. $\\log a+\\dfrac{1}{2}\\log b$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML029",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $3^{x^2-2x}<27$ là\nA. $(-\\infty;-1)$.\nB. $(3;+\\infty)$.\nC. $(-1;3)$.\nD. $(-\\infty;-1)\\cup(3;+\\infty)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML030",
+"chu_de": "ML",
+"de_bai": "Hàm số $f(x)=\\log_2(x^2-2x)$ có đạo hàm\nA. $f'(x)=\\dfrac{\\ln 2}{x^2-2x}$.\nB. $f'(x)=\\dfrac{1}{(x^2-2x)\\ln 2}$.\nC. $f'(x)=\\dfrac{(2x-2)\\ln 2}{x^2-2x}$.\nD. $f'(x)=\\dfrac{2x-2}{(x^2-2x)\\ln 2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML031",
+"chu_de": "ML",
+"de_bai": "Tổng tất cả các nghiệm của phương trình $\\log_3(7-3^x)=2-x$\nA. 2.\nB. 1.\nC. 7.\nD. 3.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML032",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $\\log_3(2x-1)=2$ là\nA. $x=3$.\nB. $x=5$.\nC. $x=\\dfrac{9}{2}$.\nD. $x=\\dfrac{7}{2}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML033",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương tùy ý, $\\log_2(a^2)$ bằng\nA. $2+\\log_2 a$.\nB. $\\dfrac{1}{2}+\\log_2 a$.\nC. $2\\log_2 a$.\nD. $\\dfrac{1}{2}\\log_2 a$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML034",
+"chu_de": "ML",
+"de_bai": "Xét tất cả các số thực dương $a$ và $b$ thỏa mãn $\\log_2 a=\\log_8(ab)$.\nMệnh đề nào dưới đây đúng?\nA. $a=b^2$.\nB. $a^3=b$.\nC. $a=b$.\nD. $a^2=b$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML035",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $5^{x-1}\\ge 5^{x^2-x-9}$\nA. $[-2;4]$.\nB. $[-4;2]$.\nC. $(-\\infty;-2]\\cup[4;+\\infty)$.\nD. $(-\\infty;-4]\\cup[2;+\\infty)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML036",
+"chu_de": "ML",
+"de_bai": "Cho $x,y$ là các số thực dương thỏa mãn $\\log_9 x=\\log_6 y=\\log_4(2x+y)$. Giá trị của $\\dfrac{x}{y}$ bằng\nA. 2.\nB. $\\dfrac{1}{2}$.\nC. $\\log_2\\left(\\dfrac{3}{2}\\right)$.\nD. $\\log_{\\frac{3}{2}}2$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML037",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\log_2^2(2x)-(m+2)\\log_2 x+m-2=0$ ($m$ là tham số thực). Tập hợp tất cả các giá trị của $m$ để phương trình đã cho có hai nghiệm phân biệt thuộc đoạn $[1;2]$ là\nA. $(1;2)$.\nB. $[1;2]$.\nC. $[1;2)$.\nD. $[2;+\\infty)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML038",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu cặp số nguyên $(x;y)$ thỏa mãn $0\\le x\\le 2020$ và $\\log_3(3x+3)+x=2y+9^y$?\nA. 2019.\nB. 6.\nC. 2020.\nD. 4.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML039",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $3^{x-1}=27$ là\nA. $x=4$.\nB. $x=3$.\nC. $x=2$.\nD. $x=1$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML040",
+"chu_de": "ML",
+"de_bai": "Tập xác định của hàm số $y=\\log_2 x$ là\nA. $[0;+\\infty)$.\nB. $(-\\infty;+\\infty)$.\nC. $(0;+\\infty)$.\nD. $[2;+\\infty)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML041",
+"chu_de": "ML",
+"de_bai": "Với $a$ là hai số thực dương tùy ý, $\\log_2(a^3)$ bằng\nA. $\\dfrac{3}{2}\\log_2 a$.\nB. $\\dfrac{1}{3}\\log_2 a$.\nC. $3+\\log_2 a$.\nD. $3\\log_2 a$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML042",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $\\log x\\ge 1$ là\nA. $(10;+\\infty)$.\nB. $(0;+\\infty)$.\nC. $[10;+\\infty)$.\nD. $(-\\infty;10)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML043",
+"chu_de": "ML",
+"de_bai": "Xét số thực $a$ và $b$ thỏa mãn $\\log_3(3^a\\cdot 9^b)=\\log_9 3$. Mệnh đề nào dưới đây đúng\nA. $a+2b=2$.\nB. $4a+2b=1$.\nC. $4ab=1$.\nD. $2a+4b=1$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML044",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $9^x+2\\cdot 3^x-3>0$ là\nA. $[0;+\\infty)$.\nB. $(0;+\\infty)$.\nC. $(1;+\\infty)$.\nD. $[1;+\\infty)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML045",
+"chu_de": "ML",
+"de_bai": "Xét các số thực dương $a,b,x,y$ thỏa mãn $a>1,b>1$ và $a^x=b^y=\\sqrt{ab}$. Giá trị nhỏ nhất của biểu thức $P=x+2y$ thuộc tập nào dưới đây?\nA. $(1;2)$.\nB. $\\left[2;\\dfrac{5}{2}\\right)$.\nC. $[3;4)$.\nD. $\\left[\\dfrac{5}{2};3\\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML046",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ sao cho tồn tại số thực $y$ thỏa mãn $\\log_3(x+y)=\\log_4(x^2+y^2)$?\nA. 3.\nB. 2.\nC. 1.\nD. Vô số.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML047",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $2^x > 6$ là\nA. $(\\log_2 6; +\\infty)$.\nB. $(-\\infty; 3)$.\nC. $(3; +\\infty)$.\nD. $(-\\infty; \\log_2 6)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML048",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $\\log_2(x+4)=3$ là\nA. $x=5$.\nB. $x=4$.\nC. $x=2$.\nD. $x=12$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML049",
+"chu_de": "ML",
+"de_bai": "Với mọi số thực $a$ dương, $\\log_2\\dfrac{a}{2}$ bằng\nA. $\\dfrac{1}{2}\\log_2 a$.\nB. $\\log_2 a+1$.\nC. $\\log_2 a-1$.\nD. $\\log_2 a-2$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML050",
+"chu_de": "ML",
+"de_bai": "Trên khoảng $(0;+\\infty)$, đạo hàm của hàm số $y=\\log_2 x$ là\nA. $y'=\\dfrac{1}{x\\ln 2}$.\nB. $y'=\\dfrac{\\ln 2}{x}$.\nC. $y'=\\dfrac{1}{x}$.\nD. $y'=\\dfrac{1}{2x}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML051",
+"chu_de": "ML",
+"de_bai": "Với mọi $a,b$ thỏa mãn $\\log_2 a-3\\log_2 b=2$, khẳng định nào dưới đây đúng?\nA. $a=4b^3$.\nB. $a=3b+4$.\nC. $a=3b+2$.\nD. $a=\\dfrac{4}{b^3}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML052",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ thỏa mãn $(4^x-5.2^{x+2}+64)\\sqrt{2-\\log(4x)}\\ge 0$?\nA. 22.\nB. 25.\nC. 23.\nD. 24.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML053",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $a$ sao cho ứng với mỗi $a$, tồn tại ít nhất bốn số nguyên $b \\in (-12;12)$ thỏa mãn $4^{a^2+b} \\le 3^{b-a} + 65$?\nA. 4.\nB. 6.\nC. 5.\nD. 7.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML054",
+"chu_de": "ML",
+"de_bai": "Trên khoảng $(0;+\\infty)$, đạo hàm của hàm số $y=\\log_3 x$ là\nA. $y'=\\dfrac{1}{x}$.\nB. $y'=\\dfrac{1}{x\\ln3}$.\nC. $y'=\\dfrac{\\ln3}{x}$.\nD. $y'=-\\dfrac{1}{x\\ln3}$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML055",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $2^{x+1}<4$ là\nA. $(-\\infty;1]$.\nB. $(1;+\\infty)$.\nC. $[1;+\\infty)$.\nD. $(-\\infty;1)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML056",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $\\log(x-2)>0$ là\nA. $(2;3)$.\nB. $(-\\infty;3)$.\nC. $(3;+\\infty)$.\nD. $(12;+\\infty)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML057",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương tùy ý, $\\ln(3a)-\\ln(2a)$ bằng\nA. $\\ln a$.\nB. $\\ln\\dfrac{2}{3}$.\nC. $\\ln(6a^2)$.\nD. $\\ln\\dfrac{3}{2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML058",
+"chu_de": "ML",
+"de_bai": "Tích tất cả các nghiệm của phương trình $\\ln^2 x + 2\\ln x - 3 = 0$ bằng\nA. $\\dfrac{1}{e^3}$.\nB. $-2$.\nC. $-3$.\nD. $\\dfrac{1}{e^2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML059",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ thỏa mãn $\\log_3\\dfrac{x^2-16}{343} < \\log_7\\dfrac{x^2-16}{27}$?\nA. 193.\nB. 92.\nC. 186.\nD. 184.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML060",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu cặp số nguyên $(x;y)$ thỏa mãn\n$$\\log_3\\left(x^2+y^2+x\\right)+\\log_2\\left(x^2+y^2\\right) \\le \\log_3 x + \\log_2\\left(x^2+y^2+24x\\right)?$$\nA. 89.\nB. 48.\nC. 90.\nD. 49.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML061",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $4^x+2^{x+1}-3=0$. Khi đặt $t=2^x$, ta được phương trình nào dưới đây?\nA. $2t^2-3=0$.\nB. $t^2+t-3=0$.\nC. $4t-3=0$.\nD. $t^2+2t-3=0$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML062",
+"chu_de": "ML",
+"de_bai": "Cho $a$ là số thực dương khác 1. Tính $I=\\log_{\\sqrt{a}}a$.\nA. $I=\\dfrac{1}{2}$.\nB. $I=0$.\nC. $I=-2$.\nD. $I=2$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML063",
+"chu_de": "ML",
+"de_bai": "Với $a,b$ là các số thực dương tùy ý và $a$ khác 1, đặt $P=\\log_a b^3+\\log_{a^2}b^6$. Mệnh đề nào dưới đây đúng?\nA. $P=9\\log_a b$.\nB. $P=27\\log_a b$.\nC. $P=15\\log_a b$.\nD. $P=6\\log_a b$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML064",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định $D$ của hàm số $y=\\log_5\\dfrac{x-3}{x+2}$.\nA. $D=\\mathbb{R}\\setminus\\{-2\\}$.\nB. $D=(-\\infty;-2)\\cup[3;+\\infty)$.\nC. $D=(-2;3)$.\nD. $D=(-\\infty;-2)\\cup(3;+\\infty)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML065",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm $S$ của bất phương trình $\\log_2^2 x - 5\\log_2 x + 4 \\ge 0$.\nA. $S = (-\\infty; 2] \\cup [16; +\\infty)$.\nB. $S = [2; 16]$.\nC. $S = (0; 2] \\cup [16; +\\infty)$.\nD. $S = (-\\infty; 1] \\cup [4; +\\infty)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML066",
+"chu_de": "ML",
+"de_bai": "Tìm giá trị thực của tham số $m$ để phương trình $\\log_3^2 x-m\\log_3 x+2m-7=0$ có hai nghiệm thực $x_1,x_2$ thỏa mãn $x_1x_2=81$.\nA. $m=-4$.\nB. $m=4$.\nC. $m=81$.\nD. $m=44$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML067",
+"chu_de": "ML",
+"de_bai": "Cho $\\log_a x=3$, $\\log_b x=4$ với $a,b$ là các số thực lớn hơn 1. Tính $P=\\log_{ab}x$.\nA. $P=\\dfrac{7}{2}$.\nB. $P=\\dfrac{1}{12}$.\nC. $P=12$.\nD. $P=\\dfrac{12}{7}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML068",
+"chu_de": "ML",
+"de_bai": "Xét các số thực dương $x,y$ thỏa mãn $\\log_3\\dfrac{1-xy}{x+2y}=3xy+x+2y-4$. Tìm giá trị nhỏ nhất $P_{\\min}$ của $P=x+y$.\nA. $P_{\\min}=\\dfrac{9\\sqrt{11}-19}{9}$.\nB. $P_{\\min}=\\dfrac{9\\sqrt{11}+19}{9}$.\nC. $P_{\\min}=\\dfrac{18\\sqrt{11}-29}{21}$.\nD. $P_{\\min}=\\dfrac{2\\sqrt{11}-3}{3}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML069",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương tuỳ ý, $\\log_3(3a)$ bằng\nA. $3\\log_3 a$.\nB. $3+\\log_3 a$.\nC. $1+\\log_3 a$.\nD. $1-\\log_3 a$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML070",
+"chu_de": "ML",
+"de_bai": "Gọi $S$ là tập hợp tất cả các giá trị nguyên của tham số $m$ sao cho phương trình $25^x-m\\cdot5^{x+1}+7m^2-7=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?\nA. 7.\nB. 1.\nC. 2.\nD. 3.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML071",
+"chu_de": "ML",
+"de_bai": "Cho $a>0,b>0$ thỏa mãn\n$$\\log_{10a+3b+1}(25a^2+b^2+1)+\\log_{10ab+1}(10a+3b+1)=2.$$\nGiá trị của $a+2b$ bằng\nA. $\\dfrac{5}{2}$.\nB. 6.\nC. 22.\nD. $\\dfrac{11}{2}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML072",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $3^x+m=\\log_3(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\\in(-15;15)$ để phương trình đã cho có nghiệm?\nA. 16.\nB. 9.\nC. 14.\nD. 15.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML073",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương tùy ý, $\\log_5 a^3$ bằng\nA. $\\dfrac{1}{3}\\log_5 a$.\nB. $\\dfrac{1}{3}+\\log_5 a$.\nC. $3+\\log_5 a$.\nD. $3\\log_5 a$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML074",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $3^{2x+1}=27$ là\nA. 2.\nB. 1.\nC. 5.\nD. 4.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML075",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $\\log_2(x+1)=1+\\log_2(x-1)$ là\nA. $x=1$.\nB. $x=-2$.\nC. $x=3$.\nD. $x=2$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML076",
+"chu_de": "ML",
+"de_bai": "Cho $a$ và $b$ là hai số thực dương thỏa mãn $a^3b^2=32$. Giá trị của $3\\log_2a+2\\log_2b$ bằng\nA. 5.\nB. 2.\nC. 32.\nD. 4.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML077",
+"chu_de": "ML",
+"de_bai": "Hàm số $y=3^{x^2-3x}$ có đạo hàm là\nA. $(2x-3)\\cdot3^{x^2-3x}$.\nB. $3^{x^2-3x}\\cdot\\ln3$.\nC. $(x^2-3x)\\cdot3^{x^2-3x-1}$.\nD. $(2x-3)\\cdot3^{x^2-3x}\\cdot\\ln3$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML078",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\log_9x^2-\\log_3(6x-1)=-\\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?\nA. 6.\nB. 5.\nC. Vô số.\nD. 7.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML079",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\left(2\\log_2^2x-3\\log_2x-2\\right)\\sqrt{3^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?\nA. 79.\nB. 80.\nC. Vô số.\nD. 81.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML080",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $\\log_2(x-1)=3$ là\nA. $x=10$.\nB. $x=8$.\nC. $x=9$.\nD. $x=7$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML081",
+"chu_de": "ML",
+"de_bai": "Với $a, b$ là các số thực dương tuỳ ý và $a \\neq 1$, $\\log_{a^2} b$ bằng\nA. $\\dfrac{1}{2} + \\log_a b$.\nB. $\\dfrac{1}{2}\\log_a b$.\nC. $2 + \\log_a b$.\nD. $2\\log_a b$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML082",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $3^{x-2}=9$ là\nA. $x=-3$.\nB. $x=3$.\nC. $x=4$.\nD. $x=-4$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML083",
+"chu_de": "ML",
+"de_bai": "Tập xác định của hàm số $y=\\log_6 x$ là\nA. $[0;+\\infty)$.\nB. $(0;+\\infty)$.\nC. $(-\\infty;0)$.\nD. $(-\\infty;+\\infty)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML084",
+"chu_de": "ML",
+"de_bai": "Cho $a, b$ là hai số thực dương thỏa mãn $4^{\\log_2(ab)}=3a$. Giá trị của $ab^2$ bằng\nA. 3.\nB. 6.\nC. 2.\nD. 12.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML085",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $3^{x^2-23}<9$ là\nA. $(-5;5)$.\nB. $(-\\infty;5)$.\nC. $(5;+\\infty)$.\nD. $(0;5)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML086",
+"chu_de": "ML",
+"de_bai": "Xét các số thực không âm $x$ và $y$ thỏa mãn $2x+y\\cdot 4^{x+y-1}\\ge 3$. Giá trị nhỏ nhất của biểu thức $P=x^2+y^2+6x+4y$ bằng\nA. $\\dfrac{65}{8}$.\nB. $\\dfrac{33}{4}$.\nC. $\\dfrac{49}{8}$.\nD. $\\dfrac{57}{8}$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML087",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 242 số nguyên $y$ thỏa mãn $\\log_4(x^2+y)\\ge \\log_3(x+y)$?\nA. 55.\nB. 28.\nC. 29.\nD. 56.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML088",
+"chu_de": "ML",
+"de_bai": "Tập xác định của hàm số $y=7^x$ là\nA. $\\mathbb{R}\\setminus\\{0\\}$.\nB. $[0;+\\infty)$.\nC. $(0;+\\infty)$.\nD. $\\mathbb{R}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML089",
+"chu_de": "ML",
+"de_bai": "Cho $a>0$ và $a\\neq 1$, khi đó $\\log_a \\sqrt[3]{a}$ bằng\nA. $-3$.\nB. $\\dfrac13$.\nC. $-\\dfrac13$.\nD. 3.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML090",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $2^x<5$ là\nA. $(-\\infty;\\log_2 5)$.\nB. $(\\log_2 5;+\\infty)$.\nC. $(-\\infty;\\log_5 2)$.\nD. $(\\log_5 2;+\\infty)$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML091",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $\\log_5(3x)=2$ là\nA. 25.\nB. $\\dfrac{32}{3}$.\nC. 32.\nD. $\\dfrac{25}{3}$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML092",
+"chu_de": "ML",
+"de_bai": "Với mọi $a, b$ thỏa mãn $\\log_2 a^3+\\log_2 b=8$, khẳng định nào sau đây là đúng?\nA. $a^3+b=64$.\nB. $a^3 b=256$.\nC. $a^3 b=64$.\nD. $a^3+b=256$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML093",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ thỏa mãn $\\left(3^{x^2}-9^x\\right)\\left[\\log_2(x+30)-5\\right]\\le 0$?\nA. 30.\nB. Vô số.\nC. 31.\nD. 29.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML094",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $y$ tồn tại sao cho $x\\in\\left(\\dfrac13;4\\right)$ thỏa mãn $27^{3x^2+xy}=(1+xy)27^{12x}$?\nA. 14.\nB. 27.\nC. 12.\nD. 5.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML095",
+"chu_de": "ML",
+"de_bai": "Tập xác định của hàm số $y=\\log_3(x-4)$ là\nA. $(-\\infty;4]$.\nB. $[4;+\\infty)$.\nC. $(4;+\\infty)$.\nD. $(-\\infty;4)$.",
+"dap_an": "C"
+},
+{
+"tap": "goc_171",
+"id": "G-ML096",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $\\log_3(2x)>2$ là\nA. $(0;4)$.\nB. $\\left(\\dfrac92;+\\infty\\right)$.\nC. $\\left(0;\\dfrac92\\right)$.\nD. $(4;+\\infty)$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML097",
+"chu_de": "ML",
+"de_bai": "Đạo hàm của hàm số $y=4^x$ là\nA. $y'=x\\cdot4^{x-1}$.\nB. $y'=4^x\\ln4$.\nC. $y'=\\dfrac{4^x}{\\ln4}$.\nD. $y'=4^x$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML098",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $5^x=2$ là\nA. $x=\\log_2 5$.\nB. $x=\\log_5 2$.\nC. $x=\\dfrac25$.\nD. $x=\\sqrt5$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML099",
+"chu_de": "ML",
+"de_bai": "Với $a>0$, đặt $\\log_2(2a)=b$, khi đó $\\log_2(4a^3)$ bằng\nA. $3b+5$.\nB. $3b$.\nC. $3b+2$.\nD. $3b-1$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML100",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ thỏa mãn $\\left[\\log_3(x^2+1)-\\log_3(x+21)\\right](16-2^{x-1})\\ge 0$?\nA. 17.\nB. 18.\nC. 16.\nD. Vô số.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML101",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên dương $y$ sao cho tồn tại số thực $x\\in(1;5)$ thỏa mãn $4(x-1)e^x=y(e^x+xy-2x^2-3)$?\nA. 14.\nB. 12.\nC. 10.\nD. 11.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML102",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình $\\log_5(x+1)>2$ là\nA. $(9;+\\infty)$.\nB. $(25;+\\infty)$.\nC. $(31;+\\infty)$.\nD. $(24;+\\infty)$.",
+"dap_an": "D"
+},
+{
+"tap": "goc_171",
+"id": "G-ML103",
+"chu_de": "ML",
+"de_bai": "Với $a$ là số thực dương tùy ý, $4\\log\\sqrt{a}$ bằng\nA. $-2\\log a$.\nB. $2\\log a$.\nC. $-4\\log a$.\nD. $8\\log a$.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML104",
+"chu_de": "ML",
+"de_bai": "Nghiệm của phương trình $3^{2x+1}=3^{2-x}$ là\nA. $x=\\dfrac13$.\nB. $x=0$.\nC. $x=-1$.\nD. $x=1$.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML105",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên thuộc tập xác định của hàm số $y=\\log[(6-x)(x+2)]$?\nA. 7.\nB. 8.\nC. 9.\nD. Vô số.",
+"dap_an": "A"
+},
+{
+"tap": "goc_171",
+"id": "G-ML106",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên dương $a$ sao cho ứng với mỗi $a$ có đúng ba số nguyên $b$ thỏa mãn $(3^b-3)(a\\cdot2^b-18)<0$?\nA. 72.\nB. 73.\nC. 71.\nD. 74.",
+"dap_an": "B"
+},
+{
+"tap": "goc_171",
+"id": "G-ML107",
+"chu_de": "ML",
+"de_bai": "Xét tất cả các số thực $x, y$ sao cho $a^{4x-\\log_5 a^2}\\le 25^{40-y^2}$ với mọi số thực dương $a$. Giá trị lớn nhất của biểu thức $P=x^2+y^2+x-3y$ bằng\nA. $\\dfrac{125}{2}$.\nB. 80.\nC. 60.\nD. 20.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "BT-49",
+"chu_de": "SP",
+"de_bai": "Cho $z_1=3+2i$, $z_2=3-2i$. Phương trình bậc hai có hai nghiệm $z_1,z_2$ là:\n\nA. $z^2+6z-13=0$.\nB. $z^2+6z+13=0$.\nC. $z^2-6z+13=0$.\nD. $z^2-6z-13=0$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "CI-16",
+"chu_de": "ML",
+"de_bai": "Cho $a,b>0$, $a\\ne1$, $\\sqrt a\\ne b$ và $\\log_a b=2$. Tính $T=\\log_{\\sqrt a/b}\\sqrt[3]{ab}$.\n\nA. $-\\frac25$.\nB. $\\frac25$.\nC. $\\frac23$.\nD. $-\\frac23$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "CO-14",
+"chu_de": "SP",
+"de_bai": "Cho $z=a+bi$ thỏa mãn $(1+2i)z-(2-3i)\\overline z=2+30i$. Tính $S=a+b$.\n\nA. $-2$.\nB. $2$.\nC. $8$.\nD. $-8$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-01",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm của bất phương trình ${\\left( {\\dfrac{3}{4}} \\right)^{x - 1}} > {\\left( {\\dfrac{3}{4}} \\right)^{ - x + 3}}$.\n\nA. $\\left( {2; + \\infty } \\right)$.\nB. $\\left( { - \\infty ;2} \\right)$.\nC. $\\left[ {2; + \\infty } \\right)$.\nD. $\\left( { - \\infty ;2} \\right]$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-03",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = {5^x}$.\n\nA. $y' = x{.5^{x - 1}}$.\nB. $y' = {5^x}$.\nC. $y' = \\dfrac{{{5^x}}}{{\\ln 5}}$.\nD. $y' = {5^x}.\\ln 5$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-04",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định của hàm số $y = {\\log _{\\dfrac{1}{2}}}\\left( {{x^2} - 3{\\rm{x}} + 2} \\right)$.\n\nA. $\\left( { - \\infty ;1} \\right) \\cup \\left( {2; + \\infty } \\right)$.\nB. $\\left( {1;2} \\right)$.\nC. $\\left( {2; + \\infty } \\right)$.\nD. $\\left( { - \\infty ;1} \\right)$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-05",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm của bất phương trình ${\\log _3}\\left( {2{\\rm{x}} - 3} \\right) > 1$.\n\nA. $\\left( {1; + \\infty } \\right)$.\nB. $\\left( {\\dfrac{1}{6}; + \\infty } \\right)$.\nC. $\\left( {2; + \\infty } \\right)$.\nD. $\\left( {3; + \\infty } \\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-06",
+"chu_de": "ML",
+"de_bai": "Cho a là số thực dương khác 1. Mệnh đề nào dưới đây đúng với mọi số thực dương x,y?\n\nA. ${\\log _a}\\dfrac{x}{y} = {\\log _a}x - {\\log _a}y$.\nB. ${\\log _a}\\dfrac{x}{y} = {\\log _a}x + {\\log _a}y$.\nC. ${\\log _a}\\dfrac{x}{y} = {\\log _a}\\left( {x - y} \\right)$.\nD. ${\\log _a}\\dfrac{x}{y} = \\dfrac{{{{\\log }_a}x}}{{{{\\log }_a}y}}$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-10",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm của bất phương trình $\\log _2^2x - 4{\\log _2}x + 3 > 0$.\n\nA. $\\left( { - \\infty ;1} \\right) \\cup \\left( {8; + \\infty } \\right)$.\nB. $\\left( {1;8} \\right)$.\nC. $\\left( {8; + \\infty } \\right)$.\nD. $\\left( {0;2} \\right) \\cup \\left( {8; + \\infty } \\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-14",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định D của hàm số $y = {\\left( {\\dfrac{1}{2}} \\right)^x}$.\n\nA. $D = \\left( {1; + \\infty } \\right)$.\nB. $D = \\left( { - \\infty ; + \\infty } \\right)$.\nC. $\\left( {0; + \\infty } \\right)$.\nD. $D = \\left( {0;1} \\right)$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-19",
+"chu_de": "ML",
+"de_bai": "Với a, b là các số thực dương tùy ý và a khác 1, đặt $P = {\\log _{\\sqrt a }}{b^2} + {\\log _{{a^3}}}{b^6}$ . Mệnh đề nào dưới đây đúng?\n\nA. $P = \\dfrac{9}{2}{\\log _a}b$.\nB. $P = 6{\\log _a}b$.\nC. $P = \\dfrac{{15}}{2}{\\log _a}b$.\nD. $P = 9{\\log _a}b$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-20",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định D của hàm số $y = {\\log _3}\\dfrac{{x - 2}}{{x + 1}}$.\n\nA. $D = \\left( { - \\infty ; - 1} \\right) \\cup \\left[ {2; + \\infty } \\right)$.\nB. $\\left( { - 1;2} \\right)$.\nC. $D = R\\backslash \\left\\{ { - 1} \\right\\}$.\nD. $D = \\left( { - \\infty ; - 1} \\right) \\cup \\left( {2; + \\infty } \\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-21",
+"chu_de": "ML",
+"de_bai": "Tìm nghiệm của phương trình ${\\log _2}\\left( {x - 5} \\right) = 4$.\n\nA. x = 13.\nB. x = 3.\nC. x = 11.\nD. x = 21.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-23",
+"chu_de": "ML",
+"de_bai": "Với $a,b>0$, $a\\ne1$. Biểu thức ${\\log _a}\\left( {{a^2}b} \\right)$ bằng.\n\nA. $2 - {\\log _a}b$.\nB. $2 + {\\log _a}b$.\nC. $1 + 2{\\log _a}b$.\nD. $2{\\log _a}b$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-29",
+"chu_de": "ML",
+"de_bai": "Cho phương trình ${3^{2x + 5}} = {3^{x + 2}} + 2$. Khi đặt $t = {3^{x + 1}}$, phương trình đã cho trở thành phương trình nào trong các phương trình dưới đây?\n\nA. $81{t^2} - 3t - 2 = 0$.\nB. $3{t^2} - t - 2 = 0$.\nC. $27{t^2} - 3t - 2 = 0$.\nD. $27{t^2} + 3t - 2 = 0$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "SRC-31",
+"chu_de": "ML",
+"de_bai": "Cho $a>0$, $a\\ne1$; $x,y$ là các số thực dương. Mệnh đề nào sau đây đúng.\n\nA. ${\\log _a}\\dfrac{x}{{{y^2}}} = \\dfrac{{{{\\log }_a}x}}{{2{{\\log }_a}y}}$.\nB. ${\\log _a}\\dfrac{x}{{{y^2}}} = {\\log _a}x - \\dfrac{1}{2}{\\log _a}y$.\nC. ${\\log _a}\\dfrac{x}{{{y^2}}} = \\dfrac{1}{2}\\left( {{{\\log }_a}x - {{\\log }_a}y} \\right)$.\nD. ${\\log _a}\\dfrac{x}{{{y^2}}} = {\\log _a}x - 2{\\log _a}y$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-004",
+"chu_de": "ML",
+"de_bai": "Đặt $a = {\\log _{12}}6,\\,\\,b = {\\log _{12}}7.$ Hãy biểu diễn ${\\log _2}7$ theo $a$ và $b.$\n\nA. $\\dfrac{b}{{a + 1}}.$.\nB. $\\dfrac{b}{{1 - a}}.$.\nC. $\\dfrac{a}{{b - 1}}.$.\nD. $\\dfrac{a}{{b + 1}}.$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-006",
+"chu_de": "ML",
+"de_bai": "Tìm tập hợp tất cả các giá trị của tham số thực $m$ để hàm số $y = \\ln \\left( {{x^2} + 1} \\right) - mx + 1$ đồng biến trên khoảng $\\left( { - \\infty ; + \\infty } \\right)$.\n\nA. $\\left( { - \\infty ; - 1} \\right)$.\nB. $\\left( { - 1;{\\rm{1}}} \\right)$.\nC. $\\left[ { - 1;1} \\right]$.\nD. $\\left( { - \\infty ; - 1} \\right]$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-009",
+"chu_de": "ML",
+"de_bai": "Cho phương trình ${4^x} - {2^{x - 1}} - 3 = 0\\,\\,\\left( 1 \\right)$. Khi đặt $t = {2^x}$, phương trình (1) trở thành:\n\nA. ${t^2} + t - 3 = 0$.\nB. ${t^2} - \\dfrac{1}{2}t - 3 = 0$.\nC. ${t^2} + \\dfrac{1}{2}t - 3 = 0$.\nD. ${t^2} - t - 4 = 0$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-010",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định của hàm số $y = \\ln \\left( {{x^2} - 4} \\right)$\n\nA. $\\left( { - \\infty ; - 2} \\right) \\cup \\left( {2; + \\infty } \\right)$.\nB. $R\\backslash \\left\\{ {2; - 2} \\right\\}$.\nC. $\\left( { - 2;2} \\right)$.\nD. $\\left( {2; + \\infty } \\right)$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-013",
+"chu_de": "ML",
+"de_bai": "Đặt ${\\log _2}5 = a,{\\log _3}5 = b$. Hãy biểu diễn ${\\log _6}5$ theo a và b.\n\nA. $\\dfrac{{a + b}}{{ab}}$.\nB. $\\dfrac{{ab}}{{a + b}}$.\nC. $a + b$.\nD. $\\dfrac{1}{{a + b}}$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-019",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu giá trị nguyên của tham số m để phương trình ${4^x} - m{2^{x + 1}} + \\left( {2{m^2} - 5} \\right) = 0$ có hai nghiệm phân biệt?\n\nA. 1.\nB. 5.\nC. 2.\nD. 4.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "THPT-008",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = {\\log _2}\\left( {{x^2} + 1} \\right).$\n\nA. $y' = \\dfrac{{2x}}{{\\left( {{x^2} + 1} \\right)\\ln 2}}$.\nB. $y' = \\dfrac{1}{{\\left( {{x^2} + 1} \\right)\\ln 2}}$.\nC. $y' = \\dfrac{{2x\\ln 2}}{{\\left( {{x^2} + 1} \\right)}}$.\nD. $y' = \\dfrac{{2x}}{{\\left( {{x^2} + 1} \\right)}}$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "THPT-010",
+"chu_de": "ML",
+"de_bai": "Giải phương trình ${9^{x - 1}} = {27^{x + 2}}.$\n\nA. $x = 0$.\nB. $x = 8$.\nC. $x = - 8$.\nD. $x = \\dfrac{1}{8}$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-074",
+"chu_de": "SP",
+"de_bai": "Cho số phức z thỏa mãn $z\\left( {1 - 2i} \\right) + \\overline z i = 15 + i$. Tìm môđun của số phức z.\n\nA. $\\left| z \\right| = 5$.\nB. $\\left| z \\right| = 4$.\nC. $\\left| z \\right| = 2\\sqrt 5$.\nD. $\\left| z \\right| = 2\\sqrt 3$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "WEB-087",
+"chu_de": "SP",
+"de_bai": "Trong tập các số phức, cho phương trình ${z^2} - 4z + {(m - 2)^2} = 0\\,,m \\in R\\,\\,\\,\\left( 1 \\right)$ Gọi ${m_0}$ là một giá trị của m để phương trình (1) có hai nghiệm phân biệt ${z_1},{z_2}$ thỏa mãn $\\left| {{z_1}} \\right| = \\left| {{z_2}} \\right|$ Hỏi trong đoạn [0;2018] có bao nhiêu giá trị nguyên của ${m_o}$ ?\n\nA. 2019.\nB. 2015.\nC. 2014.\nD. 2018.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "THPT-016",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình ${\\log _{\\dfrac{1}{2}}}\\left( {2x - 1} \\right) > - \\,1$ là\n\nA. $\\left( {\\dfrac{1}{2};\\;\\dfrac{3}{2}} \\right)$.\nB. $\\left( {0;\\dfrac{3}{2}} \\right).$.\nC. $\\left( {\\dfrac{3}{2}; + \\,\\infty } \\right).$.\nD. $\\left( {\\dfrac{1}{2};\\dfrac{3}{4}} \\right).$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-002",
+"chu_de": "ML",
+"de_bai": "Cho ${\\log _9}x = {\\log _{12}}y = {\\log _{16}}\\left( {x + 3y} \\right).$ Tính giá trị $\\dfrac{x}{y}.$\n\nA. $\\dfrac{{3 - \\sqrt 5 }}{2}.$.\nB. $\\dfrac{{\\sqrt 5 - 1}}{2}.$.\nC. $\\dfrac{{3 + \\sqrt {13} }}{2}.$.\nD. $\\dfrac{{\\sqrt {13} - 3}}{2}.$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-003",
+"chu_de": "ML",
+"de_bai": "Cho hàm số $f\\left( x \\right) = {\\left( {\\dfrac{1}{2}} \\right)^x}{.5^{{x^2}}}.$ Khẳng định nào sau đây là sai?\n\nA. $f\\left( x \\right) > 1 \\Leftrightarrow {x^2} + x{\\log _2}5 > 0.$.\nB. $f\\left( x \\right) > 1 \\Leftrightarrow x - {x^2}{\\log _2}5 < 0.$.\nC. $f\\left( x \\right) > 1 \\Leftrightarrow {x^2} - x{\\log _5}2 > 0.$.\nD. $f\\left( x \\right) > 1 \\Leftrightarrow - \\,x\\ln 2 + {x^2}\\ln 5 > 0.$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-009",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình ${3^{2x}} > {3^{x + 6}}$là:\n\nA. $\\left( {0;64} \\right)$.\nB. $\\left( { - \\infty ;6} \\right)$.\nC. $\\left( {6; + \\infty } \\right)$.\nD. $\\left( {0;6} \\right)$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-010",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình ${\\left( {\\sqrt[3]{5}} \\right)^{x - 1}} < {5^{x + 3}}$ là:\n\nA. $\\left( { - \\infty ; - 5} \\right)$.\nB. $\\left( { - \\infty ;0} \\right)$.\nC. $\\left( { - 5; + \\infty } \\right)$.\nD. $\\left( {0; + \\infty } \\right)$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-011",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm $S$của bất phương trình ${5^{x + 2}} < {\\left( {\\dfrac{1}{{25}}} \\right)^{ - x}}$là\n\nA. $S = \\left( { - \\infty ;2} \\right)$.\nB. $S = \\left( { - \\infty ;1} \\right)$.\nC. $S = \\left( {1; + \\infty } \\right)$.\nD. $S = \\left( {2; + \\infty } \\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-012",
+"chu_de": "ML",
+"de_bai": "Tìm giá trị thực của tham số $m$ để phương trình $\\log _5^2x - m{\\log _5}x + m + 1 = 0$ có hai nghiệm thực ${x_1},\\,\\,{x_2}$ thỏa mãn ${x_1}{x_2} = 625.$\n\nA. Không có giá trị nào của $m.$.\nB. $m = 4.$.\nC. $m = 44.$.\nD. $m = - \\,4.$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-013",
+"chu_de": "ML",
+"de_bai": "Tìm tất cả các giá trị của tham số m để phương trình $\\log _3^2x - (m + 2){\\log _3}x + 3m - 1 = 0$ có 2 nghiệm ${x_1},\\,\\,{x_2}$ thỏa mãn ${x_1}{x_2} = 27$.\n\nA. $m = 2$.\nB. $m = 1$.\nC. $m = - 2$.\nD. $m = - 1$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-015",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn điều kiện $\\left| z \\right| = 3.$ Biết rằng tập hợp các điểm biểu diễn số phức $w = 3 - 2i + \\left( {2 - i} \\right)z$ là một đường tròn, bán kính $R$ của đường tròn đó bằng\n\nA. $3\\sqrt 3 .$.\nB. $3\\sqrt 7 .$.\nC. $3\\sqrt 5 .$.\nD. $3\\sqrt 2 .$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-016",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn $\\left| {z - 1} \\right| = 5$. Biết tập hợp các điểm biểu diễn số phức $w$ xác định bởi $w = \\left( {2 + 3i} \\right).\\overline z + 3 + 4i$ là một đường tròn bán kính $R.$ Tính $R.$\n\nA. $R = 5\\sqrt {17}$.\nB. $R = 5\\sqrt {10}$.\nC. $R = 5\\sqrt 5$.\nD. $R = 5\\sqrt {13}$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-017",
+"chu_de": "ML",
+"de_bai": "Tích giá trị tất cả các nghiệm của phương trình ${\\left( {\\log {x^3}} \\right)^2} - 20\\log \\sqrt x + 1 = 0$ bằng\n\nA. $10\\sqrt[9]{{10}}$.\nB. 10.\nC. 1.\nD. $\\sqrt[{10}]{{10}}$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-018",
+"chu_de": "ML",
+"de_bai": "Tính tích tất cả các nghiệm của phương trình $\\log _2^2x + {\\log _2}x = \\dfrac{{17}}{4}.$\n\nA. $\\dfrac{{17}}{4}.$.\nB. $\\dfrac{1}{4}.$.\nC. $\\dfrac{3}{2}.$.\nD. $\\dfrac{1}{2}.$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-020",
+"chu_de": "ML",
+"de_bai": "Phương trình ${2^{x - 1}} = 8$ có nghiệm là\n\nA. $x = 4.$.\nB. $x = 1.$.\nC. $x = 3.$.\nD. $x = 2.$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-022",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định D của hàm số $y = {e^{{x^2} - 2x}}$.\n\nA. $D = \\mathbb{R}$.\nB. $D = \\left[ {0;2} \\right]$.\nC. $D = \\mathbb{R}{\\rm{\\backslash }}\\left\\{ {0;2} \\right\\}$.\nD. $D = \\emptyset$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-023",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của phương trình ${\\log _2}\\left( {x - 1} \\right) = 1$ là\n\nA. $\\left\\{ 1 \\right\\}.$.\nB. $\\left\\{ {\\dfrac{3}{2}} \\right\\}.$.\nC. $\\left\\{ 2 \\right\\}.$.\nD. $\\left\\{ 3 \\right\\}.$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-025",
+"chu_de": "ML",
+"de_bai": "Tìm đạo hàm của hàm số $y = {\\log _3}x.$\n\nA. $y' = \\dfrac{1}{{x.\\ln 10}}.$.\nB. $y' = \\dfrac{1}{x}.$.\nC. $y' = \\dfrac{1}{{x.\\ln 3}}.$.\nD. $y' = {3^x}.\\ln 3.$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-027",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định $D$ của hàm số $y = {\\log _{\\sqrt 3 }}({x^2} - 7x + 6)$.\n\nA. $D = \\left( { - \\infty ;1} \\right).$.\nB. $D = (6; + \\infty ).$.\nC. $D = \\left( { - \\infty ;1} \\right) \\cup \\left( {6; + \\infty } \\right).$.\nD. $D = (1;6).$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-033",
+"chu_de": "ML",
+"de_bai": "Cho $a = {\\log _2}5,\\,\\,b = {\\log _2}9$. Biểu diễn ${\\log _2}\\dfrac{{40}}{3}$ theo a và b là\n\nA. $P = 3 + a - \\dfrac{1}{2}b$.\nB. $P = 3 + a - \\sqrt b$.\nC. $P = \\dfrac{{3a}}{{2b}}$.\nD. $P = 3 + a - 2b$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-035",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình ${\\log _{\\dfrac{e}{3}}}\\left( {x + 1} \\right) < {\\log _{\\dfrac{e}{3}}}\\left( {2x - 5} \\right)$ là\n\nA. $\\left( { - 1;6} \\right).$.\nB. $\\left( {\\dfrac{5}{2};6} \\right).$.\nC. $\\left( {6; + \\,\\infty } \\right).$.\nD. $\\left( { - \\,\\infty ;6} \\right).$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-036",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của bất phương trình ${\\log _{0,5}}x > {\\log _{0,5}}2$ là:\n\nA. $\\left( {1;2} \\right)$.\nB. $\\left( { - \\infty ;2} \\right)$.\nC. $\\left( {2; + \\infty } \\right)$.\nD. $\\left( {0;2} \\right)$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-037",
+"chu_de": "ML",
+"de_bai": "Tìm tập xác định $D$ của hàm số $y = \\log \\dfrac{{2 - x}}{{x + 3}}.$\n\nA. $D = \\left( { - \\,3;2} \\right).$.\nB. $D = \\left[ { - \\,3;2} \\right].$.\nC. $D = \\left( { - \\,\\infty ; - \\,3} \\right) \\cup \\left[ {2; + \\,\\infty } \\right).$.\nD. $D = \\left( { - \\,\\infty ; - \\,3} \\right) \\cup \\left( {2; + \\,\\infty } \\right).$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-039",
+"chu_de": "SP",
+"de_bai": "Cho số phức z thỏa mãn ${\\left( {1 + 2i} \\right)^2}z + \\overline z = 4i - 20$. Mô đun của z là :\n\nA. $\\left| z \\right| = 3$.\nB. $\\left| z \\right| = 4$.\nC. $\\left| z \\right| = 5$.\nD. $\\left| z \\right| = 6$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-042",
+"chu_de": "ML",
+"de_bai": "Hàm số $y = {\\log _3}\\left( {3 - 2x} \\right)$ có tập xác định là\n\nA. $\\left( {\\dfrac{3}{2}; + \\,\\infty } \\right).$.\nB. $\\left( { - \\,\\infty ;\\dfrac{3}{2}} \\right).$.\nC. $\\left( { - \\,\\infty ;\\dfrac{3}{2}} \\right].$.\nD. $\\mathbb{R}.$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-043",
+"chu_de": "ML",
+"de_bai": "Tìm nghiệm thực của phương trình ${2^x} = 7$.\n\nA. $x = {\\log _7}2$.\nB. $x = {\\log _2}7$.\nC. $x = \\sqrt 7$.\nD. $x = \\dfrac{7}{2}$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-046",
+"chu_de": "SP",
+"de_bai": "Số phức $z = - 4 + 3i$ được biểu diễn bởi điểm M có tọa độ\n\nA. M(4;-3).\nB. M(-4;3).\nC. M(3;-4).\nD. M(4;3).",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "MOI-047",
+"chu_de": "ML",
+"de_bai": "Cho ${\\log _a}c = x > 0$ và ${\\log _b}c = y > 0.$ Khi đó giá trị của ${\\log _{ab}}c$ là\n\nA. $\\dfrac{1}{{xy}}.$.\nB. $\\dfrac{{xy}}{{x + y}}.$.\nC. $\\dfrac{1}{x} + \\dfrac{1}{y}.$.\nD. $x + y.$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-001",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z$ thỏa mãn $\\left( {3 + i} \\right)\\left| z \\right| = \\dfrac{{ - 2 + 14i}}{z} + 1 - 3i$. Chọn khẳng định đúng?\n\nA. $\\dfrac{{13}}{4} < \\left| z \\right| < 5$.\nB. $1 < \\left| z \\right| < \\dfrac{3}{2}$.\nC. $\\dfrac{3}{2} < \\left| z \\right| < 2$.\nD. $\\dfrac{7}{4} < \\left| z \\right| < \\dfrac{{11}}{5}$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-002",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = 1 - \\dfrac{1}{3}i$. Tìm số phức ${\\rm{w}} = i\\overline z + 3z$ được:\n\nA. ${\\rm{w}} = \\dfrac{8}{3}$.\nB. ${\\rm{w}} = \\dfrac{{10}}{3}$.\nC. ${\\rm{w}} = \\dfrac{8}{3} + i$.\nD. ${\\rm{w}} = \\dfrac{{10}}{3} + i$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-003",
+"chu_de": "SP",
+"de_bai": "Tìm số phức liên hợp của số phức $z = - i$.\n\nA. $- 1$.\nB. $1$.\nC. $- i$.\nD. $i$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-004",
+"chu_de": "SP",
+"de_bai": "Cho số phức $z = a + bi$. Phương trình nào sau đây nhận $z$ và $\\overline z$ làm nghiệm:\n\nA. ${z^2} - 2az + {a^2}{b^2} = 0$.\nB. ${z^2} - 2az + {a^2} + {b^2} = 0$.\nC. ${z^2} - 2az - {a^2} - {b^2} = 0$.\nD. ${z^2} + 2az + {a^2} + {b^2} = 0$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-005",
+"chu_de": "ML",
+"de_bai": "Tính đạo hàm của hàm số $y = {2017^x}$\n\nA. $y' = x{.2017^{x - 1}}$.\nB. $y' = {2017^x}.\\ln 2017$.\nC. $y' = {2017^{x - 1}}$.\nD. $y' = \\dfrac{{{{2017}^x}}}{{\\ln 2017}}$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-006",
+"chu_de": "ML",
+"de_bai": "Giải phương trình ${\\log _{\\dfrac{1}{2}}}(x - 1) = - 2$\n\nA. $x = 2$.\nB. $x = \\dfrac{5}{2}$.\nC. $x = \\dfrac{3}{2}$.\nD. $x = 5$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-007",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm của bất phương trình ${\\left( {\\dfrac{{2017}}{{2018}}} \\right)^{x - 1}} > {\\left( {\\dfrac{{2017}}{{2018}}} \\right)^{ - \\,x + 3}}.$\n\nA. $\\left( {2;\\, + \\infty } \\right).$.\nB. $\\left( { - \\,\\infty ;\\,2} \\right).$.\nC. $\\left[ {2;\\, + \\infty } \\right).$.\nD. $\\left( { - \\,\\infty ;\\,2} \\right].$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-009",
+"chu_de": "ML",
+"de_bai": "Tập xác định D của hàm số $y = \\log \\left( {2x - {x^2}} \\right)$là\n\nA. $D = \\left[ {0;2} \\right]$.\nB. $D = \\left( { - \\infty ;0} \\right) \\cup \\left( {2; + \\infty } \\right)$.\nC. $D = \\left( {0;2} \\right)$.\nD. $D = \\left( { - \\infty ;0} \\right] \\cup \\left[ {2; + \\infty } \\right)$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-010",
+"chu_de": "ML",
+"de_bai": "Tập nghiệm của phương trình ${9^{x + 1}} = {27^{2x + 1}}$ là :\n\nA. $\\emptyset$.\nB. $\\left\\{ { - \\dfrac{1}{4}} \\right\\}$.\nC. $\\left\\{ 0 \\right\\}$.\nD. $\\left\\{ { - \\dfrac{1}{4};0} \\right\\}$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-011",
+"chu_de": "ML",
+"de_bai": "Đạo hàm của hàm số $y = {\\log _2}\\left( {1 + \\sqrt x } \\right)$ là:\n\nA. $y' = \\dfrac{{\\ln 2}}{{2\\sqrt x \\left( {1 + \\sqrt x } \\right)}}$.\nB. $y' = \\dfrac{1}{{\\left( {1 + \\sqrt x } \\right)\\ln 2}}$.\nC. $y' = \\dfrac{1}{{\\sqrt x \\left( {1 + \\sqrt x } \\right)\\ln 2}}$.\nD. $y' = \\dfrac{1}{{\\sqrt x \\left( {1 + \\sqrt x } \\right)\\ln 4}}$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "BS-012",
+"chu_de": "ML",
+"de_bai": "Tìm tập nghiệm S của bất phương trình ${\\log _{\\dfrac{1}{2}}}\\left( {x - 3} \\right) \\ge {\\log _{\\dfrac{1}{2}}}4$.\n\nA. $S = \\left( {3;7} \\right]$.\nB. $S = \\left[ {3;7} \\right]$.\nC. $S = \\left( { - \\infty ;7} \\right]$.\nD. $S = \\left[ {7; + \\infty } \\right)$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-001",
+"chu_de": "ML",
+"de_bai": "Gọi $S$ là tập hợp tất cả các giá trị nguyên của tham số $m$ sao cho phương trình $16^x-m\\cdot4^{x+1}+5m^2-45=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?\n\nA. $13$.\nB. $3$.\nC. $6$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-002",
+"chu_de": "ML",
+"de_bai": "Gọi $S$ là tập hợp các giá trị nguyên của tham số $m$ sao cho phương trình $9^x-m\\cdot3^{x+1}+3m^2-75=0$ có hai nghiệm phân biệt. Hỏi $S$ có bao nhiêu phần tử?\n\nA. $8$.\nB. $4$.\nC. $19$.\nD. $5$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-003",
+"chu_de": "ML",
+"de_bai": "Cho $a>0,b>0$ thỏa mãn $\\log_{3a+2b+1}(9a^2+b^2+1)+\\log_{6ab+1}(3a+2b+1)=2$. Giá trị của $a+2b$ bằng\n\nA. $6$.\nB. $9$.\nC. $\\frac72$.\nD. $\\frac52$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-004",
+"chu_de": "ML",
+"de_bai": "Cho $a>0,b>0$ thỏa mãn $\\log_{4a+5b+1}(16a^2+b^2+1)+\\log_{8ab+1}(4a+5b+1)=2$. Giá trị của $a+2b$ bằng\n\nA. $9$.\nB. $6$.\nC. $\\frac{27}{4}$.\nD. $\\frac{20}{3}$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-005",
+"chu_de": "ML",
+"de_bai": "Cho $a>0,b>0$ thỏa mãn $\\log_{2a+2b+1}(4a^2+b^2+1)+\\log_{4ab+1}(2a+2b+1)=2$. Giá trị của $a+2b$ bằng\n\nA. $\\frac{15}{4}$.\nB. $5$.\nC. $4$.\nD. $\\frac32$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-006",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $5^x+m=\\log_5(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\\in(-20;20)$ để phương trình đã cho có nghiệm?\n\nA. $20$.\nB. $19$.\nC. $9$.\nD. $21$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-007",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $7^x+m=\\log_7(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\\in(-25;25)$ để phương trình đã cho có nghiệm?\n\nA. $9$.\nB. $25$.\nC. $24$.\nD. $26$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-008",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $2^x+m=\\log_2(x-m)$ với $m$ là tham số. Có bao nhiêu giá trị nguyên của $m\\in(-18;18)$ để phương trình đã cho có nghiệm?\n\nA. $9$.\nB. $19$.\nC. $17$.\nD. $18$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-009",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\log_9(x^2)-\\log_3(3x-1)=-\\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?\n\nA. $2$.\nB. $4$.\nC. $3$.\nD. Vô số.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-010",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\log_9(x^2)-\\log_3(5x-1)=-\\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?\n\nA. Vô số.\nB. $5$.\nC. $4$.\nD. $6$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-011",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $\\log_9(x^2)-\\log_3(4x-1)=-\\log_3m$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên của $m$ để phương trình đã cho có nghiệm?\n\nA. $5$.\nB. $3$.\nC. Vô số.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-012",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $(4\\log_2^2x+\\log_2x-5)\\sqrt{7^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?\n\nA. $49$.\nB. $47$.\nC. Vô số.\nD. $48$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-013",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $(2\\log_3^2x-\\log_3x-1)\\sqrt{5^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?\n\nA. $123$.\nB. $125$.\nC. Vô số.\nD. $124$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-014",
+"chu_de": "ML",
+"de_bai": "Cho phương trình $(2\\log_3^2x-\\log_3x-1)\\sqrt{4^x-m}=0$ ($m$ là tham số thực). Có tất cả bao nhiêu giá trị nguyên dương của $m$ để phương trình đã cho có đúng hai nghiệm phân biệt?\n\nA. Vô số.\nB. $62$.\nC. $63$.\nD. $64$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-015",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 728 số nguyên $y$ thỏa mãn $\\log_4(x^2+y)\\ge\\log_3(x+y)$?\n\nA. $59$.\nB. $58$.\nC. $116$.\nD. $115$.",
+"dap_an": "C"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-016",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 127 số nguyên $y$ thỏa mãn $\\log_3(x^2+y)\\ge\\log_2(x+y)$?\n\nA. $89$.\nB. $46$.\nC. $45$.\nD. $90$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-017",
+"chu_de": "ML",
+"de_bai": "Có bao nhiêu số nguyên $x$ sao cho ứng với mỗi $x$ có không quá 255 số nguyên $y$ thỏa mãn $\\log_3(x^2+y)\\ge\\log_2(x+y)$?\n\nA. $80$.\nB. $79$.\nC. $157$.\nD. $158$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-018",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z+3i|=\\sqrt{13}$ và $\\frac{z}{z+2}$ là số thuần ảo?\n\nA. Vô số.\nB. $2$.\nC. $0$.\nD. $1$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-019",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-4-i)+2i=(5-i)z$?\n\nA. $2$.\nB. $3$.\nC. $1$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-020",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-6-i)+2i=(7-i)z$?\n\nA. $2$.\nB. $3$.\nC. $1$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-021",
+"chu_de": "SP",
+"de_bai": "Có bao nhiêu số phức $z$ thỏa mãn $|z|(z-5-i)+2i=(6-i)z$?\n\nA. $1$.\nB. $3$.\nC. $4$.\nD. $2$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-022",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $|z|=\\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\\frac{4+iz}{1+z}$ là một đường tròn có bán kính bằng\n\nA. $\\sqrt{34}$.\nB. $26$.\nC. $34$.\nD. $\\sqrt{26}$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-023",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $|z|=\\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\\frac{2+iz}{1+z}$ là một đường tròn có bán kính bằng\n\nA. $10$.\nB. $\\sqrt2$.\nC. $2$.\nD. $\\sqrt{10}$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-024",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z$ thỏa mãn $|z|=\\sqrt2$. Trên mặt phẳng tọa độ $Oxy$, tập hợp điểm biểu diễn các số phức $w=\\frac{5+iz}{1+z}$ là một đường tròn có bán kính bằng\n\nA. $52$.\nB. $2\\sqrt{13}$.\nC. $2\\sqrt{11}$.\nD. $44$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-025",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp số phức, xét phương trình $z^2-2(m+1)z+m^2=0$ ($m$ là tham số thực). Có bao nhiêu giá trị của $m$ để phương trình đó có nghiệm $z_0$ thỏa mãn $|z_0|=7$?\n\nA. $2$.\nB. $3$.\nC. $1$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-026",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z,w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\\overline{w}-6-8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng\n\nA. $\\frac{\\sqrt{221}}5$.\nB. $\\sqrt5$.\nC. $3$.\nD. $\\frac{\\sqrt{29}}5$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-027",
+"chu_de": "SP",
+"de_bai": "Xét các số phức $z,w$ thỏa mãn $|z|=1$ và $|w|=2$. Khi $|z+i\\overline{w}-6+8i|$ đạt giá trị nhỏ nhất, $|z-w|$ bằng\n\nA. $3$.\nB. $\\frac{\\sqrt{29}}5$.\nC. $\\sqrt5$.\nD. $\\frac{\\sqrt{221}}5$.",
+"dap_an": "D"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-028",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp số phức, xét phương trình $z^2-4az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?\n\nA. $3$.\nB. $2$.\nC. $1$.\nD. $4$.",
+"dap_an": "A"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-029",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp số phức, xét phương trình $z^2+2az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?\n\nA. $2$.\nB. $3$.\nC. $1$.\nD. $4$.",
+"dap_an": "B"
+},
+{
+"tap": "de_thi_93",
+"id": "VD-030",
+"chu_de": "SP",
+"de_bai": "Trên tập hợp số phức, xét phương trình $z^2-2az+b^2+2=0$ ($a,b$ là các tham số thực). Có bao nhiêu cặp số thực $(a;b)$ sao cho phương trình đó có hai nghiệm $z_1,z_2$ thỏa mãn $z_1+2iz_2=3+3i$?\n\nA. $2$.\nB. $1$.\nC. $4$.\nD. $3$.",
+"dap_an": "D"
+}
+]
